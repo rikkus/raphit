@@ -1,0 +1,584 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/graphml" xmlns:raphit="http://www.raphit.com/xml/raphit/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  
+  <key for="graphml" id="d0" raphit.type="resources"/>
+  <key for="port" id="d1" raphit.type="portgraphics"/>
+  <key for="port" id="d2" raphit.type="portgeometry"/>
+  <key for="port" id="d3" raphit.type="portuserdata"/>
+  <key attr.name="url" attr.type="string" for="node" id="d4"/>
+  <key attr.name="description" attr.type="string" for="node" id="d5"/>
+  <key for="node" id="d6" raphit.type="nodegraphics"/>
+  <key attr.name="Description" attr.type="string" for="graph" id="d7">
+    <default><![CDATA[Entity Relationship diagram of the Alaska geologic database. 
+Inspired by: Lawrence K. Freeman, A Case Study in Database Design: The Alaska Geologic Database, 2001, Digital Mapping Techniques '01 -- Workshop Proceedings, U.S. Geological Survey Open-File Report 01-223]]></default>
+  </key>
+  <key attr.name="url" attr.type="string" for="edge" id="d8"/>
+  <key attr.name="description" attr.type="string" for="edge" id="d9"/>
+  <key for="edge" id="d10" raphit.type="edgegraphics"/>
+  <graph edgedefault="directed" id="G">
+    <node id="n0">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="250.0" width="140.0" x="501.25" y="963.7500000000001"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="93.34375" x="23.328125" y="4.0">FIELD STATION</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="212.0" modelName="custom" textColor="#000000" visible="true" width="135.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;field station id&lt;/u&gt;&lt;br&gt;
+latitude&lt;br&gt;
+longitude&lt;br&gt;
+estimated position error&lt;br&gt;
+map datum&lt;br&gt;
+quadrangle&lt;br&gt;
+mapsheet&lt;br&gt;
+locality&lt;br&gt;
+geologist&lt;br&gt;
+date&lt;br&gt;
+comments&lt;br&gt;
+elevation&lt;br&gt;
+location method<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n1">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="200.0" width="180.0" x="476.25" y="569.3130896226415"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="158.025390625" x="10.9873046875" y="4.0">LITHOLOGY DESCRIPTION</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="164.0" modelName="custom" textColor="#000000" visible="true" width="93.0" x="2.0" y="30.701171875">&lt;html&gt;
+spatial object ID&lt;br&gt;
+map unit name&lt;br&gt;
+interval start&lt;br&gt;
+interval end&lt;br&gt;
+&lt;u&gt;lithology name&lt;/u&gt;&lt;br&gt;
+lithology percent&lt;br&gt;
+lithology basis&lt;br&gt;
+comments&lt;br&gt;
+sample id&lt;br&gt;
+&lt;u&gt;field station id&lt;/u&gt;<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n2">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="150.0" width="140.0" x="939.0782311320754" y="600.5630896226415"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="118.69140625" x="10.654296875" y="4.0">LITHOLOGY NAMES</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="116.0" modelName="custom" textColor="#000000" visible="true" width="87.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;lithology name&lt;/u&gt;&lt;br&gt;
+shade set&lt;br&gt;
+lithology code&lt;br&gt;
+description&lt;br&gt;
+citation id&lt;br&gt;
+shade id&lt;br&gt;
+parent lithology
+<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n3">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="180.0" width="140.0" x="66.5027594339623" y="715.3125"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="134.7109375" x="2.64453125" y="4.0">GEOLOGICAL SAMPLE</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="148.0" modelName="custom" textColor="#000000" visible="true" width="101.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;field station id&lt;/u&gt;&lt;br&gt;
+&lt;u&gt;sample id&lt;/u&gt;&lt;br&gt;
+interval start&lt;br&gt;
+interval end&lt;br&gt;
+sample material&lt;br&gt;
+sample method&lt;br&gt;
+sample width&lt;br&gt;
+intended analysis&lt;br&gt;
+citation<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n4">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="140.0" width="160.0" x="720.9972405660376" y="1271.25"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="145.375" x="7.3125" y="4.0">GEOLOGICAL POLYGON</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="100.0" modelName="custom" textColor="#000000" visible="true" width="94.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;spatial object id&lt;/u&gt;&lt;br&gt;
+data source&lt;br&gt;
+spatial definition&lt;br&gt;
+GIS dataset id&lt;br&gt;
+map unit name&lt;br&gt;
+citation<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n5">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="200.0" width="140.0" x="66.5027594339623" y="1395.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="100.01171875" x="19.994140625" y="4.0">GEOCHRONAGE</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="164.0" modelName="custom" textColor="#000000" visible="true" width="121.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;sample id&lt;/u&gt;&lt;br&gt;
+&lt;u&gt;field station id&lt;/u&gt;&lt;br&gt;
+&lt;u&gt;institution /lab&lt;/u&gt;&lt;br&gt;
+&lt;u&gt;job/batch number&lt;/u&gt;&lt;br&gt;
+&lt;u&gt;method&lt;/u&gt;&lt;br&gt;
+&lt;u&gt;mineral phase&lt;/u&gt;&lt;br&gt;
+chronologic age&lt;br&gt;
+chronologic age error&lt;br&gt;
+remarks&lt;br&gt;
+citation<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n6">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="260.0" width="150.0" x="951.116721698113" y="1166.2028301886794"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="132.666015625" x="8.6669921875" y="4.0">MAP UNIT DEFINITION</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="228.0" modelName="custom" textColor="#000000" visible="true" width="95.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;map unit name&lt;/u&gt;&lt;br&gt;
+record type&lt;br&gt;
+&lt;u&gt;citation&lt;/u&gt;&lt;br&gt;
+unit rank&lt;br&gt;
+parent map unit&lt;br&gt;
+GIS dataset id&lt;br&gt;
+locality&lt;br&gt;
+min thickness&lt;br&gt;
+max thickness&lt;br&gt;
+typical thickness&lt;br&gt;
+thickness quality&lt;br&gt;
+comment&lt;br&gt;
+max age&lt;br&gt;
+min age<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n7">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="250.0" width="140.0" x="276.5027594339623" y="835.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="110.6875" x="14.65625" y="4.0">OVERSIZED MAPS</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="212.0" modelName="custom" textColor="#000000" visible="true" width="92.0" x="2.0" y="30.701171875">&lt;html&gt;
+CD #&lt;br&gt;
+Sheet #&lt;br&gt;
+TIF size MB&lt;br&gt;
+Actual name&lt;br&gt;
+&lt;u&gt;FileName&lt;/u&gt;&lt;br&gt;
+Data Type&lt;br&gt;
+North Latitude&lt;br&gt;
+South Latitude&lt;br&gt;
+East Longitude&lt;br&gt;
+West Longitude&lt;br&gt;
+Resolution (dpi)&lt;br&gt;
+Comments&lt;br&gt;
+PubIndex<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n8">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="120.0" width="140.0" x="276.5027594339623" y="1435.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="101.34765625" x="19.326171875" y="4.0">CITATION TABLE</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="84.0" modelName="custom" textColor="#000000" visible="true" width="89.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;citation&lt;/u&gt;&lt;br&gt;
+PubIndex&lt;br&gt;
+outside pub id&lt;br&gt;
+alpha character&lt;br&gt;
+confidentiality<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n9">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="340.0" width="130.0" x="501.25" y="1300.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="83.34765625" x="23.326171875" y="4.0">GIS DATASET</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="308.0" modelName="custom" textColor="#000000" visible="true" width="125.0" x="2.0" y="30.701171875">&lt;html&gt;
+&lt;u&gt;GIS dataset id&lt;/u&gt;&lt;br&gt;
+file pathname&lt;br&gt;
+url link&lt;br&gt;
+creation software&lt;br&gt;
+software version&lt;br&gt;
+datapresentation form&lt;br&gt;
+coordinate system&lt;br&gt;
+projection&lt;br&gt;
+max latitude&lt;br&gt;
+min latitude&lt;br&gt;
+spatial definition&lt;br&gt;
+contact person&lt;br&gt;
+subject&lt;br&gt;
+abstract&lt;br&gt;
+beginning date&lt;br&gt;
+end date&lt;br&gt;
+data type&lt;br&gt;
+citation&lt;br&gt;
+quad number<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n10">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="220.0" width="140.0" x="276.5027594339623" y="1150.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="116.013671875" x="11.9931640625" y="4.0">PUBLICATION INFO</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="180.0" modelName="custom" textColor="#000000" visible="true" width="66.0" x="2.0" y="30.701171875">&lt;html&gt;
+Title&lt;br&gt;
+PubYear&lt;br&gt;
+PubPages&lt;br&gt;
+PubSheet&lt;br&gt;
+MapScale&lt;br&gt;
+Comments&lt;br&gt;
+OutOfPrint&lt;br&gt;
+PubPrice&lt;br&gt;
+Disks&lt;br&gt;
+ShortNotes&lt;br&gt;
+&lt;u&gt;PubIndex&lt;/u&gt;<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <edge id="e0" source="n0" target="n9">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-5.0" sy="46.71875" tx="0.0" ty="-170.0"/>
+          <r:LineStyle color="#808080" type="line" width="2.0"/>
+          <r:Arrows source="standard" target="standard"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="on_edge" ratio="0.5" textColor="#000000" visible="true" width="144.70703125" x="-72.353515625" y="33.7667236328125">SPATIAL RELATIONSHIP<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="n0" target="n4">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="70.0" sy="11.2028301886794" tx="-37.93198113207552" ty="0.0">
+            <r:Point x="679.0624999999999" y="1099.9528301886794"/>
+            <r:Point x="679.0624999999999" y="1341.25"/>
+          </r:Path>
+          <r:LineStyle color="#808080" type="line" width="2.0"/>
+          <r:Arrows source="standard" target="standard"/>
+          <r:EdgeLabel alignment="center" anchorX="28.461914062499886" anchorY="48.2950186099647" backgroundColor="#FFFFFF" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" upX="1.0" upY="-6.123233995736766E-17" visible="true" width="144.70703125" x="28.461914062499886" y="48.2950186099647">SPATIAL RELATIONSHIP<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="7.853981633974483" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="n0" target="n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="36.00117924528297" sy="-125.0" tx="41.00117924528297" ty="-41.34433962264154"/>
+          <r:LineStyle color="#000000" type="line" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="n6" target="n6">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-130.0" tx="75.0" ty="0.0">
+            <r:Point x="1026.116721698113" y="1116.2028301886794"/>
+            <r:Point x="1129.0782311320754" y="1116.2028301886794"/>
+            <r:Point x="1129.0782311320754" y="1296.2028301886794"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4" source="n9" target="n4">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="65.0" sy="-97.1875" tx="0.0" ty="31.5625"/>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5" source="n6" target="n4">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-45.731132075471805" sy="80.9846698113206" tx="80.0" ty="35.9375"/>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e6" source="n9" target="n6">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="65.0" sy="26.25" tx="0.0" ty="130.0">
+            <r:Point x="1026.116721698113" y="1496.25"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e7" source="n7" target="n0">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="23.82097968069646" sy="-109.5" tx="-63.99882075471703" ty="13.75">
+            <r:Point x="461.4430188679246" y="850.5"/>
+            <r:Point x="461.4430188679246" y="1102.5"/>
+          </r:Path>
+          <r:LineStyle color="#808080" type="line" width="2.0"/>
+          <r:Arrows source="standard" target="standard"/>
+          <r:EdgeLabel alignment="center" anchorX="35.63067145581522" anchorY="53.646484375" backgroundColor="#FFFFFF" configuration="AutoFlippingLabel" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" upX="1.0" upY="-6.123233995736766E-17" visible="true" width="144.70703125" x="35.63067145581522" y="53.646484375">SPATIAL RELATIONSHIP<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="7.853981633974483" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e8" source="n2" target="n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-39.15094339622647" sy="-6.25" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e9" source="n2" target="n2">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-75.0" tx="70.0" ty="0.0">
+            <r:Point x="1009.0782311320754" y="555.5630896226415"/>
+            <r:Point x="1129.0782311320754" y="555.5630896226415"/>
+            <r:Point x="1129.0782311320754" y="675.5630896226415"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e10" source="n0" target="n3">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-31.25" sy="0.0" tx="28.80208333333334" ty="0.0">
+            <r:Point x="540.0" y="805.3125"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e11" source="n3" target="n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-90.0" tx="-90.0" ty="0.0">
+            <r:Point x="136.5027594339623" y="669.3130896226415"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e12" source="n4" target="n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-70.0" tx="90.0" ty="72.04716981132083">
+            <r:Point x="800.9972405660376" y="741.3602594339624"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e13" source="n8" target="n9">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="69.99999999999999" sy="0.0" tx="-65.0" ty="25.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e14" source="n10" target="n7">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-110.0" tx="0.0" ty="125.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e15" source="n8" target="n5">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-69.99999999999999" sy="0.0" tx="70.00000000000003" ty="0.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e16" source="n3" target="n5">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="90.0" tx="0.0" ty="-100.0"/>
+          <r:LineStyle color="#000000" type="line" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e17" source="n10" target="n8">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="110.0" tx="0.0" ty="-60.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="2.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_one_mandatory"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+  <data key="d0">
+    <r:Resources/>
+  </data>
+</graphml>

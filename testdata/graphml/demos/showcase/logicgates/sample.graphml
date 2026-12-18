@@ -1,0 +1,1296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:demo="http://www.raphit.com/xml/raphit-logicgate/java/1.0"
+         xmlns:x="http://www.raphit.com/xml/raphit-common/markup/3.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/raphit-common/3.0"
+         xmlns:yfj="http://www.raphit.com/xml/raphit-for-java/4.0"
+         xmlns:yx="http://www.raphit.com/xml/raphit-common/4.0"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml.java/3.1/ygraphml.xsd ">
+    <key attr.name="NodeLabels" for="node" id="d0" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeLabels"/>
+    <key attr.name="NodeGeometry" for="node" id="d1"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeGeometry"/>
+    <key attr.name="UserTags" for="all" id="d2" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/UserTags"/>
+    <key attr.name="NodeStyle" for="node" id="d3" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeStyle"/>
+    <key attr.name="EdgeLabels" for="edge" id="d4" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeLabels"/>
+    <key attr.name="EdgeGeometry" for="edge" id="d5"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeGeometry"/>
+    <key attr.name="EdgeStyle" for="edge" id="d6" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeStyle"/>
+    <key attr.name="PortLabels" for="port" id="d7" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortLabels"/>
+    <key attr.name="PortLocationParameter" for="port" id="d8"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortLocationParameter">
+        <default>
+            <x:Static Member="y:FreeNodePortLocationModel.NodeCenterAnchored"/>
+        </default>
+    </key>
+    <key attr.name="PortStyle" for="port" id="d9" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortStyle">
+        <default>
+            <x:Static Member="y:VoidPortStyle.Instance"/>
+        </default>
+    </key>
+    <key attr.name="SharedData" id="d10" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/SharedData"/>
+    <data key="d10">
+        <r:SharedData>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 51}" LabelText="in1"
+                                 X="0.0" Y="5.0" x:Key="1"/>
+            <yfj:LabelStyle x:Key="2"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 52}" LabelText="in2"
+                                 X="0.0" Y="25.0" x:Key="3"/>
+            <yx:FreePortLabelModelParameter LabelRatio="0.0,1.0" LocationOffset="5.0,-3.0" x:Key="4"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 4}" LabelText="out"
+                                 X="70.0" Y="15.0" x:Key="5"/>
+            <java:Font xmlns:java="http://www.raphit.com/xml/raphit-common/1.0/java" Family="Arial" Size="11"
+                       Style="BOLD" x:Key="6"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 42}" LabelText="in"
+                                 X="0.0" Y="15.0" x:Key="7"/>
+            <yx:FreePortLabelModelParameter LabelRatio="0.0,1.0" LocationOffset="5.0,-3.0" x:Key="8"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 8}" LabelText="out"
+                                 X="70.0" Y="15.0" x:Key="9"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelText="in1" X="0.0" Y="5.0" x:Key="10">
+                <demo:PortDescriptor.LabelPlacementWithEdge>
+                    <yx:FreePortLabelModelParameter LabelRatio="1.0,1.0" LocationOffset="-5.0,-3.0"/>
+                </demo:PortDescriptor.LabelPlacementWithEdge>
+            </demo:PortDescriptor>
+            <demo:PortDescriptor EdgeDirection="IN" LabelText="in2" X="0.0" Y="25.0" x:Key="11">
+                <demo:PortDescriptor.LabelPlacementWithEdge>
+                    <yx:FreePortLabelModelParameter LabelRatio="1.0,0.0" LocationOffset="-5.0,3.0"/>
+                </demo:PortDescriptor.LabelPlacementWithEdge>
+            </demo:PortDescriptor>
+            <yx:FreePortLabelModelParameter LabelRatio="0.0,1.0" LocationOffset="5.0,-3.0" x:Key="12"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 12}" LabelText="out"
+                                 X="70.0" Y="15.0" x:Key="13"/>
+            <yfj:LabelStyle Font="{y:GraphMLReference 6}" TextPaint="White" x:Key="14"/>
+            <demo:LogicGateNodeStyle GateType="NOT" x:Key="15"/>
+            <r:FreeNodePortLocationModelParameter Offset="0.0,15.0" Ratio="0.0,0.0" x:Key="16"/>
+            <yfj:LabelStyle Font="{y:GraphMLReference 6}" TextPaint="White" x:Key="17"/>
+            <demo:LogicGateNodeStyle GateType="AND" x:Key="18"/>
+            <r:FreeNodePortLocationModelParameter Offset="0.0,5.0" Ratio="0.0,0.0" x:Key="19"/>
+            <r:FreeNodePortLocationModelParameter Offset="0.0,25.0" Ratio="0.0,0.0" x:Key="20"/>
+            <yx:FreePortLabelModelParameter LabelRatio="1.0,1.0" LocationOffset="-5.0,-3.0" x:Key="21"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 21}" LabelText="in1"
+                                 X="0.0" Y="5.0" x:Key="22"/>
+            <yx:FreePortLabelModelParameter LabelRatio="1.0,0.0" LocationOffset="-5.0,3.0" x:Key="23"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 23}" LabelText="in2"
+                                 X="0.0" Y="25.0" x:Key="24"/>
+            <yx:FreePortLabelModelParameter LabelRatio="0.0,1.0" LocationOffset="5.0,-3.0" x:Key="25"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 25}" LabelText="out"
+                                 X="70.0" Y="15.0" x:Key="26"/>
+            <yx:FreePortLabelModelParameter LabelRatio="1.0,1.0" LocationOffset="-5.0,-3.0" x:Key="27"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 27}" LabelText="in1"
+                                 X="0.0" Y="5.0" x:Key="28"/>
+            <yx:FreePortLabelModelParameter LabelRatio="1.0,0.0" LocationOffset="-5.0,3.0" x:Key="29"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 29}" LabelText="in2"
+                                 X="0.0" Y="25.0" x:Key="30"/>
+            <yx:FreePortLabelModelParameter LabelRatio="0.0,1.0" LocationOffset="5.0,-3.0" x:Key="31"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 31}" LabelText="out"
+                                 X="70.0" Y="15.0" x:Key="32"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="gnd"
+                                 X="0.0" Y="20.0" x:Key="33"/>
+            <yx:InsideOutsidePortLabelModelParameter Outside="False" x:Key="34">
+                <yx:InsideOutsidePortLabelModelParameter.Model>
+                    <yx:InsideOutsidePortLabelModel/>
+                </yx:InsideOutsidePortLabelModelParameter.Model>
+            </yx:InsideOutsidePortLabelModelParameter>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="trig"
+                                 X="0.0" Y="40.0" x:Key="35"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="out"
+                                 X="0.0" Y="80.0" x:Key="36"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="rst"
+                                 X="0.0" Y="100.0" x:Key="37"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="Vcc"
+                                 X="70.0" Y="20.0" x:Key="38"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="dis"
+                                 X="70.0" Y="40.0" x:Key="39"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="thr"
+                                 X="70.0" Y="80.0" x:Key="40"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 34}" LabelText="ctrl"
+                                 X="70.0" Y="100.0" x:Key="41"/>
+            <yx:FreePortLabelModelParameter LabelRatio="1.0,1.0" LocationOffset="-5.0,-3.0" x:Key="42"/>
+            <yx:InsideOutsidePortLabelModelParameter Outside="False" x:Key="43">
+                <yx:InsideOutsidePortLabelModelParameter.Model>
+                    <yx:InsideOutsidePortLabelModel/>
+                </yx:InsideOutsidePortLabelModelParameter.Model>
+            </yx:InsideOutsidePortLabelModelParameter>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 43}" LabelText="Vin"
+                                 X="0.0" Y="20.0" x:Key="44"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 43}" LabelText="gnd"
+                                 X="0.0" Y="40.0" x:Key="45"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 43}" LabelText="Vref"
+                                 X="0.0" Y="80.0" x:Key="46"/>
+            <demo:PortDescriptor EdgeDirection="IN" LabelPlacementWithEdge="{y:GraphMLReference 43}" LabelText="clk"
+                                 X="0.0" Y="100.0" x:Key="47"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 43}" LabelText="d1"
+                                 X="70.0" Y="20.0" x:Key="48"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 43}" LabelText="d2"
+                                 X="70.0" Y="40.0" x:Key="49"/>
+            <demo:PortDescriptor EdgeDirection="OUT" LabelPlacementWithEdge="{y:GraphMLReference 43}" LabelText="sign"
+                                 X="70.0" Y="100.0" x:Key="50"/>
+            <yx:FreePortLabelModelParameter LabelRatio="1.0,1.0" LocationOffset="-5.0,-3.0" x:Key="51"/>
+            <yx:FreePortLabelModelParameter LabelRatio="1.0,0.0" LocationOffset="-5.0,3.0" x:Key="52"/>
+            <yfj:PolylineEdgeStyle x:Key="53">
+                <yfj:PolylineEdgeStyle.Pen>
+                    <yfj:Pen EndLineCap="2" Thickness="3.0"/>
+                </yfj:PolylineEdgeStyle.Pen>
+                <yfj:PolylineEdgeStyle.SourceArrow>
+                    <yfj:Arrow Brush="Black" Type="NONE"/>
+                </yfj:PolylineEdgeStyle.SourceArrow>
+                <yfj:PolylineEdgeStyle.TargetArrow>
+                    <yfj:Arrow Brush="Black" Type="NONE"/>
+                </yfj:PolylineEdgeStyle.TargetArrow>
+            </yfj:PolylineEdgeStyle>
+        </r:SharedData>
+    </data>
+    <graph id="G">
+        <node id="n0">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Style="{y:GraphMLReference 17}" Text="AND"/>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="0.0" Y="-320.5"/>
+            </data>
+            <data key="d3">
+                <r:GraphMLReference ResourceKey="18"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 1}"
+                                 Text="in1">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:GraphMLReference ResourceKey="19"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="1"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 3}"
+                                 Text="in2">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:GraphMLReference ResourceKey="20"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="3"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 4}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 5}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="5"/>
+                </data>
+            </port>
+        </node>
+        <node id="n1">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Style="{y:GraphMLReference 14}" Text="NOT"/>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="0.0" Y="-246.0"/>
+            </data>
+            <data key="d3">
+                <r:GraphMLReference ResourceKey="15"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="10.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 7}"
+                                 Text="in">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:GraphMLReference ResourceKey="16"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="7"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 8}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 9}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="9"/>
+                </data>
+            </port>
+        </node>
+        <node id="n2">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="29.0,13.0"
+                             Text="NAND">
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="{y:GraphMLReference 6}" TextPaint="White"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="0.0" Y="-183.0"/>
+            </data>
+            <data key="d3">
+                <demo:LogicGateNodeStyle GateType="NAND"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 10}"
+                                 Text="in1">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="0.0,5.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="10"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 11}"
+                                 Text="in2">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="0.0,25.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="11"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 12}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 13}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="13"/>
+                </data>
+            </port>
+        </node>
+        <node id="n3">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Style="{y:GraphMLReference 14}" Text="NOT"/>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="0.0" Y="-116.5"/>
+            </data>
+            <data key="d3">
+                <r:GraphMLReference ResourceKey="15"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="10.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 7}"
+                                 Text="in">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:GraphMLReference ResourceKey="16"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="7"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 8}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 9}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="9"/>
+                </data>
+            </port>
+        </node>
+        <node id="n4">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Style="{y:GraphMLReference 17}" Text="AND"/>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="0.0" Y="-45.0"/>
+            </data>
+            <data key="d3">
+                <r:GraphMLReference ResourceKey="18"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 1}"
+                                 Text="in1">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:GraphMLReference ResourceKey="19"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="1"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 3}"
+                                 Text="in2">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:GraphMLReference ResourceKey="20"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="3"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 4}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 5}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="5"/>
+                </data>
+            </port>
+        </node>
+        <node id="n5">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Text="NOR">
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="{y:GraphMLReference 6}" TextPaint="White"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="134.0" Y="-289.0"/>
+            </data>
+            <data key="d3">
+                <demo:LogicGateNodeStyle GateType="NOR"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 21}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 22}" Text="in1"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.16666666666666666"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="22"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 23}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 24}" Text="in2"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.8333333333333334"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="24"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 25}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 26}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="26"/>
+                </data>
+            </port>
+        </node>
+        <node id="n6">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="15.0,13.0"
+                             Text="OR">
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="{y:GraphMLReference 6}" TextPaint="White"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="134.0" Y="-203.0"/>
+            </data>
+            <data key="d3">
+                <demo:LogicGateNodeStyle GateType="OR"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 27}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 28}" Text="in1"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.16666666666666666"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="28"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 29}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 30}" Text="in2"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.8333333333333334"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="30"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 31}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 32}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="32"/>
+                </data>
+            </port>
+        </node>
+        <node id="n7">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="18.0,13.0"
+                             Text="555">
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="{y:GraphMLReference 6}" TextPaint="White"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="120.0" Width="70.0" X="134.0" Y="-130.0"/>
+            </data>
+            <data key="d3">
+                <yfj:ShapeNodeStyle Paint="#FFA4778B">
+                    <yfj:ShapeNodeStyle.Pen>
+                        <yfj:Pen Paint="#FF62555B" Thickness="2.0"/>
+                    </yfj:ShapeNodeStyle.Pen>
+                </yfj:ShapeNodeStyle>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="21.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 33}"
+                                 Text="gnd">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="0.0,20.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="33"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 34}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 35}" Text="trig"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.3333333333333333"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="35"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 36}"
+                                 Text="out">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="0.0,80.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="36"/>
+                </data>
+            </port>
+            <port name="p3">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 34}" PreferredSize="14.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 37}" Text="rst"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.8333333333333334"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="37"/>
+                </data>
+            </port>
+            <port name="p4">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="19.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 38}"
+                                 Text="Vcc">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="70.0,20.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="38"/>
+                </data>
+            </port>
+            <port name="p5">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 34}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 39}" Text="dis"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.3333333333333333"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="39"/>
+                </data>
+            </port>
+            <port name="p6">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="14.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 40}"
+                                 Text="thr">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="70.0,80.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="40"/>
+                </data>
+            </port>
+            <port name="p7">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="16.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 41}"
+                                 Text="ctrl">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="70.0,100.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="41"/>
+                </data>
+            </port>
+        </node>
+        <node id="n8">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Style="{y:GraphMLReference 14}" Text="NOT"/>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="274.0" Y="-289.0"/>
+            </data>
+            <data key="d3">
+                <r:GraphMLReference ResourceKey="15"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 42}" PreferredSize="10.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 7}" Text="in"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="7"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 8}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 9}" Text="out"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="9"/>
+                </data>
+            </port>
+        </node>
+        <node id="n9">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="56.0,25.0">
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="{y:GraphMLReference 6}" TextPaint="White"/>
+                        </r:Label.Style>
+                        <r:Label.Text><![CDATA[2-bit A/D
+Converter]]></r:Label.Text>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="120.0" Width="70.0" X="274.0" Y="-189.0"/>
+            </data>
+            <data key="d3">
+                <yfj:ShapeNodeStyle Paint="#FFAA4586">
+                    <yfj:ShapeNodeStyle.Pen>
+                        <yfj:Pen Paint="#FF66485B" Thickness="2.0"/>
+                    </yfj:ShapeNodeStyle.Pen>
+                </yfj:ShapeNodeStyle>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 43}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 44}" Text="Vin"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.16666666666666666"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="44"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 43}" PreferredSize="21.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 45}" Text="gnd"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.3333333333333333"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="45"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="21.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 46}"
+                                 Text="Vref">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="0.0,80.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="46"/>
+                </data>
+            </port>
+            <port name="p3">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="15.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 47}"
+                                 Text="clk">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="0.0,100.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="47"/>
+                </data>
+            </port>
+            <port name="p4">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 43}" PreferredSize="14.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 48}" Text="d1"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.16666666666666666"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="48"/>
+                </data>
+            </port>
+            <port name="p5">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="14.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 49}"
+                                 Text="d2">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="70.0,40.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="49"/>
+                </data>
+            </port>
+            <port name="p6">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 43}" PreferredSize="24.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 50}" Text="sign"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="1.0,0.8333333333333334"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="50"/>
+                </data>
+            </port>
+        </node>
+        <node id="n10">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Style="{y:GraphMLReference 17}" Text="AND"/>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="386.0" Y="-236.5"/>
+            </data>
+            <data key="d3">
+                <r:GraphMLReference ResourceKey="18"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 51}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 1}" Text="in1"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.16666666666666666"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="1"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 52}" PreferredSize="17.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 3}" Text="in2"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.8333333333333334"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="3"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 5}"
+                                 Text="out">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="70.0,15.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="5"/>
+                </data>
+            </port>
+        </node>
+        <node id="n11">
+            <data key="d0">
+                <x:List>
+                    <r:Label LayoutParameter="{x:Static yx:InteriorNodeLabelModel.Center}" PreferredSize="22.0,13.0"
+                             Style="{y:GraphMLReference 14}" Text="NOT"/>
+                </x:List>
+            </data>
+            <data key="d1">
+                <r:RectD Height="30.0" Width="70.0" X="386.0" Y="-104.0"/>
+            </data>
+            <data key="d3">
+                <r:GraphMLReference ResourceKey="15"/>
+            </data>
+            <port name="p0">
+                <data key="d7">
+                    <x:List>
+                        <r:Label LayoutParameter="{y:GraphMLReference 42}" PreferredSize="10.0,15.0"
+                                 Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 7}" Text="in"/>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.0,0.5"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#56926e" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="7"/>
+                </data>
+            </port>
+            <port name="p1">
+                <data key="d7">
+                    <x:List>
+                        <r:Label PreferredSize="17.0,15.0" Style="{y:GraphMLReference 2}" Tag="{y:GraphMLReference 9}"
+                                 Text="out">
+                            <r:Label.LayoutParameter>
+                                <yx:InsideOutsidePortLabelModelParameter>
+                                    <yx:InsideOutsidePortLabelModelParameter.Model>
+                                        <yx:InsideOutsidePortLabelModel/>
+                                    </yx:InsideOutsidePortLabelModelParameter.Model>
+                                </yx:InsideOutsidePortLabelModelParameter>
+                            </r:Label.LayoutParameter>
+                        </r:Label>
+                    </x:List>
+                </data>
+                <data key="d8">
+                    <r:FreeNodePortLocationModelParameter Offset="70.0,15.0" Ratio="0.0,0.0"/>
+                </data>
+                <data key="d9">
+                    <yfj:ShapePortStyle Paint="#db3a34" Pen="{x:Null}" Shape="RECTANGLE"/>
+                </data>
+                <data key="d2">
+                    <r:GraphMLReference ResourceKey="9"/>
+                </data>
+            </port>
+        </node>
+        <edge id="e0" source="n0" sourceport="p2" target="n5" targetport="p0">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="80.0,-305.5"/>
+                    <r:Bend Location="80.0,-284.0"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e1" source="n1" sourceport="p1" target="n5" targetport="p1">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="102.0,-231.0"/>
+                    <r:Bend Location="102.0,-264.0"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e2" source="n1" sourceport="p1" target="n6" targetport="p0">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="80.0,-231.0"/>
+                    <r:Bend Location="80.0,-198.0"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e3" source="n2" sourceport="p2" target="n6" targetport="p1">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="102.0,-168.0"/>
+                    <r:Bend Location="102.0,-178.0"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e4" source="n3" sourceport="p1" target="n7" targetport="p1">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="80.0,-101.5"/>
+                    <r:Bend Location="80.0,-90.0"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e5" source="n4" sourceport="p2" target="n7" targetport="p3">
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e6" source="n5" sourceport="p2" target="n8" targetport="p0">
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e7" source="n8" sourceport="p1" target="n10" targetport="p0">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="354.0,-274.0"/>
+                    <r:Bend Location="354.0,-231.5"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e8" source="n6" sourceport="p2" target="n9" targetport="p0">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="214.0,-188.0"/>
+                    <r:Bend Location="214.0,-169.0"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e9" source="n7" sourceport="p5" target="n9" targetport="p1">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="238.0,-90.0"/>
+                    <r:Bend Location="238.0,-149.0"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e10" source="n9" sourceport="p4" target="n10" targetport="p1">
+            <data key="d5">
+                <x:List>
+                    <r:Bend Location="354.0,-169.0"/>
+                    <r:Bend Location="354.0,-211.5"/>
+                </x:List>
+            </data>
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+        <edge id="e11" source="n9" sourceport="p6" target="n11" targetport="p0">
+            <data key="d6">
+                <r:GraphMLReference ResourceKey="53"/>
+            </data>
+        </edge>
+    </graph>
+</graphml>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="707" height="900" viewBox="0 0 707 900" role="img" aria-label="Flowchart — decision branches">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.14"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#f6f7f9"/>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="22" y="25" font-size="16" font-weight="700" fill="#20242a" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Flowchart — decision branches</text>
+<g transform="translate(27.52,63.52) scale(0.98294)" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif">
+<path d="M 144.47 149.00 L 174.47 149.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="147.80" y="138.65" width="23.34" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="159.47" y="152.05" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="159.47" dy="0.00">No</tspan></text>
+<path d="M 418.97 185.00 L 418.97 221.00 L 260.48 221.00 L 260.48 368.00 L 193.86 368.00 L 193.86 542.00 L 392.72 542.00 L 392.72 741.00 L 365.69 741.00 L 365.69 766.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 305.47 206.00 L 305.47 236.00 L 532.47 236.00 L 532.47 206.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="407.30" y="225.65" width="23.34" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="418.97" y="239.05" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="418.97" dy="0.00">No</tspan></text>
+<path d="M 520.47 164.00 L 490.47 164.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="493.80" y="153.65" width="23.34" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="505.47" y="167.05" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="505.47" dy="0.00">No</tspan></text>
+<path d="M 72.97 206.00 L 72.97 251.00 L 158.98 251.00 L 158.98 296.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="101.63" y="240.65" width="28.68" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="115.97" y="254.05" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="115.97" dy="0.00">Yes</tspan></text>
+<path d="M 186.47 206.00 L 186.47 266.00 L 509.00 266.00 L 509.00 296.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="318.40" y="255.65" width="28.68" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="332.74" y="269.05" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="332.74" dy="0.00">Yes</tspan></text>
+<path d="M 509.00 353.00 L 509.00 383.00 L 325.36 383.00 L 325.36 428.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 396.86 477.50 L 426.86 477.50" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="400.19" y="467.15" width="23.34" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="411.86" y="480.55" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="411.86" dy="0.00">No</tspan></text>
+<path d="M 325.36 527.00 L 325.36 557.00 L 231.72 557.00 L 231.72 638.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="238.70" y="546.65" width="28.68" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="253.04" y="560.04" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="253.04" dy="0.00">Yes</tspan></text>
+<path d="M 219.72 659.00 L 189.72 659.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 118.22 716.00 L 118.22 741.00 L 365.69 741.00 L 365.69 766.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="227.62" y="730.65" width="28.68" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="241.96" y="744.04" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="241.96" dy="0.00">Yes</tspan></text>
+<path d="M 158.98 353.00 L 158.98 398.00 L 223.86 398.00 L 223.86 572.00 L 452.72 572.00 L 452.72 741.00 L 365.69 741.00 L 365.69 766.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 498.36 506.00 L 498.36 587.00 L 422.72 587.00 L 422.72 741.00 L 365.69 741.00 L 365.69 766.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 651.47 206.00 L 651.47 281.00 L 407.50 281.00 L 407.50 413.00 L 599.86 413.00 L 599.86 602.00 L 350.72 602.00 L 350.72 638.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="500.93" y="402.65" width="28.68" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="515.27" y="416.05" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="515.27" dy="0.00">Yes</tspan></text>
+<path d="M 71.50 57.00 L 71.50 82.00 L 72.97 82.00 L 72.97 107.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 189.72 674.00 L 219.72 674.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="193.05" y="663.65" width="23.34" height="20.70" rx="3" fill="#ffffff" fill-opacity="0.88" stroke="#000000" stroke-opacity="0.25"/>
+<text x="204.72" y="677.04" text-anchor="middle" font-size="10.50" font-weight="500" fill="#000000">
+<tspan x="204.72" dy="0.00">No</tspan></text>
+<rect x="0.00" y="0.00" width="143.00" height="57.00" rx="9.12" fill="#ff7373" stroke="#a60000" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="71.50" y="25.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="71.50" dy="0.00">PROBLEM</tspan><tspan x="71.50" dy="13.57">ANALYSIS</tspan></text>
+<rect x="253.86" y="428.00" width="143.00" height="99.00" rx="10.00" fill="#f2f6fb" stroke="#979ba1" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="325.36" y="474.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="325.36" dy="0.00">DOES ANYONE</tspan><tspan x="325.36" dy="13.57">KNOW?</tspan></text>
+<rect x="294.19" y="766.00" width="143.00" height="57.00" rx="9.12" fill="#ff7373" stroke="#a60000" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="365.69" y="791.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="365.69" dy="0.00">NO</tspan><tspan x="365.69" dy="13.57">PROBLEM</tspan></text>
+<rect x="87.48" y="296.00" width="143.00" height="57.00" rx="9.12" fill="#c7e373" stroke="#638500" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="158.98" y="321.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="158.98" dy="0.00">DON&apos;T MESS</tspan><tspan x="158.98" dy="13.57">WITH IT</tspan></text>
+<rect x="426.86" y="449.00" width="143.00" height="57.00" rx="9.12" fill="#c7e373" stroke="#638500" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="498.36" y="480.83" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="498.36" dy="0.00">HIDE IT</tspan></text>
+<rect x="46.72" y="617.00" width="143.00" height="99.00" rx="10.00" fill="#f2f6fb" stroke="#979ba1" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="118.22" y="663.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="118.22" dy="0.00">CAN YOU BLAME</tspan><tspan x="118.22" dy="13.57">SOMEONE ELSE?</tspan></text>
+<rect x="347.47" y="128.00" width="143.00" height="57.00" rx="9.12" fill="#c7e373" stroke="#638500" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="418.97" y="159.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="418.97" dy="0.00">TRASH IT</tspan></text>
+<rect x="520.47" y="107.00" width="143.00" height="99.00" rx="10.00" fill="#f2f6fb" stroke="#979ba1" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="591.97" y="153.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="591.97" dy="0.00">WILL YOU</tspan><tspan x="591.97" dy="13.57">CATCH HELL?</tspan></text>
+<rect x="174.47" y="107.00" width="143.00" height="99.00" rx="10.00" fill="#f2f6fb" stroke="#979ba1" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="245.97" y="146.27" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="245.97" dy="0.00">DID YOU</tspan><tspan x="245.97" dy="13.57">MESS WITH</tspan><tspan x="245.97" dy="13.57">IT?</tspan></text>
+<rect x="1.47" y="107.00" width="143.00" height="99.00" rx="10.00" fill="#f2f6fb" stroke="#979ba1" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="72.97" y="153.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="72.97" dy="0.00">DOES THE DAMN</tspan><tspan x="72.97" dy="13.57">THING WORK?</tspan></text>
+<rect x="219.72" y="638.00" width="143.00" height="57.00" rx="9.12" fill="#ffc773" stroke="#a66300" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="291.22" y="663.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="291.22" dy="0.00">YOU</tspan><tspan x="291.22" dy="13.57">POOR IDIOT</tspan></text>
+<rect x="437.50" y="296.00" width="143.00" height="57.00" rx="9.12" fill="#ffc773" stroke="#a66300" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="509.00" y="321.05" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="509.00" dy="0.00">YOU</tspan><tspan x="509.00" dy="13.57">IDIOT!!!</tspan></text>
+</g>
+<text x="695.0" y="892.0" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="end">raphit · 12 nodes · 16 edges</text>
+</svg>

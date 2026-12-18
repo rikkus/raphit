@@ -1,0 +1,100 @@
+{
+  "audit": {
+    "all_routed": true,
+    "bends": 0,
+    "crossings": 6,
+    "edge_count": 39,
+    "group_containment_violations": [],
+    "group_count": 0,
+    "node_count": 29,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [
+      [
+        13,
+        18
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        32,
+        10
+      ],
+      [
+        32,
+        19
+      ],
+      [
+        35,
+        1
+      ],
+      [
+        37,
+        8
+      ],
+      [
+        38,
+        18
+      ]
+    ],
+    "structural_issues": []
+  },
+  "effective": "route_straight_line",
+  "orientation": "top_to_bottom",
+  "requested": "route_straight_line",
+  "seed": 17,
+  "warnings": []
+}

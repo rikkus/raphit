@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="900" viewBox="0 0 854 900" role="img" aria-label="Orthogonal Directed — class diagram">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.14"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#f6f7f9"/>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="22" y="25" font-size="16" font-weight="700" fill="#20242a" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Orthogonal Directed — class diagram</text>
+<g transform="translate(25.33,61.33) scale(0.90471)" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif">
+<path d="M 61.75 110.00 L 61.75 429.00 L 164.73 429.00 L 164.73 444.00" fill="none" stroke="#475569" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 257.97 243.00 L 257.97 310.75 L 261.10 310.75 L 261.10 429.00 L 209.13 429.00 L 209.13 444.00" fill="none" stroke="#2f6db3" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 179.34 372.50 L 179.34 409.00 L 186.93 409.00 L 186.93 444.00" fill="none" stroke="#0f766e" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 278.67 110.00 L 278.67 176.00 L 214.01 176.00 L 214.01 297.50 L 263.53 297.50 L 263.53 427.00 L 231.33 427.00 L 231.33 444.00" fill="none" stroke="#7c3aed" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 271.84 243.00 L 271.84 276.00 L 374.67 276.00 L 374.67 309.00" fill="none" stroke="#b45309" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 494.50 125.00 L 494.50 158.00 L 519.25 158.00 L 519.25 191.00" fill="none" stroke="#be123c" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 519.25 243.00 L 519.25 784.00 L 499.38 784.00 L 499.38 799.00" fill="none" stroke="#475569" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 671.00 98.50 L 671.00 113.50 L 604.13 113.50 L 604.13 784.00 L 522.58 784.00 L 522.58 799.00" fill="none" stroke="#2f6db3" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 214.01 372.50 L 214.01 409.00 L 371.53 409.00 L 371.53 442.00" fill="none" stroke="#0f766e" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 125.25 110.00 L 125.25 140.00 L 258.67 140.00 L 258.67 158.00 L 308.57 158.00 L 308.57 258.00 L 409.88 258.00 L 409.88 297.50 L 441.63 297.50 L 441.63 628.00" fill="none" stroke="#7c3aed" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 371.53 562.00 L 371.53 595.00 L 463.38 595.00 L 463.38 628.00" fill="none" stroke="#b45309" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 463.38 733.00 L 463.38 766.00 L 476.18 766.00 L 476.18 799.00" fill="none" stroke="#be123c" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 316.33 110.00 L 316.33 784.00 L 452.98 784.00 L 452.98 799.00" fill="none" stroke="#475569" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 844.50 125.00 L 844.50 374.25 L 485.13 374.25 L 485.13 628.00" fill="none" stroke="#2f6db3" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 93.50 110.00 L 93.50 158.00 L 257.97 158.00 L 257.97 191.00" fill="none" stroke="#0f766e" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 244.10 243.00 L 244.10 276.00 L 196.67 276.00 L 196.67 312.50" fill="none" stroke="#7c3aed" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<rect x="132.53" y="444.00" width="131.00" height="116.00" rx="10.00" fill="#ffe373" stroke="#a68500" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="198.03" y="459.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="198.03" dy="0.00">Employee</tspan></text>
+<rect x="20.00" y="35.00" width="147.00" height="75.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="93.50" y="50.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="93.50" dy="0.00">Lecturer</tspan></text>
+<rect x="134.67" y="312.50" width="124.00" height="60.00" rx="9.60" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="196.67" y="328.19" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="196.67" dy="0.00">TutorAdmin</tspan></text>
+<rect x="221.47" y="191.00" width="73.00" height="52.00" rx="8.32" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="257.97" y="206.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="257.97" dy="0.00">Tutor</tspan></text>
+<rect x="231.00" y="35.00" width="133.00" height="75.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="297.50" y="50.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="297.50" dy="0.00">DepartmentAdmin</tspan></text>
+<rect x="322.67" y="309.00" width="104.00" height="67.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="374.67" y="324.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="374.67" dy="0.00">TimeSheet</tspan></text>
+<rect x="409.88" y="628.00" width="107.00" height="105.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="463.38" y="643.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="463.38" dy="0.00">Subject</tspan></text>
+<rect x="419.78" y="799.00" width="136.00" height="120.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="487.78" y="814.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="487.78" dy="0.00">Student</tspan></text>
+<rect x="455.25" y="191.00" width="128.00" height="52.00" rx="8.32" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="519.25" y="206.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="519.25" dy="0.00">Honours</tspan></text>
+<rect x="625.00" y="46.50" width="92.00" height="52.00" rx="8.32" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="671.00" y="62.19" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="671.00" dy="0.00">Pass</tspan></text>
+<rect x="428.00" y="20.00" width="133.00" height="105.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="494.50" y="35.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="494.50" dy="0.00">Project</tspan></text>
+<rect x="327.53" y="442.00" width="88.00" height="120.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="371.53" y="457.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="371.53" dy="0.00">TimeTable</tspan></text>
+<rect x="781.00" y="20.00" width="127.00" height="105.00" rx="10.00" fill="#dbd9c3" stroke="#7b785f" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="844.50" y="35.69" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="844.50" dy="0.00">Exam</tspan></text>
+</g>
+<text x="842.0" y="892.0" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="end">raphit · 13 nodes · 16 edges</text>
+</svg>

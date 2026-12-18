@@ -1,0 +1,688 @@
+{
+ "nodes": [
+  {
+   "id": "n0",
+   "center": {
+    "x": 600.0,
+    "y": 400.0
+   },
+   "width": 108.21,
+   "height": 72.14,
+   "parent": null,
+   "group": true,
+   "table": null,
+   "group_insets": {
+    "top": 26.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "raphit-project-tree",
+     "width": 210.0,
+     "height": 17.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n0",
+   "center": {
+    "x": 669.8382352941176,
+    "y": 709.7450399381603
+   },
+   "width": 36.38,
+   "height": 24.25,
+   "parent": 0,
+   "group": true,
+   "table": null,
+   "group_insets": {
+    "top": 26.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "lib",
+     "width": 21.0,
+     "height": 17.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n0::n0",
+   "center": {
+    "x": 669.8382352941176,
+    "y": 711.7450399381603
+   },
+   "width": 36.38,
+   "height": 24.25,
+   "parent": 1,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "raphit-core.jar\n(8mb)",
+     "width": 175.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1",
+   "center": {
+    "x": 254.55882352941177,
+    "y": 402.0
+   },
+   "width": 50.81,
+   "height": 33.87,
+   "parent": 0,
+   "group": true,
+   "table": null,
+   "group_insets": {
+    "top": 26.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "demos",
+     "width": 35.0,
+     "height": 17.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1::n0",
+   "center": {
+    "x": 140.5294117647059,
+    "y": 141.97391941116825
+   },
+   "width": 14.23,
+   "height": 9.49,
+   "parent": 3,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "src-neo4j\n(75kb)",
+     "width": 63.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1::n1",
+   "center": {
+    "x": 368.58823529411774,
+    "y": 141.97391941116825
+   },
+   "width": 16.97,
+   "height": 11.31,
+   "parent": 3,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "src-svg\n(181kb)",
+     "width": 49.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1::n2",
+   "center": {
+    "x": 140.5294117647059,
+    "y": 355.44655302741666
+   },
+   "width": 12.22,
+   "height": 8.14,
+   "parent": 3,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "README.html\n(35kb)",
+     "width": 77.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1::n3",
+   "center": {
+    "x": 368.58823529411774,
+    "y": 355.44655302741666
+   },
+   "width": 38.04,
+   "height": 25.36,
+   "parent": 3,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "src\n(10mb)",
+     "width": 42.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1::n4",
+   "center": {
+    "x": 178.51745020632634,
+    "y": 539.4589504243726
+   },
+   "width": 12.85,
+   "height": 8.56,
+   "parent": 3,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "src-pdf\n(45kb)",
+     "width": 49.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1::n5",
+   "center": {
+    "x": 178.51745020632634,
+    "y": 695.4863168081242
+   },
+   "width": 10.92,
+   "height": 7.28,
+   "parent": 3,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "build.xml\n(20kb)",
+     "width": 63.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n1::n6",
+   "center": {
+    "x": 406.57627373573814,
+    "y": 617.4726336162485
+   },
+   "width": 14.52,
+   "height": 9.68,
+   "parent": 3,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "src-fx\n(83kb)",
+     "width": 42.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n2",
+   "center": {
+    "x": 1015.2794117647059,
+    "y": 709.7450399381603
+   },
+   "width": 8.28,
+   "height": 5.52,
+   "parent": 0,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "README.html\n(5kb)",
+     "width": 77.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n3",
+   "center": {
+    "x": 669.8382352941177,
+    "y": 323.7450399381603
+   },
+   "width": 35.17,
+   "height": 23.45,
+   "parent": 0,
+   "group": true,
+   "table": null,
+   "group_insets": {
+    "top": 26.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "tutorials",
+     "width": 63.0,
+     "height": 17.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n3::n0",
+   "center": {
+    "x": 590.7279411764706,
+    "y": 181.28068963752756
+   },
+   "width": 24.0,
+   "height": 16.0,
+   "parent": 12,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "tutorial02_CustomStyles\n(1mb)",
+     "width": 161.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n3::n1",
+   "center": {
+    "x": 748.9485294117648,
+    "y": 181.28068963752756
+   },
+   "width": 21.23,
+   "height": 14.16,
+   "parent": 12,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "tutorial01_GettingStarted\n(555kb)",
+     "width": 175.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n3::n2",
+   "center": {
+    "x": 590.7279411764706,
+    "y": 472.5257295756878
+   },
+   "width": 7.47,
+   "height": 4.98,
+   "parent": 12,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "README.html\n(3kb)",
+     "width": 77.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n3::n3",
+   "center": {
+    "x": 748.9485294117648,
+    "y": 472.5257295756878
+   },
+   "width": 12.42,
+   "height": 8.28,
+   "parent": 12,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "resources\n(38kb)",
+     "width": 63.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n4",
+   "center": {
+    "x": 1015.2794117647059,
+    "y": 323.7450399381603
+   },
+   "width": 80.62,
+   "height": 53.75,
+   "parent": 0,
+   "group": true,
+   "table": null,
+   "group_insets": {
+    "top": 26.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "doc",
+     "width": 21.0,
+     "height": 17.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n4::n0",
+   "center": {
+    "x": 936.1691176470588,
+    "y": 181.28068963752756
+   },
+   "width": 47.7,
+   "height": 31.8,
+   "parent": 17,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "api\n(31mb)",
+     "width": 42.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n4::n1",
+   "center": {
+    "x": 1094.389705882353,
+    "y": 181.28068963752756
+   },
+   "width": 10.7,
+   "height": 7.13,
+   "parent": 17,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "documentation-style.css\n(18kb)",
+     "width": 161.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n4::n2",
+   "center": {
+    "x": 936.1691176470588,
+    "y": 472.5257295756878
+   },
+   "width": 61.11,
+   "height": 40.74,
+   "parent": 17,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "javadoc\n(107mb)",
+     "width": 49.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  },
+  {
+   "id": "n0::n4::n3",
+   "center": {
+    "x": 1094.389705882353,
+    "y": 472.5257295756878
+   },
+   "width": 19.4,
+   "height": 12.93,
+   "parent": 17,
+   "group": false,
+   "table": null,
+   "group_insets": {
+    "top": 16.0,
+    "left": 12.0,
+    "bottom": 12.0,
+    "right": 12.0
+   },
+   "row": null,
+   "column": null,
+   "style": null,
+   "color": null,
+   "labels": [
+    {
+     "text": "readme\n(353kb)",
+     "width": 49.0,
+     "height": 34.0,
+     "dx": 0.0,
+     "dy": 0.0
+    }
+   ]
+  }
+ ],
+ "edges": [],
+ "tables": []
+}

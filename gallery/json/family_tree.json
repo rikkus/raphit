@@ -1,0 +1,1036 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "center": {
+        "x": 295.0,
+        "y": 92.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "John Fitzgerald Kennedy",
+          "width": 140.083984375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "center": {
+        "x": 555.0,
+        "y": 92.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ccccff",
+      "labels": [
+        {
+          "text": "Jaqueline Lee Bouvier",
+          "width": 126.0859375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "center": {
+        "x": 164.96620416488759,
+        "y": 17.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "John Vernou Bouvier III",
+          "width": 129.408203125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "center": {
+        "x": 424.9662041648876,
+        "y": 17.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ccccff",
+      "labels": [
+        {
+          "text": "Janet Norton Lee",
+          "width": 96.0625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "center": {
+        "x": 215.01653408012248,
+        "y": 167.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ccccff",
+      "labels": [
+        {
+          "text": "Caroline Bouvier Kennedy",
+          "width": 146.751953125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "center": {
+        "x": 425.0165340801224,
+        "y": 167.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "John Fitzgerald Kennedy",
+          "width": 136.75,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "center": {
+        "x": 635.0165340801225,
+        "y": 167.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "Patrick Bouvier Kennedy",
+          "width": 135.40234375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "center": {
+        "x": 634.9662041648876,
+        "y": 17.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "Joseph Patrick Kennedy",
+          "width": 133.41015625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "center": {
+        "x": 1051.0548124732675,
+        "y": 17.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ccccff",
+      "labels": [
+        {
+          "text": "Rose Elizabeth Fitzgerald",
+          "width": 140.734375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "center": {
+        "x": 85.0,
+        "y": 92.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "Joseph Patrick Kennedy Jr",
+          "width": 146.740234375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "center": {
+        "x": 785.0,
+        "y": 92.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ccccff",
+      "labels": [
+        {
+          "text": "Rosemary Kennedy",
+          "width": 109.38671875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "center": {
+        "x": 995.0,
+        "y": 92.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ccccff",
+      "labels": [
+        {
+          "text": "Kathleen Kennedy",
+          "width": 102.080078125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n12",
+      "center": {
+        "x": 1205.0,
+        "y": 92.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ccccff",
+      "labels": [
+        {
+          "text": "Eunice Mary Kennedy",
+          "width": 121.3984375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n13",
+      "center": {
+        "x": 1471.0548124732677,
+        "y": 17.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "Robert Sargent Shriver Jr",
+          "width": 140.0546875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n14",
+      "center": {
+        "x": 1261.054812473267,
+        "y": 17.5
+      },
+      "width": 170.0,
+      "height": 35.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "BevelNode2",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "Aristotle Onassis",
+          "width": 94.029296875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n15",
+      "center": {
+        "x": 425.0,
+        "y": 80.0
+      },
+      "width": 10.0,
+      "height": 10.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n16",
+      "center": {
+        "x": 764.9662041648876,
+        "y": 5.0
+      },
+      "width": 10.0,
+      "height": 10.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n17",
+      "center": {
+        "x": 655.0,
+        "y": 80.0
+      },
+      "width": 10.0,
+      "height": 10.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n18",
+      "center": {
+        "x": 294.9662041648876,
+        "y": 5.0
+      },
+      "width": 10.0,
+      "height": 10.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n19",
+      "center": {
+        "x": 1305.0,
+        "y": 80.0
+      },
+      "width": 10.0,
+      "height": 10.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#000000",
+      "labels": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "source": 0,
+      "target": 15,
+      "directed": false,
+      "route": [
+        {
+          "x": 380.0,
+          "y": 80.0
+        },
+        {
+          "x": 420.0,
+          "y": 80.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e1",
+      "source": 1,
+      "target": 15,
+      "directed": false,
+      "route": [
+        {
+          "x": 470.0,
+          "y": 80.0
+        },
+        {
+          "x": 430.0,
+          "y": 80.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e2",
+      "source": 15,
+      "target": 4,
+      "directed": false,
+      "route": [
+        {
+          "x": 425.0,
+          "y": 85.0
+        },
+        {
+          "x": 425.0,
+          "y": 125.0
+        },
+        {
+          "x": 215.01653408012248,
+          "y": 125.0
+        },
+        {
+          "x": 215.01653408012248,
+          "y": 150.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e3",
+      "source": 15,
+      "target": 5,
+      "directed": false,
+      "route": [
+        {
+          "x": 425.0,
+          "y": 85.0
+        },
+        {
+          "x": 425.0,
+          "y": 125.0
+        },
+        {
+          "x": 425.0165340801224,
+          "y": 125.0
+        },
+        {
+          "x": 425.0165340801224,
+          "y": 150.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e4",
+      "source": 15,
+      "target": 6,
+      "directed": false,
+      "route": [
+        {
+          "x": 425.0,
+          "y": 85.0
+        },
+        {
+          "x": 425.0,
+          "y": 125.0
+        },
+        {
+          "x": 635.0165340801225,
+          "y": 125.0
+        },
+        {
+          "x": 635.0165340801225,
+          "y": 150.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e5",
+      "source": 7,
+      "target": 16,
+      "directed": false,
+      "route": [
+        {
+          "x": 719.9662041648876,
+          "y": 5.0
+        },
+        {
+          "x": 759.9662041648876,
+          "y": 5.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e6",
+      "source": 8,
+      "target": 16,
+      "directed": false,
+      "route": [
+        {
+          "x": 966.0548124732675,
+          "y": 5.0
+        },
+        {
+          "x": 769.9662041648876,
+          "y": 5.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e7",
+      "source": 16,
+      "target": 9,
+      "directed": false,
+      "route": [
+        {
+          "x": 764.9662041648876,
+          "y": 10.0
+        },
+        {
+          "x": 764.9662041648876,
+          "y": 50.0
+        },
+        {
+          "x": 85.0,
+          "y": 50.0
+        },
+        {
+          "x": 85.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e8",
+      "source": 16,
+      "target": 0,
+      "directed": false,
+      "route": [
+        {
+          "x": 764.9662041648876,
+          "y": 10.0
+        },
+        {
+          "x": 764.9662041648876,
+          "y": 50.0
+        },
+        {
+          "x": 295.0,
+          "y": 50.0
+        },
+        {
+          "x": 295.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e9",
+      "source": 16,
+      "target": 10,
+      "directed": false,
+      "route": [
+        {
+          "x": 764.9662041648876,
+          "y": 10.0
+        },
+        {
+          "x": 764.9662041648876,
+          "y": 50.0
+        },
+        {
+          "x": 785.0,
+          "y": 50.0
+        },
+        {
+          "x": 785.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e10",
+      "source": 16,
+      "target": 11,
+      "directed": false,
+      "route": [
+        {
+          "x": 764.9662041648876,
+          "y": 10.0
+        },
+        {
+          "x": 764.9662041648876,
+          "y": 50.0
+        },
+        {
+          "x": 995.0,
+          "y": 50.0
+        },
+        {
+          "x": 995.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e11",
+      "source": 16,
+      "target": 12,
+      "directed": false,
+      "route": [
+        {
+          "x": 764.9662041648876,
+          "y": 10.0
+        },
+        {
+          "x": 764.9662041648876,
+          "y": 50.0
+        },
+        {
+          "x": 1205.0,
+          "y": 50.0
+        },
+        {
+          "x": 1205.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e12",
+      "source": 14,
+      "target": 17,
+      "directed": false,
+      "route": [
+        {
+          "x": 1261.054812473267,
+          "y": 35.0
+        },
+        {
+          "x": 1261.054812473267,
+          "y": 55.0
+        },
+        {
+          "x": 655.0,
+          "y": 55.0
+        },
+        {
+          "x": 655.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e13",
+      "source": 1,
+      "target": 17,
+      "directed": false,
+      "route": [
+        {
+          "x": 640.0,
+          "y": 80.0
+        },
+        {
+          "x": 650.0,
+          "y": 80.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e14",
+      "source": 2,
+      "target": 18,
+      "directed": false,
+      "route": [
+        {
+          "x": 249.96620416488759,
+          "y": 5.0
+        },
+        {
+          "x": 289.9662041648876,
+          "y": 5.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e15",
+      "source": 3,
+      "target": 18,
+      "directed": false,
+      "route": [
+        {
+          "x": 339.9662041648876,
+          "y": 5.0
+        },
+        {
+          "x": 299.9662041648876,
+          "y": 5.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e16",
+      "source": 18,
+      "target": 1,
+      "directed": false,
+      "route": [
+        {
+          "x": 294.9662041648876,
+          "y": 10.0
+        },
+        {
+          "x": 294.9662041648876,
+          "y": 50.0
+        },
+        {
+          "x": 555.0,
+          "y": 50.0
+        },
+        {
+          "x": 555.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e17",
+      "source": 13,
+      "target": 19,
+      "directed": false,
+      "route": [
+        {
+          "x": 1471.0548124732677,
+          "y": 35.0
+        },
+        {
+          "x": 1471.0548124732677,
+          "y": 65.0
+        },
+        {
+          "x": 1305.0,
+          "y": 65.0
+        },
+        {
+          "x": 1305.0,
+          "y": 75.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e18",
+      "source": 12,
+      "target": 19,
+      "directed": false,
+      "route": [
+        {
+          "x": 1290.0,
+          "y": 80.0
+        },
+        {
+          "x": 1300.0,
+          "y": 80.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    }
+  ],
+  "tables": []
+}

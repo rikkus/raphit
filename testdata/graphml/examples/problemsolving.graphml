@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/graphml" xmlns:raphit="http://www.raphit.com/xml/raphit/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  
+  <key for="graphml" id="d0" raphit.type="resources"/>
+  <key for="port" id="d1" raphit.type="portgraphics"/>
+  <key for="port" id="d2" raphit.type="portgeometry"/>
+  <key for="port" id="d3" raphit.type="portuserdata"/>
+  <key attr.name="url" attr.type="string" for="node" id="d4"/>
+  <key attr.name="description" attr.type="string" for="node" id="d5"/>
+  <key for="node" id="d6" raphit.type="nodegraphics"/>
+  <key attr.name="url" attr.type="string" for="edge" id="d7"/>
+  <key attr.name="description" attr.type="string" for="edge" id="d8"/>
+  <key for="edge" id="d9" raphit.type="edgegraphics"/>
+  <graph edgedefault="directed" id="G">
+    <node id="n0">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.display">
+          <r:Geometry height="57.0" width="143.0" x="104.5" y="148.5"/>
+          <r:Fill color="#FF9900" color2="#FFCC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="46.0" x="48.5" y="11.798828125">YOU
+IDIOT!!!<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="0.0" nodeRatioX="0.16083916083916083" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n1">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.display">
+          <r:Geometry height="57.0" width="143.0" x="104.5" y="432.5"/>
+          <r:Fill color="#FF9900" color2="#FFCC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="74.669921875" x="34.1650390625" y="11.798828125">YOU
+POOR IDIOT<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n2">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.decision">
+          <r:Geometry height="99.0" width="143.0" x="104.5" y="-156.5"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="104.0078125" x="19.49609375" y="32.798828125">DOES THE DAMN
+THING WORK?<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.5" nodeRatioX="0.0" nodeRatioY="0.16869870580808077" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n3">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.decision">
+          <r:Geometry height="99.0" width="143.0" x="104.5" y="-4.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="48.103515625" modelName="custom" textColor="#000000" visible="true" width="71.998046875" x="35.5009765625" y="25.4482421875">DID YOU
+MESS WITH
+IT?<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n4">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.decision">
+          <r:Geometry height="99.0" width="143.0" x="-71.5" y="411.5"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="85.357421875" x="28.8212890625" y="32.798828125">WILL YOU
+CATCH HELL?<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.5" nodeRatioX="0.0" nodeRatioY="0.16869870580808077" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n5">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.process">
+          <r:Geometry height="57.0" width="143.0" x="-71.5" y="555.1666666666666"/>
+          <r:Fill color="#808000" color2="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="58.66796875" x="42.166015625" y="19.1494140625">TRASH IT<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.5" nodeRatioX="0.0" nodeRatioY="0.16404536732456143" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n6">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.decision">
+          <r:Geometry height="99.0" width="143.0" x="104.5" y="534.1666666666666"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="106.03515625" x="18.482421875" y="32.798828125">CAN YOU BLAME
+SOMEONE ELSE?<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.5" nodeRatioX="0.0" nodeRatioY="0.16869870580808077" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n7">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.process">
+          <r:Geometry height="57.0" width="143.0" x="314.5" y="432.5"/>
+          <r:Fill color="#808000" color2="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="46.66796875" x="48.166015625" y="19.1494140625">HIDE IT<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="0.5" nodeRatioX="0.16317471590909094" nodeRatioY="0.16404536732456143" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n8">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.process">
+          <r:Geometry height="57.0" width="143.0" x="431.0" y="17.0"/>
+          <r:Fill color="#808000" color2="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="77.62890625" x="32.685546875" y="11.798828125">DON'T MESS
+WITH IT<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n9">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.terminator">
+          <r:Geometry height="57.0" width="143.0" x="104.5" y="677.8333333333333"/>
+          <r:Fill color="#FF0000" color2="#800000" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="16" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="43.203125" modelName="custom" textColor="#FFFFFF" visible="true" width="82.2421875" x="30.37890625" y="6.8984375">NO
+PROBLEM<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n10">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.decision">
+          <r:Geometry height="99.0" width="143.0" x="104.5" y="259.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="custom" textColor="#000000" visible="true" width="92.01953125" x="25.490234375" y="32.798828125">DOES ANYONE
+KNOW?<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.5" nodeRatioX="0.0" nodeRatioY="0.16869870580808077" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n11">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.flowchart.start1">
+          <r:Geometry height="57.0" width="143.0" x="104.5" y="-267.0"/>
+          <r:Fill color="#FF0000" color2="#800000" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="38.302734375" modelName="custom" textColor="#FFFFFF" visible="true" width="72.4755859375" x="35.26220703125" y="9.3486328125">PROBLEM
+ANALYSIS<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <edge id="e0" source="n2" target="n3">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="22.0" x="-11.0" y="17.4188232421875">NO<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="n5" target="n9">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="23.318181818181873" tx="0.0" ty="0.0">
+            <r:Point x="0.0" y="706.3333333333333"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="4.0" x="45.68749999999999" y="92.15791829427076">
+            <r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.4891025641025641" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="n3" target="n4">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="0.0" y="45.5"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="22.0" x="-115.45703125" y="169.0869140625">NO<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5074301075567429" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="n4" target="n5">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="22.0" x="-11.0" y="12.978841145833258">NO<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.49999999999999645" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4" source="n2" target="n8">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="502.5" y="-106.5"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="28.01171875" x="118.17462158203273" y="-9.148165599127822">YES<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.47906545614050233" segment="0"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5" source="n3" target="n0">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="28.01171875" x="-14.005859375" y="17.4263916015625">YES<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e6" source="n0" target="n10">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="4.0" x="-2.0" y="24.7733154296875">
+            <r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e7" source="n10" target="n7">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="386.0" y="308.5"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="22.0" x="62.817138671875" y="-9.3505859375">NO<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.4719387755102041" segment="0"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e8" source="n10" target="n1">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="28.01171875" x="-14.005859375" y="27.9188232421875">YES<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e9" source="n1" target="n6">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="4.0" x="-2.0" y="20.352864583333258">
+            <r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.49999999999999817" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e10" source="n6" target="n9">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="28.01171875" x="-14.005859375" y="12.97882080078125">YES<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5000000000000036" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e11" source="n8" target="n9">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="3.5938864628820966" ty="13.00509461426509">
+            <r:Point x="502.5" y="719.3384279475983"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="4.0" x="-2.0" y="325.2301270597367">
+            <r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5016644775772253" segment="0"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e12" source="n7" target="n9">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="1.362445414847116" ty="-12.656477438136562">
+            <r:Point x="386.0" y="693.6768558951967"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="right" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" hasText="false" height="4.0" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="4.0" x="-2.0" y="104.66276876791085">
+            <r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5053885634557675" segment="0"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e13" source="n6" target="n1">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="275.0" y="583.6666666666666"/>
+            <r:Point x="275.0" y="460.0"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="22.0" x="16.50537109375" y="-71.18393961588549">NO<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5000000000000004" segment="1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e14" source="n4" target="n1">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:BendStyle smoothed="true"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e15" source="n11" target="n2">
+      <data key="d9">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+  <data key="d0">
+    <r:Resources/>
+  </data>
+</graphml>

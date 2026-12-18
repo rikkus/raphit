@@ -1,0 +1,2532 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "center": {
+        "x": 366.0,
+        "y": 326.8505859375
+      },
+      "width": 732.0,
+      "height": 653.701171875,
+      "parent": null,
+      "group": true,
+      "table": null,
+      "group_insets": {
+        "top": 26.701171875,
+        "left": 15.0,
+        "bottom": 15.0,
+        "right": 15.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#999999",
+      "labels": [
+        {
+          "text": "cytosol",
+          "width": 41.34765625,
+          "height": 18.701171875,
+          "dx": 409.326171875,
+          "dy": -235.6494140625
+        }
+      ]
+    },
+    {
+      "id": "n0::n0",
+      "center": {
+        "x": 422.5,
+        "y": 606.701171875
+      },
+      "width": 18.0,
+      "height": 18.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::n1",
+      "center": {
+        "x": 152.30434782608694,
+        "y": 278.701171875
+      },
+      "width": 18.0,
+      "height": 18.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Process",
+      "color": "#ffffff",
+      "labels": []
+    },
+    {
+      "id": "n0::n2",
+      "center": {
+        "x": 36.0,
+        "y": 373.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "ADP",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n3",
+      "center": {
+        "x": 106.0,
+        "y": 373.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "ATP",
+          "width": 27.337890625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n4",
+      "center": {
+        "x": 196.0,
+        "y": 373.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "IRS1-4",
+          "width": 41.34765625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n5",
+      "center": {
+        "x": 316.0,
+        "y": 126.701171875
+      },
+      "width": 18.0,
+      "height": 18.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Process",
+      "color": "#ffffff",
+      "labels": []
+    },
+    {
+      "id": "n0::n6",
+      "center": {
+        "x": 316.0,
+        "y": 47.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "Grb2",
+          "width": 30.677734375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n7",
+      "center": {
+        "x": 316.0,
+        "y": 205.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "Grb2",
+          "width": 30.677734375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n8",
+      "center": {
+        "x": 480.5,
+        "y": 606.701171875
+      },
+      "width": 18.0,
+      "height": 18.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::n9",
+      "center": {
+        "x": 603.967216922005,
+        "y": 453.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "SOS",
+          "width": 29.341796875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n10",
+      "center": {
+        "x": 449.0,
+        "y": 102.701171875
+      },
+      "width": 106.0,
+      "height": 150.0,
+      "parent": 0,
+      "group": true,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": null,
+      "labels": []
+    },
+    {
+      "id": "n0::n10::n0",
+      "center": {
+        "x": 449.0,
+        "y": 64.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 11,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "SOS",
+          "width": 29.341796875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n10::n1",
+      "center": {
+        "x": 449.0,
+        "y": 144.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 11,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "Grb2",
+          "width": 30.677734375,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n11",
+      "center": {
+        "x": 551.0,
+        "y": 278.701171875
+      },
+      "width": 18.0,
+      "height": 18.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Process",
+      "color": "#ffffff",
+      "labels": []
+    },
+    {
+      "id": "n0::n12",
+      "center": {
+        "x": 406.0,
+        "y": 373.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "GDP",
+          "width": 30.00390625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n13",
+      "center": {
+        "x": 496.0,
+        "y": 373.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "RAS",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n14",
+      "center": {
+        "x": 606.0,
+        "y": 373.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "RAS",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n15",
+      "center": {
+        "x": 696.0,
+        "y": 373.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "GTP",
+          "width": 28.66796875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n16",
+      "center": {
+        "x": 74.75,
+        "y": 617.701171875
+      },
+      "width": 117.5,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Phenotype",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "gene transcription",
+          "width": 99.390625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n17",
+      "center": {
+        "x": 181.0,
+        "y": 442.701171875
+      },
+      "width": 18.0,
+      "height": 18.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Process",
+      "color": "#ffffff",
+      "labels": []
+    },
+    {
+      "id": "n0::n18",
+      "center": {
+        "x": 36.0,
+        "y": 537.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "ADP",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n19",
+      "center": {
+        "x": 126.0,
+        "y": 537.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "c-Fos",
+          "width": 34.0,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n20",
+      "center": {
+        "x": 236.0,
+        "y": 537.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "c-Fos",
+          "width": 34.0,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n21",
+      "center": {
+        "x": 326.0,
+        "y": 537.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "ATP",
+          "width": 27.337890625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n22",
+      "center": {
+        "x": 56.0,
+        "y": 209.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "RSK",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n23",
+      "center": {
+        "x": 145.1153846153846,
+        "y": 126.701171875
+      },
+      "width": 18.0,
+      "height": 18.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Process",
+      "color": "#ffffff",
+      "labels": []
+    },
+    {
+      "id": "n0::n24",
+      "center": {
+        "x": 144.3461538461538,
+        "y": 47.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "RSK",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n25",
+      "center": {
+        "x": 213.5,
+        "y": 617.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "ERK",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n26",
+      "center": {
+        "x": 146.0,
+        "y": 209.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "ADP",
+          "width": 28.673828125,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n27",
+      "center": {
+        "x": 216.0,
+        "y": 209.701171875
+      },
+      "width": 40.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.SimpleChemical",
+      "color": "#ffcc99",
+      "labels": [
+        {
+          "text": "ATP",
+          "width": 27.337890625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n28",
+      "center": {
+        "x": 306.0,
+        "y": 373.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "IRS1-4",
+          "width": 41.34765625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n29",
+      "center": {
+        "x": 454.9836084610025,
+        "y": 473.701171875
+      },
+      "width": 137.96721692200504,
+      "height": 80.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Submap",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "MAPK\ncascade",
+          "width": 48.6953125,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n0::n30",
+      "center": {
+        "x": 333.5,
+        "y": 617.701171875
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 0,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "IGFR",
+          "width": 32.6640625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "center": {
+        "x": 56.0,
+        "y": 735.5517578125
+      },
+      "width": 112.0,
+      "height": 83.701171875,
+      "parent": null,
+      "group": true,
+      "table": null,
+      "group_insets": {
+        "top": 26.701171875,
+        "left": 15.0,
+        "bottom": 15.0,
+        "right": 15.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": "#999999",
+      "labels": [
+        {
+          "text": "extracellular",
+          "width": 68.693359375,
+          "height": 18.701171875,
+          "dx": 30.6533203125,
+          "dy": -50.6494140625
+        }
+      ]
+    },
+    {
+      "id": "n1::n0",
+      "center": {
+        "x": 56.0,
+        "y": 741.40234375
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 34,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "IGF",
+          "width": 23.998046875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "center": {
+        "x": 825.0,
+        "y": 75.0
+      },
+      "width": 106.0,
+      "height": 150.0,
+      "parent": null,
+      "group": true,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": null,
+      "color": null,
+      "labels": []
+    },
+    {
+      "id": "n2::n0",
+      "center": {
+        "x": 825.0,
+        "y": 37.0
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 36,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "IGFR",
+          "width": 32.6640625,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n2::n1",
+      "center": {
+        "x": 825.0,
+        "y": 117.0
+      },
+      "width": 80.0,
+      "height": 40.0,
+      "parent": 36,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.sbgn.Macromolecule",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "IGF",
+          "width": 23.998046875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "source": 1,
+      "target": 36,
+      "directed": true,
+      "route": [
+        {
+          "x": 427.0,
+          "y": 597.701171875
+        },
+        {
+          "x": 427.0,
+          "y": 593.351171875
+        },
+        {
+          "x": 427.1260000000001,
+          "y": 592.2171718750001
+        },
+        {
+          "x": 427.50399999999996,
+          "y": 591.335171875
+        },
+        {
+          "x": 428.13399999999996,
+          "y": 590.705171875
+        },
+        {
+          "x": 429.016,
+          "y": 590.327171875
+        },
+        {
+          "x": 430.15,
+          "y": 590.201171875
+        },
+        {
+          "x": 794.0,
+          "y": 590.201171875
+        },
+        {
+          "x": 795.6200000000001,
+          "y": 590.021171875
+        },
+        {
+          "x": 796.8799999999999,
+          "y": 589.481171875
+        },
+        {
+          "x": 797.78,
+          "y": 588.581171875
+        },
+        {
+          "x": 798.3199999999999,
+          "y": 587.321171875
+        },
+        {
+          "x": 798.5,
+          "y": 585.701171875
+        },
+        {
+          "x": 798.5,
+          "y": 150.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e1",
+      "source": 35,
+      "target": 1,
+      "directed": false,
+      "route": [
+        {
+          "x": 96.0,
+          "y": 731.40234375
+        },
+        {
+          "x": 413.5,
+          "y": 731.40234375
+        },
+        {
+          "x": 415.1200000000001,
+          "y": 731.2223437500002
+        },
+        {
+          "x": 416.38,
+          "y": 730.6823437500001
+        },
+        {
+          "x": 417.28,
+          "y": 729.78234375
+        },
+        {
+          "x": 417.82000000000005,
+          "y": 728.52234375
+        },
+        {
+          "x": 418.0,
+          "y": 726.90234375
+        },
+        {
+          "x": 418.0,
+          "y": 615.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e2",
+      "source": 36,
+      "target": 2,
+      "directed": true,
+      "route": [
+        {
+          "x": 772.0,
+          "y": 112.5
+        },
+        {
+          "x": 767.65,
+          "y": 112.5
+        },
+        {
+          "x": 766.5160000000002,
+          "y": 112.62600000000003
+        },
+        {
+          "x": 765.634,
+          "y": 113.004
+        },
+        {
+          "x": 765.0039999999999,
+          "y": 113.634
+        },
+        {
+          "x": 764.626,
+          "y": 114.51600000000002
+        },
+        {
+          "x": 764.5,
+          "y": 115.65
+        },
+        {
+          "x": 764.5,
+          "y": 257.701171875
+        },
+        {
+          "x": 764.32,
+          "y": 259.32117187500006
+        },
+        {
+          "x": 763.78,
+          "y": 260.581171875
+        },
+        {
+          "x": 762.8799999999999,
+          "y": 261.481171875
+        },
+        {
+          "x": 761.62,
+          "y": 262.02117187500005
+        },
+        {
+          "x": 760.0,
+          "y": 262.201171875
+        },
+        {
+          "x": 159.95434782608694,
+          "y": 262.201171875
+        },
+        {
+          "x": 158.82034782608696,
+          "y": 262.32717187500003
+        },
+        {
+          "x": 157.93834782608695,
+          "y": 262.705171875
+        },
+        {
+          "x": 157.30834782608696,
+          "y": 263.335171875
+        },
+        {
+          "x": 156.93034782608694,
+          "y": 264.217171875
+        },
+        {
+          "x": 156.80434782608694,
+          "y": 265.351171875
+        },
+        {
+          "x": 156.80434782608694,
+          "y": 269.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e0",
+      "source": 2,
+      "target": 3,
+      "directed": true,
+      "route": [
+        {
+          "x": 143.30434782608694,
+          "y": 283.201171875
+        },
+        {
+          "x": 46.0,
+          "y": 283.201171875
+        },
+        {
+          "x": 46.0,
+          "y": 353.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e1",
+      "source": 2,
+      "target": 4,
+      "directed": false,
+      "route": [
+        {
+          "x": 147.80434782608694,
+          "y": 287.701171875
+        },
+        {
+          "x": 147.80434782608694,
+          "y": 363.701171875
+        },
+        {
+          "x": 126.0,
+          "y": 363.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e2",
+      "source": 2,
+      "target": 31,
+      "directed": false,
+      "route": [
+        {
+          "x": 161.30434782608694,
+          "y": 283.201171875
+        },
+        {
+          "x": 286.0,
+          "y": 283.201171875
+        },
+        {
+          "x": 286.0,
+          "y": 353.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e3",
+      "source": 2,
+      "target": 5,
+      "directed": true,
+      "route": [
+        {
+          "x": 152.30434782608694,
+          "y": 287.701171875
+        },
+        {
+          "x": 152.30434782608694,
+          "y": 363.701171875
+        },
+        {
+          "x": 148.5,
+          "y": 363.701171875
+        },
+        {
+          "x": 156.0,
+          "y": 363.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e4",
+      "source": 5,
+      "target": 6,
+      "directed": true,
+      "route": [
+        {
+          "x": 236.0,
+          "y": 363.701171875
+        },
+        {
+          "x": 240.35,
+          "y": 363.701171875
+        },
+        {
+          "x": 241.48400000000004,
+          "y": 363.575171875
+        },
+        {
+          "x": 242.366,
+          "y": 363.197171875
+        },
+        {
+          "x": 242.996,
+          "y": 362.567171875
+        },
+        {
+          "x": 243.37400000000002,
+          "y": 361.68517187500004
+        },
+        {
+          "x": 243.5,
+          "y": 360.551171875
+        },
+        {
+          "x": 243.5,
+          "y": 135.701171875
+        },
+        {
+          "x": 243.68000000000006,
+          "y": 134.08117187500002
+        },
+        {
+          "x": 244.22,
+          "y": 132.821171875
+        },
+        {
+          "x": 245.12,
+          "y": 131.921171875
+        },
+        {
+          "x": 246.38,
+          "y": 131.381171875
+        },
+        {
+          "x": 248.0,
+          "y": 131.201171875
+        },
+        {
+          "x": 307.0,
+          "y": 131.201171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e5",
+      "source": 7,
+      "target": 6,
+      "directed": false,
+      "route": [
+        {
+          "x": 316.0,
+          "y": 67.701171875
+        },
+        {
+          "x": 316.0,
+          "y": 117.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e6",
+      "source": 6,
+      "target": 8,
+      "directed": true,
+      "route": [
+        {
+          "x": 316.0,
+          "y": 135.701171875
+        },
+        {
+          "x": 316.0,
+          "y": 185.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e7",
+      "source": 8,
+      "target": 9,
+      "directed": false,
+      "route": [
+        {
+          "x": 356.0,
+          "y": 215.701171875
+        },
+        {
+          "x": 360.35,
+          "y": 215.701171875
+        },
+        {
+          "x": 361.4840000000001,
+          "y": 215.82717187500006
+        },
+        {
+          "x": 362.36600000000004,
+          "y": 216.20517187500002
+        },
+        {
+          "x": 362.996,
+          "y": 216.83517187500001
+        },
+        {
+          "x": 363.374,
+          "y": 217.71717187500002
+        },
+        {
+          "x": 363.5,
+          "y": 218.851171875
+        },
+        {
+          "x": 363.5,
+          "y": 585.701171875
+        },
+        {
+          "x": 363.68000000000006,
+          "y": 587.3211718750001
+        },
+        {
+          "x": 364.21999999999997,
+          "y": 588.581171875
+        },
+        {
+          "x": 365.12,
+          "y": 589.481171875
+        },
+        {
+          "x": 366.38,
+          "y": 590.0211718749999
+        },
+        {
+          "x": 368.0,
+          "y": 590.201171875
+        },
+        {
+          "x": 472.85,
+          "y": 590.201171875
+        },
+        {
+          "x": 473.9840000000001,
+          "y": 590.3271718750001
+        },
+        {
+          "x": 474.86600000000004,
+          "y": 590.7051718749999
+        },
+        {
+          "x": 475.496,
+          "y": 591.335171875
+        },
+        {
+          "x": 475.874,
+          "y": 592.2171718750001
+        },
+        {
+          "x": 476.0,
+          "y": 593.351171875
+        },
+        {
+          "x": 476.0,
+          "y": 597.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e8",
+      "source": 10,
+      "target": 9,
+      "directed": false,
+      "route": [
+        {
+          "x": 583.967216922005,
+          "y": 473.701171875
+        },
+        {
+          "x": 583.967216922005,
+          "y": 597.701171875
+        },
+        {
+          "x": 583.7872169220052,
+          "y": 599.3211718750001
+        },
+        {
+          "x": 583.247216922005,
+          "y": 600.581171875
+        },
+        {
+          "x": 582.347216922005,
+          "y": 601.481171875
+        },
+        {
+          "x": 581.087216922005,
+          "y": 602.021171875
+        },
+        {
+          "x": 579.467216922005,
+          "y": 602.201171875
+        },
+        {
+          "x": 489.5,
+          "y": 602.201171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e9",
+      "source": 9,
+      "target": 11,
+      "directed": true,
+      "route": [
+        {
+          "x": 489.5,
+          "y": 606.701171875
+        },
+        {
+          "x": 539.0,
+          "y": 606.701171875
+        },
+        {
+          "x": 540.6200000000001,
+          "y": 606.521171875
+        },
+        {
+          "x": 541.88,
+          "y": 605.981171875
+        },
+        {
+          "x": 542.78,
+          "y": 605.0811718750001
+        },
+        {
+          "x": 543.32,
+          "y": 603.821171875
+        },
+        {
+          "x": 543.5,
+          "y": 602.201171875
+        },
+        {
+          "x": 543.5,
+          "y": 299.701171875
+        },
+        {
+          "x": 543.3200000000002,
+          "y": 298.08117187500005
+        },
+        {
+          "x": 542.78,
+          "y": 296.821171875
+        },
+        {
+          "x": 541.88,
+          "y": 295.921171875
+        },
+        {
+          "x": 540.6200000000001,
+          "y": 295.381171875
+        },
+        {
+          "x": 539.0,
+          "y": 295.201171875
+        },
+        {
+          "x": 480.0,
+          "y": 295.201171875
+        },
+        {
+          "x": 478.38000000000005,
+          "y": 295.02117187500005
+        },
+        {
+          "x": 477.12,
+          "y": 294.481171875
+        },
+        {
+          "x": 476.21999999999997,
+          "y": 293.581171875
+        },
+        {
+          "x": 475.68,
+          "y": 292.321171875
+        },
+        {
+          "x": 475.5,
+          "y": 290.701171875
+        },
+        {
+          "x": 475.5,
+          "y": 177.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e10",
+      "source": 11,
+      "target": 14,
+      "directed": true,
+      "route": [
+        {
+          "x": 502.0,
+          "y": 140.201171875
+        },
+        {
+          "x": 542.0,
+          "y": 140.201171875
+        },
+        {
+          "x": 543.6200000000001,
+          "y": 140.38117187500004
+        },
+        {
+          "x": 544.88,
+          "y": 140.921171875
+        },
+        {
+          "x": 545.78,
+          "y": 141.821171875
+        },
+        {
+          "x": 546.3199999999999,
+          "y": 143.081171875
+        },
+        {
+          "x": 546.5,
+          "y": 144.701171875
+        },
+        {
+          "x": 546.5,
+          "y": 269.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e11",
+      "source": 14,
+      "target": 15,
+      "directed": true,
+      "route": [
+        {
+          "x": 542.0,
+          "y": 283.201171875
+        },
+        {
+          "x": 416.0,
+          "y": 283.201171875
+        },
+        {
+          "x": 416.0,
+          "y": 353.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e12",
+      "source": 14,
+      "target": 16,
+      "directed": true,
+      "route": [
+        {
+          "x": 546.5,
+          "y": 287.701171875
+        },
+        {
+          "x": 546.5,
+          "y": 363.701171875
+        },
+        {
+          "x": 536.0,
+          "y": 363.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e13",
+      "source": 14,
+      "target": 17,
+      "directed": false,
+      "route": [
+        {
+          "x": 555.5,
+          "y": 287.701171875
+        },
+        {
+          "x": 555.5,
+          "y": 363.701171875
+        },
+        {
+          "x": 566.0,
+          "y": 363.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e14",
+      "source": 14,
+      "target": 18,
+      "directed": false,
+      "route": [
+        {
+          "x": 560.0,
+          "y": 283.201171875
+        },
+        {
+          "x": 686.0,
+          "y": 283.201171875
+        },
+        {
+          "x": 686.0,
+          "y": 353.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e15",
+      "source": 20,
+      "target": 21,
+      "directed": true,
+      "route": [
+        {
+          "x": 172.0,
+          "y": 447.201171875
+        },
+        {
+          "x": 46.0,
+          "y": 447.201171875
+        },
+        {
+          "x": 46.0,
+          "y": 517.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e16",
+      "source": 20,
+      "target": 22,
+      "directed": true,
+      "route": [
+        {
+          "x": 176.5,
+          "y": 451.701171875
+        },
+        {
+          "x": 176.5,
+          "y": 527.701171875
+        },
+        {
+          "x": 166.0,
+          "y": 527.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e17",
+      "source": 20,
+      "target": 23,
+      "directed": false,
+      "route": [
+        {
+          "x": 185.5,
+          "y": 451.701171875
+        },
+        {
+          "x": 185.5,
+          "y": 527.701171875
+        },
+        {
+          "x": 196.0,
+          "y": 527.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e18",
+      "source": 20,
+      "target": 24,
+      "directed": false,
+      "route": [
+        {
+          "x": 190.0,
+          "y": 447.201171875
+        },
+        {
+          "x": 316.0,
+          "y": 447.201171875
+        },
+        {
+          "x": 316.0,
+          "y": 517.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e19",
+      "source": 25,
+      "target": 20,
+      "directed": true,
+      "route": [
+        {
+          "x": 76.0,
+          "y": 229.701171875
+        },
+        {
+          "x": 76.0,
+          "y": 433.701171875
+        },
+        {
+          "x": 76.18,
+          "y": 435.3211718750002
+        },
+        {
+          "x": 76.72,
+          "y": 436.581171875
+        },
+        {
+          "x": 77.62,
+          "y": 437.481171875
+        },
+        {
+          "x": 78.88000000000001,
+          "y": 438.02117187500005
+        },
+        {
+          "x": 80.5,
+          "y": 438.201171875
+        },
+        {
+          "x": 172.0,
+          "y": 438.201171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e20",
+      "source": 26,
+      "target": 25,
+      "directed": true,
+      "route": [
+        {
+          "x": 136.1153846153846,
+          "y": 131.201171875
+        },
+        {
+          "x": 76.0,
+          "y": 131.201171875
+        },
+        {
+          "x": 76.0,
+          "y": 189.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e21",
+      "source": 28,
+      "target": 26,
+      "directed": true,
+      "route": [
+        {
+          "x": 193.5,
+          "y": 597.701171875
+        },
+        {
+          "x": 193.5,
+          "y": 405.701171875
+        },
+        {
+          "x": 193.32000000000002,
+          "y": 404.0811718750001
+        },
+        {
+          "x": 192.78,
+          "y": 402.821171875
+        },
+        {
+          "x": 191.88,
+          "y": 401.92117187499997
+        },
+        {
+          "x": 190.62,
+          "y": 401.38117187500006
+        },
+        {
+          "x": 189.0,
+          "y": 401.201171875
+        },
+        {
+          "x": 154.1153846153846,
+          "y": 401.201171875
+        },
+        {
+          "x": 152.49538461538464,
+          "y": 401.0211718750001
+        },
+        {
+          "x": 151.23538461538462,
+          "y": 400.481171875
+        },
+        {
+          "x": 150.3353846153846,
+          "y": 399.581171875
+        },
+        {
+          "x": 149.79538461538462,
+          "y": 398.321171875
+        },
+        {
+          "x": 149.6153846153846,
+          "y": 396.701171875
+        },
+        {
+          "x": 149.6153846153846,
+          "y": 299.701171875
+        },
+        {
+          "x": 149.79538461538465,
+          "y": 298.08117187500005
+        },
+        {
+          "x": 150.3353846153846,
+          "y": 296.821171875
+        },
+        {
+          "x": 151.23538461538462,
+          "y": 295.921171875
+        },
+        {
+          "x": 152.49538461538464,
+          "y": 295.381171875
+        },
+        {
+          "x": 154.1153846153846,
+          "y": 295.201171875
+        },
+        {
+          "x": 164.30434782608694,
+          "y": 295.201171875
+        },
+        {
+          "x": 165.92434782608697,
+          "y": 295.02117187500005
+        },
+        {
+          "x": 167.18434782608693,
+          "y": 294.481171875
+        },
+        {
+          "x": 168.08434782608694,
+          "y": 293.581171875
+        },
+        {
+          "x": 168.62434782608693,
+          "y": 292.321171875
+        },
+        {
+          "x": 168.80434782608694,
+          "y": 290.701171875
+        },
+        {
+          "x": 168.80434782608694,
+          "y": 131.201171875
+        },
+        {
+          "x": 168.624347826087,
+          "y": 129.58117187500002
+        },
+        {
+          "x": 168.08434782608694,
+          "y": 128.321171875
+        },
+        {
+          "x": 167.18434782608693,
+          "y": 127.421171875
+        },
+        {
+          "x": 165.92434782608694,
+          "y": 126.881171875
+        },
+        {
+          "x": 164.30434782608694,
+          "y": 126.701171875
+        },
+        {
+          "x": 154.1153846153846,
+          "y": 126.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e22",
+      "source": 27,
+      "target": 26,
+      "directed": false,
+      "route": [
+        {
+          "x": 144.3461538461538,
+          "y": 67.701171875
+        },
+        {
+          "x": 144.3461538461538,
+          "y": 75.201171875
+        },
+        {
+          "x": 145.1153846153846,
+          "y": 75.201171875
+        },
+        {
+          "x": 145.1153846153846,
+          "y": 117.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e23",
+      "source": 26,
+      "target": 29,
+      "directed": true,
+      "route": [
+        {
+          "x": 145.1153846153846,
+          "y": 135.701171875
+        },
+        {
+          "x": 145.1153846153846,
+          "y": 143.201171875
+        },
+        {
+          "x": 146.0,
+          "y": 143.201171875
+        },
+        {
+          "x": 146.0,
+          "y": 189.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e24",
+      "source": 26,
+      "target": 30,
+      "directed": false,
+      "route": [
+        {
+          "x": 154.1153846153846,
+          "y": 131.201171875
+        },
+        {
+          "x": 206.0,
+          "y": 131.201171875
+        },
+        {
+          "x": 206.0,
+          "y": 189.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e25",
+      "source": 16,
+      "target": 32,
+      "directed": false,
+      "route": [
+        {
+          "x": 496.0,
+          "y": 393.701171875
+        },
+        {
+          "x": 496.0,
+          "y": 398.4608452054316
+        },
+        {
+          "x": 495.89038693321737,
+          "y": 399.4473628064763
+        },
+        {
+          "x": 495.56154773286903,
+          "y": 400.2146542739554
+        },
+        {
+          "x": 495.0134823989554,
+          "y": 400.76271960786903
+        },
+        {
+          "x": 494.24619093147624,
+          "y": 401.0915588082173
+        },
+        {
+          "x": 493.2596733304316,
+          "y": 401.201171875
+        },
+        {
+          "x": 492.21573936107217,
+          "y": 401.201171875
+        },
+        {
+          "x": 491.22922176002766,
+          "y": 401.31078494178286
+        },
+        {
+          "x": 490.4619302925484,
+          "y": 401.6396241421309
+        },
+        {
+          "x": 489.9138649586347,
+          "y": 402.1876894760446
+        },
+        {
+          "x": 489.5850257582865,
+          "y": 402.95498094352376
+        },
+        {
+          "x": 489.4754126915038,
+          "y": 403.9414985445684
+        },
+        {
+          "x": 489.4754126915038,
+          "y": 433.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e26",
+      "source": 28,
+      "target": 32,
+      "directed": false,
+      "route": [
+        {
+          "x": 233.5,
+          "y": 597.701171875
+        },
+        {
+          "x": 233.5,
+          "y": 593.351171875
+        },
+        {
+          "x": 233.62600000000003,
+          "y": 592.2171718750001
+        },
+        {
+          "x": 234.004,
+          "y": 591.335171875
+        },
+        {
+          "x": 234.63400000000001,
+          "y": 590.705171875
+        },
+        {
+          "x": 235.51600000000002,
+          "y": 590.327171875
+        },
+        {
+          "x": 236.65,
+          "y": 590.201171875
+        },
+        {
+          "x": 374.0,
+          "y": 590.201171875
+        },
+        {
+          "x": 375.62000000000006,
+          "y": 590.021171875
+        },
+        {
+          "x": 376.88,
+          "y": 589.481171875
+        },
+        {
+          "x": 377.78,
+          "y": 588.581171875
+        },
+        {
+          "x": 378.32,
+          "y": 587.321171875
+        },
+        {
+          "x": 378.5,
+          "y": 585.701171875
+        },
+        {
+          "x": 378.5,
+          "y": 496.851171875
+        },
+        {
+          "x": 378.6260000000001,
+          "y": 495.7171718750001
+        },
+        {
+          "x": 379.004,
+          "y": 494.835171875
+        },
+        {
+          "x": 379.634,
+          "y": 494.205171875
+        },
+        {
+          "x": 380.51599999999996,
+          "y": 493.82717187500003
+        },
+        {
+          "x": 381.65,
+          "y": 493.701171875
+        },
+        {
+          "x": 386.0,
+          "y": 493.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e27",
+      "source": 22,
+      "target": 19,
+      "directed": true,
+      "route": [
+        {
+          "x": 106.0,
+          "y": 557.701171875
+        },
+        {
+          "x": 106.0,
+          "y": 564.413671875
+        },
+        {
+          "x": 105.96850000000002,
+          "y": 564.6971718750001
+        },
+        {
+          "x": 105.874,
+          "y": 564.917671875
+        },
+        {
+          "x": 105.7165,
+          "y": 565.075171875
+        },
+        {
+          "x": 105.49600000000001,
+          "y": 565.169671875
+        },
+        {
+          "x": 105.2125,
+          "y": 565.201171875
+        },
+        {
+          "x": 104.9125,
+          "y": 565.201171875
+        },
+        {
+          "x": 104.62900000000002,
+          "y": 565.232671875
+        },
+        {
+          "x": 104.4085,
+          "y": 565.327171875
+        },
+        {
+          "x": 104.25099999999999,
+          "y": 565.484671875
+        },
+        {
+          "x": 104.15650000000001,
+          "y": 565.705171875
+        },
+        {
+          "x": 104.125,
+          "y": 565.988671875
+        },
+        {
+          "x": 104.125,
+          "y": 597.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "n0::e28",
+      "source": 33,
+      "target": 1,
+      "directed": false,
+      "route": [
+        {
+          "x": 373.5,
+          "y": 607.701171875
+        },
+        {
+          "x": 406.0,
+          "y": 607.701171875
+        },
+        {
+          "x": 406.0,
+          "y": 606.701171875
+        },
+        {
+          "x": 413.5,
+          "y": 606.701171875
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    }
+  ],
+  "tables": []
+}

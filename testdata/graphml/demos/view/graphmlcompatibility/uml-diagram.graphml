@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:x="http://www.raphit.com/xml/raphit-common/markup/3.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns:r="http://www.raphit.com/xml/raphit-common/3.0"
+         xmlns:yfj="http://www.raphit.com/xml/raphit-for-java/3.1"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml.java/3.1/ygraphml.xsd ">
+  <key id="GraphDescription" for="graph" attr.name="GraphDescription" attr.type="string"/>
+  <key id="d0" for="all" attr.name="UserTags" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/UserTags" />
+  <key id="d1" for="node" attr.name="NodeLabels" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeLabels" />
+  <key id="d2" for="node" attr.name="NodeGeometry" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeGeometry" />
+  <key id="d3" for="node" attr.name="NodeStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeStyle"/>
+  <key id="d4" for="edge" attr.name="EdgeLabels" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeLabels" />
+  <key id="d5" for="edge" attr.name="EdgeGeometry" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeGeometry" />
+  <key id="d6" for="edge" attr.name="EdgeStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeStyle">
+    <default>
+      <yfj:PolylineEdgeStyle TargetArrow="NONE" />
+    </default>
+  </key>
+  <key id="d7" for="port" attr.name="PortLocationParameter" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortLocationParameter">
+    <default>
+      <x:Static Member="y:FreeNodePortLocationModel.NodeCenterAnchored" />
+    </default>
+  </key>
+  <key id="d8" for="port" attr.name="PortStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortStyle">
+    <default>
+      <x:Static Member="y:VoidPortStyle.Instance" />
+    </default>
+  </key>
+  <key id="d9" attr.name="SharedData" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/SharedData" />
+  <key id="d10" for="node" attr.type="string" attr.name="ToolTip"/>
+  <key id="d11" for="node" attr.type="string" attr.name="Description"/>
+  <data key="d9">
+    <r:SharedData>
+      <yfj:DefaultLabelStyle x:Key="1" TextPaint="Black" UsingFractionalFontMetricsEnabled="True"/>
+      <yfj:RectangleNodeStyle x:Key="2" Paint="#FFFFCC00" Pen="#FFFFCC00" />
+      <yfj:RectangleNodeStyle x:Key="3" Paint="#FFBDB992" Pen="#FFBDB992" />
+      <yfj:PolylineEdgeStyle x:Key="4" TargetArrow="NONE" SourceArrow="DEFAULT">
+        <yfj:PolylineEdgeStyle.Pen>
+          <yfj:Pen DashStyle="Dash" MiterLimit="10.0" Thickness="1.0"/>
+        </yfj:PolylineEdgeStyle.Pen>
+      </yfj:PolylineEdgeStyle>
+      <yfj:PolylineEdgeStyle x:Key="5" TargetArrow="DEFAULT" Pen="DarkBlue"/>
+    </r:SharedData>
+  </data>
+  <graph id="G" edgedefault="directed">
+    <data key="GraphDescription">
+      <![CDATA[A class diagram using Unified Modelling Language (UML). The layout was created with the OrthogonalLayout provided by raphit.]]>
+    </data>
+    <node id="n0">
+      <data key="d2">
+        <r:RectD X="504.5" Y="-28" Width="131" Height="116" />
+      </data>
+      <data key="d10"><![CDATA[Employee]]></data>
+      <data key="d11"><![CDATA[getName():String
+getTitle():String
+getStaffNo():Number
+getRoom():String
+getPhone()]]></data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Employee]]>
+</r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[getName():String
+getTitle():String
+getStaffNo():Number
+getRoom():String
+getPhone()]]>
+</r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="2" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p2">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p3">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+    </node>
+    <node id="n1">
+      <data key="d2">
+        <r:RectD X="796.5" Y="202.5" Width="147" Height="75" />
+      </data>
+      <data key="d10"><![CDATA[Lecturer]]></data>
+      <data key="d11"><![CDATA[researchInterest:String
+isTeaching():bool]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Lecturer]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[researchInterest:String
+isTeaching():bool]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p2">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.0,0.5" />
+        </data>
+      </port>
+    </node>
+    <node id="n2">
+      <data key="d2">
+        <r:RectD X="448" Y="210" Width="124" Height="60" />
+      </data>
+      <data key="d10"><![CDATA[TutorAdmin]]></data>
+      <data key="d11"><![CDATA[addSubject():String]]></data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[TutorAdmin]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[addSubject():String]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p2">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5" />
+        </data>
+      </port>
+    </node>
+    <node id="n3">
+      <data key="d2">
+        <r:RectD X="653.5" Y="214" Width="73" Height="52" />
+      </data>
+      <data key="d10"><![CDATA[Tutor]]></data>
+      <data key="d11"><![CDATA[role:String]]></data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Tutor]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[role:String]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p2">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5" />
+        </data>
+      </port>
+      <port name="p3">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.0,0.5" />
+        </data>
+      </port>
+    </node>
+    <node id="n4">
+      <data key="d2">
+        <r:RectD X="263.5" Y="322.5" Width="133" Height="75" />
+      </data>
+      <data key="d10"><![CDATA[DepartmentAdmin]]></data>
+      <data key="d11"><![CDATA[password:String
+addDuty()]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[DepartmentAdmin]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[password:String
+addDuty()]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+    </node>
+    <node id="n5">
+      <data key="d2">
+        <r:RectD X="638" Y="326.5" Width="104" Height="67" />
+      </data>
+      <data key="d10"><![CDATA[TimeSheet]]></data>
+      <data key="d11"><![CDATA[hours:Integer
+typework:String]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[TimeSheet]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[hours:Integer
+typework:String]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+    </node>
+    <node id="n6">
+      <data key="d2">
+        <r:RectD X="456.5" Y="457.5" Width="107" Height="105" />
+      </data>
+      <data key="d10"><![CDATA[Subject]]></data>
+      <data key="d11"><![CDATA[code:String
+subname:String
+credits:Integer
+count():Integer]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Subject]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[code:String
+subname:String
+credits:Integer
+count():Integer]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+      <port name="p2">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.0,0.5" />
+        </data>
+      </port>
+      <port name="p3">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5" />
+        </data>
+      </port>
+    </node>
+    <node id="n7">
+      <data key="d2">
+        <r:RectD X="262" Y="450" Width="136" Height="120" />
+      </data>
+      <data key="d10"><![CDATA[Student]]></data>
+      <data key="d11"><![CDATA[member:String
+name:String
+address:String
+totalCredits():Integer
+enroll()]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Student]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[member:String
+name:String
+address:String
+totalCredits():Integer
+enroll()]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+      <port name="p2">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5" />
+        </data>
+      </port>
+      <port name="p3">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+    </node>
+    <node id="n8">
+      <data key="d2">
+        <r:RectD X="206" Y="694" Width="128" Height="52" />
+      </data>
+      <data key="d10"><![CDATA[Honours]]></data>
+      <data key="d11"><![CDATA[researchArea:String]]></data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Honours]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[researchArea:String]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.0,0.5" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+    </node>
+    <node id="n9">
+      <data key="d2">
+        <r:RectD X="404" Y="664" Width="92" Height="52" />
+      </data>
+      <data key="d10"><![CDATA[Pass]]></data>
+      <data key="d11"><![CDATA[project:String]]></data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Pass]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[project:String]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+    </node>
+    <node id="n10">
+      <data key="d2">
+        <r:RectD X="38.5" Y="667.5" Width="133" Height="105" />
+      </data>
+      <data key="d10"><![CDATA[Project]]></data>
+      <data key="d11"><![CDATA[title:String
+interimReport:String
+finalReport:String
+isComplete():bool]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Project]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[title:String
+interimReport:String
+finalReport:String
+isComplete():bool]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="1.0,0.5" />
+        </data>
+      </port>
+    </node>
+    <node id="n11">
+      <data key="d2">
+        <r:RectD X="466" Y="300" Width="88" Height="120" />
+      </data>
+      <data key="d10"><![CDATA[TimeTable]]></data>
+      <data key="d11"><![CDATA[group:String
+day:Day
+time:Time
+room:String
+checkClash()]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[TimeTable]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[group:String
+day:Day
+time:Time
+room:String
+checkClash()]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,0.0" />
+        </data>
+      </port>
+      <port name="p1">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.5,1.0" />
+        </data>
+      </port>
+    </node>
+    <node id="n12">
+      <data key="d2">
+        <r:RectD X="626.5" Y="457.5" Width="127" Height="105" />
+      </data>
+      <data key="d10"><![CDATA[Exam]]></data>
+      <data key="d11"><![CDATA[exName:String
+percentage:Integer
+date:Day
+isIn():bool]]>
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.North}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[Exam]]>
+            </r:Label.Text>
+          </r:Label>
+          <r:Label LayoutParameter="{x:Static r:InteriorLabelModel.Center}" Style="{y:GraphMLReference 1}">
+            <r:Label.Text><![CDATA[exName:String
+percentage:Integer
+date:Day
+isIn():bool]]>
+            </r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="3" />
+      </data>
+      <port name="p0">
+        <data key="d7">
+          <r:FreeNodePortLocationModelParameter Ratio="0.0,0.5" />
+        </data>
+      </port>
+    </node>
+    <edge id="e0" source="n0" target="n1" sourceport="p0" targetport="p0">
+      <data key="d5">
+        <x:List>
+          <r:Bend Location="570,150" />
+          <r:Bend Location="870,150" />
+        </x:List>
+      </data>
+      <data key="d6">
+        <r:GraphMLReference ResourceKey="4" />
+      </data>
+    </edge>
+    <edge id="e1" source="n0" target="n3" sourceport="p1" targetport="p0">
+      <data key="d5">
+        <x:List>
+          <r:Bend Location="570,150" />
+          <r:Bend Location="690,150" />
+        </x:List>
+      </data>
+      <data key="d6">
+        <r:GraphMLReference ResourceKey="4" />
+      </data>
+    </edge>
+    <edge id="e2" source="n0" target="n2" sourceport="p2" targetport="p0">
+      <data key="d5">
+        <x:List>
+          <r:Bend Location="570,150" />
+          <r:Bend Location="510,150" />
+        </x:List>
+      </data>
+      <data key="d6">
+        <r:GraphMLReference ResourceKey="4" />
+      </data>
+    </edge>
+    <edge id="e3" source="n0" target="n4" sourceport="p3" targetport="p0">
+      <data key="d5">
+        <x:List>
+          <r:Bend Location="570,150" />
+          <r:Bend Location="330,150" />
+        </x:List>
+      </data>
+      <data key="d6">
+        <r:GraphMLReference ResourceKey="4" />
+      </data>
+    </edge>
+    <edge id="e4" source="n3" target="n5" sourceport="p1" targetport="p0" />
+    <edge id="e5" source="n10" target="n8" sourceport="p0" targetport="p0" />
+    <edge id="e6" source="n8" target="n7" sourceport="p1" targetport="p0">
+      <data key="d5">
+        <x:List>
+          <r:Bend Location="270,630" />
+          <r:Bend Location="330,630" />
+        </x:List>
+      </data>
+      <data key="d6">
+        <r:GraphMLReference ResourceKey="5" />
+      </data>
+    </edge>
+    <edge id="e7" source="n9" target="n7" sourceport="p0" targetport="p1">
+      <data key="d5">
+        <x:List>
+          <r:Bend Location="450,630" />
+          <r:Bend Location="330,630" />
+        </x:List>
+      </data>
+      <data key="d6">
+        <r:GraphMLReference ResourceKey="5" />
+      </data>
+    </edge>
+    <edge id="e8" source="n2" target="n11" sourceport="p1" targetport="p0" />
+    <edge id="e9" source="n1" target="n6" sourceport="p1" targetport="p0">
+      <data key="d5">
+        <x:List>
+          <r:Bend Location="870,600" />
+          <r:Bend Location="510,600" />
+        </x:List>
+      </data>
+    </edge>
+    <edge id="e10" source="n11" target="n6" sourceport="p1" targetport="p1" />
+    <edge id="e11" source="n6" target="n7" sourceport="p2" targetport="p2" />
+    <edge id="e12" source="n4" target="n7" sourceport="p1" targetport="p3" />
+    <edge id="e13" source="n12" target="n6" sourceport="p0" targetport="p3" />
+    <edge id="e14" source="n1" target="n3" sourceport="p2" targetport="p2" />
+    <edge id="e15" source="n3" target="n2" sourceport="p3" targetport="p2" />
+  </graph>
+</graphml>

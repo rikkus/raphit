@@ -1,0 +1,915 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "center": {
+        "x": 71.5,
+        "y": 28.5
+      },
+      "width": 143.0,
+      "height": 57.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.start1",
+      "color": "#ff0000",
+      "labels": [
+        {
+          "text": "PROBLEM\nANALYSIS",
+          "width": 72.4755859375,
+          "height": 38.302734375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "center": {
+        "x": 325.3595024792624,
+        "y": 477.5
+      },
+      "width": 143.0,
+      "height": 99.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.decision",
+      "color": "#e8eef7",
+      "labels": [
+        {
+          "text": "DOES ANYONE\nKNOW?",
+          "width": 92.01953125,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "center": {
+        "x": 365.68916216970274,
+        "y": 794.5
+      },
+      "width": 143.0,
+      "height": 57.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.terminator",
+      "color": "#ff0000",
+      "labels": [
+        {
+          "text": "NO\nPROBLEM",
+          "width": 82.2421875,
+          "height": 43.203125,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "center": {
+        "x": 158.97880976394543,
+        "y": 324.5
+      },
+      "width": 143.0,
+      "height": 57.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.process",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "DON'T MESS\nWITH IT",
+          "width": 77.62890625,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "center": {
+        "x": 498.3595024792624,
+        "y": 477.5
+      },
+      "width": 143.0,
+      "height": 57.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.process",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "HIDE IT",
+          "width": 46.66796875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "center": {
+        "x": 118.2239425265148,
+        "y": 666.5
+      },
+      "width": 143.0,
+      "height": 99.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.decision",
+      "color": "#e8eef7",
+      "labels": [
+        {
+          "text": "CAN YOU BLAME\nSOMEONE ELSE?",
+          "width": 106.03515625,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "center": {
+        "x": 418.9680625554583,
+        "y": 156.5
+      },
+      "width": 143.0,
+      "height": 57.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.process",
+      "color": "#99cc00",
+      "labels": [
+        {
+          "text": "TRASH IT",
+          "width": 58.66796875,
+          "height": 18.701171875,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "center": {
+        "x": 591.9680625554583,
+        "y": 156.5
+      },
+      "width": 143.0,
+      "height": 99.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.decision",
+      "color": "#e8eef7",
+      "labels": [
+        {
+          "text": "WILL YOU\nCATCH HELL?",
+          "width": 85.357421875,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "center": {
+        "x": 245.96806255545826,
+        "y": 156.5
+      },
+      "width": 143.0,
+      "height": 99.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.decision",
+      "color": "#e8eef7",
+      "labels": [
+        {
+          "text": "DID YOU\nMESS WITH\nIT?",
+          "width": 71.998046875,
+          "height": 48.103515625,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "center": {
+        "x": 72.96806255545829,
+        "y": 156.5
+      },
+      "width": 143.0,
+      "height": 99.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.decision",
+      "color": "#e8eef7",
+      "labels": [
+        {
+          "text": "DOES THE DAMN\nTHING WORK?",
+          "width": 104.0078125,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "center": {
+        "x": 291.2239425265148,
+        "y": 666.5
+      },
+      "width": 143.0,
+      "height": 57.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.display",
+      "color": "#ff9900",
+      "labels": [
+        {
+          "text": "YOU\nPOOR IDIOT",
+          "width": 74.669921875,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    },
+    {
+      "id": "n11",
+      "center": {
+        "x": 509.003545793742,
+        "y": 324.5
+      },
+      "width": 143.0,
+      "height": 57.0,
+      "parent": null,
+      "group": false,
+      "table": null,
+      "group_insets": {
+        "top": 16.0,
+        "left": 12.0,
+        "bottom": 12.0,
+        "right": 12.0
+      },
+      "row": null,
+      "column": null,
+      "style": "com.raphit.flowchart.display",
+      "color": "#ff9900",
+      "labels": [
+        {
+          "text": "YOU\nIDIOT!!!",
+          "width": 46.0,
+          "height": 33.40234375,
+          "dx": 0.0,
+          "dy": 0.0
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "source": 9,
+      "target": 8,
+      "directed": true,
+      "route": [
+        {
+          "x": 144.4680625554583,
+          "y": 149.0
+        },
+        {
+          "x": 174.46806255545826,
+          "y": 149.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "No",
+          "width": 19.33984375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "source": 6,
+      "target": 2,
+      "directed": true,
+      "route": [
+        {
+          "x": 418.9680625554583,
+          "y": 185.0
+        },
+        {
+          "x": 418.9680625554583,
+          "y": 221.0
+        },
+        {
+          "x": 260.47880976394543,
+          "y": 221.0
+        },
+        {
+          "x": 260.47880976394543,
+          "y": 368.0
+        },
+        {
+          "x": 193.85950247926237,
+          "y": 368.0
+        },
+        {
+          "x": 193.85950247926237,
+          "y": 542.0
+        },
+        {
+          "x": 392.72394252651486,
+          "y": 542.0
+        },
+        {
+          "x": 392.72394252651486,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 766.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e2",
+      "source": 8,
+      "target": 7,
+      "directed": true,
+      "route": [
+        {
+          "x": 305.4680625554583,
+          "y": 206.0
+        },
+        {
+          "x": 305.4680625554583,
+          "y": 236.0
+        },
+        {
+          "x": 532.4680625554583,
+          "y": 236.0
+        },
+        {
+          "x": 532.4680625554583,
+          "y": 206.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "No",
+          "width": 19.33984375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e3",
+      "source": 7,
+      "target": 6,
+      "directed": true,
+      "route": [
+        {
+          "x": 520.4680625554583,
+          "y": 164.0
+        },
+        {
+          "x": 490.4680625554583,
+          "y": 164.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "No",
+          "width": 19.33984375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "source": 9,
+      "target": 3,
+      "directed": true,
+      "route": [
+        {
+          "x": 72.96806255545829,
+          "y": 206.0
+        },
+        {
+          "x": 72.96806255545829,
+          "y": 251.0
+        },
+        {
+          "x": 158.97880976394543,
+          "y": 251.0
+        },
+        {
+          "x": 158.97880976394543,
+          "y": 296.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "Yes",
+          "width": 24.677734375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "source": 8,
+      "target": 11,
+      "directed": true,
+      "route": [
+        {
+          "x": 186.46806255545826,
+          "y": 206.0
+        },
+        {
+          "x": 186.46806255545826,
+          "y": 266.0
+        },
+        {
+          "x": 509.003545793742,
+          "y": 266.0
+        },
+        {
+          "x": 509.003545793742,
+          "y": 296.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "Yes",
+          "width": 24.677734375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e6",
+      "source": 11,
+      "target": 1,
+      "directed": true,
+      "route": [
+        {
+          "x": 509.003545793742,
+          "y": 353.0
+        },
+        {
+          "x": 509.003545793742,
+          "y": 383.0
+        },
+        {
+          "x": 325.3595024792624,
+          "y": 383.0
+        },
+        {
+          "x": 325.3595024792624,
+          "y": 428.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e7",
+      "source": 1,
+      "target": 4,
+      "directed": true,
+      "route": [
+        {
+          "x": 396.8595024792624,
+          "y": 477.5
+        },
+        {
+          "x": 426.8595024792624,
+          "y": 477.5
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "No",
+          "width": 19.33984375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e8",
+      "source": 1,
+      "target": 10,
+      "directed": true,
+      "route": [
+        {
+          "x": 325.3595024792624,
+          "y": 527.0
+        },
+        {
+          "x": 325.3595024792624,
+          "y": 557.0
+        },
+        {
+          "x": 231.7239425265148,
+          "y": 557.0
+        },
+        {
+          "x": 231.7239425265148,
+          "y": 638.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "Yes",
+          "width": 24.677734375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "source": 10,
+      "target": 5,
+      "directed": true,
+      "route": [
+        {
+          "x": 219.7239425265148,
+          "y": 659.0
+        },
+        {
+          "x": 189.7239425265148,
+          "y": 659.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e10",
+      "source": 5,
+      "target": 2,
+      "directed": true,
+      "route": [
+        {
+          "x": 118.2239425265148,
+          "y": 716.0
+        },
+        {
+          "x": 118.2239425265148,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 766.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "Yes",
+          "width": 24.677734375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e11",
+      "source": 3,
+      "target": 2,
+      "directed": true,
+      "route": [
+        {
+          "x": 158.97880976394543,
+          "y": 353.0
+        },
+        {
+          "x": 158.97880976394543,
+          "y": 398.0
+        },
+        {
+          "x": 223.85950247926237,
+          "y": 398.0
+        },
+        {
+          "x": 223.85950247926237,
+          "y": 572.0
+        },
+        {
+          "x": 452.72394252651486,
+          "y": 572.0
+        },
+        {
+          "x": 452.72394252651486,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 766.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e12",
+      "source": 4,
+      "target": 2,
+      "directed": true,
+      "route": [
+        {
+          "x": 498.3595024792624,
+          "y": 506.0
+        },
+        {
+          "x": 498.3595024792624,
+          "y": 587.0
+        },
+        {
+          "x": 422.72394252651486,
+          "y": 587.0
+        },
+        {
+          "x": 422.72394252651486,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 741.0
+        },
+        {
+          "x": 365.68916216970274,
+          "y": 766.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e13",
+      "source": 7,
+      "target": 10,
+      "directed": true,
+      "route": [
+        {
+          "x": 651.4680625554583,
+          "y": 206.0
+        },
+        {
+          "x": 651.4680625554583,
+          "y": 281.0
+        },
+        {
+          "x": 407.503545793742,
+          "y": 281.0
+        },
+        {
+          "x": 407.503545793742,
+          "y": 413.0
+        },
+        {
+          "x": 599.8595024792623,
+          "y": 413.0
+        },
+        {
+          "x": 599.8595024792623,
+          "y": 602.0
+        },
+        {
+          "x": 350.72394252651486,
+          "y": 602.0
+        },
+        {
+          "x": 350.72394252651486,
+          "y": 638.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "Yes",
+          "width": 24.677734375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "source": 0,
+      "target": 9,
+      "directed": true,
+      "route": [
+        {
+          "x": 71.5,
+          "y": 57.0
+        },
+        {
+          "x": 71.5,
+          "y": 82.0
+        },
+        {
+          "x": 72.96806255545829,
+          "y": 82.0
+        },
+        {
+          "x": 72.96806255545829,
+          "y": 107.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": []
+    },
+    {
+      "id": "e15",
+      "source": 5,
+      "target": 10,
+      "directed": true,
+      "route": [
+        {
+          "x": 189.7239425265148,
+          "y": 674.0
+        },
+        {
+          "x": 219.7239425265148,
+          "y": 674.0
+        }
+      ],
+      "line_type": "line",
+      "color": "#000000",
+      "labels": [
+        {
+          "text": "No",
+          "width": 19.33984375,
+          "height": 18.701171875,
+          "preferred_ratio": 0.5,
+          "position": null
+        }
+      ]
+    }
+  ],
+  "tables": []
+}

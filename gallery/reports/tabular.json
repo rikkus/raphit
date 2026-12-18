@@ -1,0 +1,77 @@
+{
+  "audit": {
+    "all_routed": false,
+    "bends": 0,
+    "crossings": 6,
+    "edge_count": 29,
+    "group_containment_violations": [],
+    "group_count": 0,
+    "node_count": 30,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [
+      4,
+      5,
+      10,
+      14,
+      22,
+      28
+    ],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        10,
+        19
+      ],
+      [
+        11,
+        25
+      ],
+      [
+        13,
+        7
+      ],
+      [
+        13,
+        28
+      ],
+      [
+        14,
+        17
+      ],
+      [
+        14,
+        23
+      ],
+      [
+        27,
+        3
+      ]
+    ],
+    "structural_issues": []
+  },
+  "effective": "tabular",
+  "orientation": "top_to_bottom",
+  "requested": "tabular",
+  "seed": 17,
+  "warnings": []
+}

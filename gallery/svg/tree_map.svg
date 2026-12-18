@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="854" viewBox="0 0 1200 854" role="img" aria-label="Tree Map — nested proportional rectangles">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.14"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#f6f7f9"/>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="22" y="25" font-size="16" font-weight="700" fill="#20242a" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Tree Map — nested proportional rectangles</text>
+<g transform="translate(26.75,62.75) scale(0.95541)" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif">
+<rect x="667.10" y="406.61" width="257.68" height="378.39" rx="10" fill="#e8eef7" fill-opacity="0.62" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="795.94" y="419.61" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="650" fill="#94a3b8">lib</text>
+<rect x="667.10" y="29.00" width="517.90" height="371.61" rx="10" fill="#e8eef7" fill-opacity="0.62" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="926.05" y="42.00" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="650" fill="#94a3b8">demos</text>
+<rect x="930.78" y="406.61" width="254.22" height="352.83" rx="10" fill="#e8eef7" fill-opacity="0.62" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="1057.89" y="419.61" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="650" fill="#94a3b8">tutorials</text>
+<rect x="15.00" y="29.00" width="646.10" height="756.00" rx="10" fill="#e8eef7" fill-opacity="0.62" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="338.05" y="42.00" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="650" fill="#94a3b8">doc</text>
+<rect x="0.00" y="0.00" width="1200.00" height="800.00" rx="10" fill="#e8eef7" fill-opacity="0.62" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="7 5"/>
+<text x="600.00" y="13.00" text-anchor="middle" dominant-baseline="middle" font-size="12" font-weight="650" fill="#94a3b8">raphit-project-tree</text>
+<rect x="682.10" y="435.61" width="227.68" height="334.39" rx="10.00" fill="#fef3c7" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="795.94" y="599.36" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="795.94" dy="0.00">raphit-core.jar</tspan><tspan x="795.94" dy="13.57">(8mb)</tspan></text>
+<rect x="958.20" y="207.63" width="120.65" height="94.78" rx="10.00" fill="#ede9fe" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1018.52" y="251.57" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1018.52" dy="0.00">src-neo4j</tspan><tspan x="1018.52" dy="13.57">(75kb)</tspan></text>
+<rect x="958.20" y="58.00" width="118.80" height="143.63" rx="10.00" fill="#cffafe" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1017.60" y="126.37" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1017.60" dy="0.00">src-svg</tspan><tspan x="1017.60" dy="13.57">(181kb)</tspan></text>
+<rect x="1084.85" y="207.63" width="85.15" height="95.59" rx="10.00" fill="#ffedd5" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1127.42" y="251.97" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1127.42" dy="0.00">README.html</tspan><tspan x="1127.42" dy="13.57">(35kb)</tspan></text>
+<rect x="682.10" y="58.00" width="270.10" height="327.61" rx="10.00" fill="#e0e7ff" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="817.15" y="218.36" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="817.15" dy="0.00">src</tspan><tspan x="817.15" dy="13.57">(10mb)</tspan></text>
+<rect x="958.20" y="308.41" width="120.65" height="77.20" rx="10.00" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1018.52" y="343.56" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1018.52" dy="0.00">src-pdf</tspan><tspan x="1018.52" dy="13.57">(45kb)</tspan></text>
+<rect x="1084.85" y="309.22" width="85.15" height="76.39" rx="10.00" fill="#d1fae5" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1127.42" y="343.96" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1127.42" dy="0.00">build.xml</tspan><tspan x="1127.42" dy="13.57">(20kb)</tspan></text>
+<rect x="1083.00" y="58.00" width="87.00" height="143.63" rx="10.00" fill="#dbeafe" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1126.50" y="126.37" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1126.50" dy="0.00">src-fx</tspan><tspan x="1126.50" dy="13.57">(83kb)</tspan></text>
+<rect x="930.78" y="765.44" width="254.22" height="19.56" rx="3.13" fill="#dcfce7" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1057.89" y="771.77" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1057.89" dy="0.00">README.html</tspan><tspan x="1057.89" dy="13.57">(5kb)</tspan></text>
+<rect x="945.78" y="435.61" width="224.22" height="141.01" rx="10.00" fill="#fce7f3" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1057.89" y="502.67" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1057.89" dy="0.00">tutorial02_CustomStyles</tspan><tspan x="1057.89" dy="13.57">(1mb)</tspan></text>
+<rect x="945.78" y="582.63" width="148.87" height="161.82" rx="10.00" fill="#ede9fe" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1020.22" y="653.30" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1020.22" dy="0.00">tutorial01_GettingStart</tspan><tspan x="1020.22" dy="13.57">ed</tspan><tspan x="1020.22" dy="13.57">(555kb)</tspan></text>
+<rect x="1100.65" y="703.05" width="69.35" height="41.39" rx="6.62" fill="#cffafe" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1135.33" y="713.51" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1135.33" dy="0.00">README.htm</tspan><tspan x="1135.33" dy="13.57">l</tspan><tspan x="1135.33" dy="13.57">(3kb)</tspan></text>
+<rect x="1100.65" y="582.63" width="69.35" height="114.43" rx="10.00" fill="#ffedd5" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1135.33" y="636.39" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1135.33" dy="0.00">resources</tspan><tspan x="1135.33" dy="13.57">(38kb)</tspan></text>
+<rect x="30.00" y="469.59" width="501.86" height="300.41" rx="10.00" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="280.93" y="616.35" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="280.93" dy="0.00">api</tspan><tspan x="280.93" dy="13.57">(31mb)</tspan></text>
+<rect x="537.86" y="701.34" width="108.23" height="68.66" rx="10.00" fill="#d1fae5" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="591.98" y="725.44" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="591.98" dy="0.00">documentation-st</tspan><tspan x="591.98" dy="13.57">yle.css</tspan><tspan x="591.98" dy="13.57">(18kb)</tspan></text>
+<rect x="30.00" y="58.00" width="616.10" height="405.59" rx="10.00" fill="#dbeafe" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="338.05" y="257.35" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="338.05" dy="0.00">javadoc</tspan><tspan x="338.05" dy="13.57">(107mb)</tspan></text>
+<rect x="537.86" y="469.59" width="108.23" height="225.75" rx="10.00" fill="#dcfce7" stroke="#64748b" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="591.98" y="579.02" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="591.98" dy="0.00">readme</tspan><tspan x="591.98" dy="13.57">(353kb)</tspan></text>
+</g>
+<text x="1188.0" y="846.0" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="end">raphit · 22 nodes · 0 edges</text>
+</svg>

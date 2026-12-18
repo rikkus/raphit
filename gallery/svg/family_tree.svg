@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" role="img" aria-label="Family Tree — generations and partnerships">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.14"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#f6f7f9"/>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="22" y="25" font-size="16" font-weight="700" fill="#20242a" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Family Tree — generations and partnerships</text>
+<g transform="translate(20.84,56.84) scale(0.74439)" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif">
+<path d="M 380.00 80.00 L 420.00 80.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 470.00 80.00 L 430.00 80.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 425.00 85.00 L 425.00 125.00 L 215.02 125.00 L 215.02 150.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 425.00 85.00 L 425.00 125.00 L 425.02 125.00 L 425.02 150.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 425.00 85.00 L 425.00 125.00 L 635.02 125.00 L 635.02 150.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 719.97 5.00 L 759.97 5.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 966.05 5.00 L 769.97 5.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 764.97 10.00 L 764.97 50.00 L 85.00 50.00 L 85.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 764.97 10.00 L 764.97 50.00 L 295.00 50.00 L 295.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 764.97 10.00 L 764.97 50.00 L 785.00 50.00 L 785.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 764.97 10.00 L 764.97 50.00 L 995.00 50.00 L 995.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 764.97 10.00 L 764.97 50.00 L 1205.00 50.00 L 1205.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 1261.05 35.00 L 1261.05 55.00 L 655.00 55.00 L 655.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 640.00 80.00 L 650.00 80.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 249.97 5.00 L 289.97 5.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 339.97 5.00 L 299.97 5.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 294.97 10.00 L 294.97 50.00 L 555.00 50.00 L 555.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 1471.05 35.00 L 1471.05 65.00 L 1305.00 65.00 L 1305.00 75.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<path d="M 1290.00 80.00 L 1300.00 80.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+<rect x="210.00" y="75.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="295.00" y="95.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="295.00" dy="0.00">John Fitzgerald Kennedy</tspan></text>
+<rect x="470.00" y="75.00" width="170.00" height="35.00" rx="5.60" fill="#e3e3ff" stroke="#8585a6" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="555.00" y="95.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="555.00" dy="0.00">Jaqueline Lee Bouvier</tspan></text>
+<rect x="79.97" y="0.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="164.97" y="20.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="164.97" dy="0.00">John Vernou Bouvier III</tspan></text>
+<rect x="339.97" y="0.00" width="170.00" height="35.00" rx="5.60" fill="#e3e3ff" stroke="#8585a6" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="424.97" y="20.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="424.97" dy="0.00">Janet Norton Lee</tspan></text>
+<rect x="130.02" y="150.00" width="170.00" height="35.00" rx="5.60" fill="#e3e3ff" stroke="#8585a6" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="215.02" y="170.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="215.02" dy="0.00">Caroline Bouvier Kennedy</tspan></text>
+<rect x="340.02" y="150.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="425.02" y="170.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="425.02" dy="0.00">John Fitzgerald Kennedy</tspan></text>
+<rect x="550.02" y="150.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="635.02" y="170.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="635.02" dy="0.00">Patrick Bouvier Kennedy</tspan></text>
+<rect x="549.97" y="0.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="634.97" y="20.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="634.97" dy="0.00">Joseph Patrick Kennedy</tspan></text>
+<rect x="966.05" y="0.00" width="170.00" height="35.00" rx="5.60" fill="#e3e3ff" stroke="#8585a6" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1051.05" y="20.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1051.05" dy="0.00">Rose Elizabeth Fitzgerald</tspan></text>
+<rect x="0.00" y="75.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="85.00" y="95.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="85.00" dy="0.00">Joseph Patrick Kennedy Jr</tspan></text>
+<rect x="700.00" y="75.00" width="170.00" height="35.00" rx="5.60" fill="#e3e3ff" stroke="#8585a6" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="785.00" y="95.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="785.00" dy="0.00">Rosemary Kennedy</tspan></text>
+<rect x="910.00" y="75.00" width="170.00" height="35.00" rx="5.60" fill="#e3e3ff" stroke="#8585a6" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="995.00" y="95.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="995.00" dy="0.00">Kathleen Kennedy</tspan></text>
+<rect x="1120.00" y="75.00" width="170.00" height="35.00" rx="5.60" fill="#e3e3ff" stroke="#8585a6" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1205.00" y="95.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1205.00" dy="0.00">Eunice Mary Kennedy</tspan></text>
+<rect x="1386.05" y="0.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1471.05" y="20.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1471.05" dy="0.00">Robert Sargent Shriver Jr</tspan></text>
+<rect x="1176.05" y="0.00" width="170.00" height="35.00" rx="5.60" fill="#ffe3c7" stroke="#a68563" stroke-width="1.6" filter="url(#shadow)"/>
+<text x="1261.05" y="20.84" text-anchor="middle" font-size="11.50" font-weight="550" fill="#20242a">
+<tspan x="1261.05" dy="0.00">Aristotle Onassis</tspan></text>
+<rect x="420.00" y="75.00" width="10.00" height="10.00" rx="2.00" fill="#737373" stroke="#000000" stroke-width="1.6" filter="url(#shadow)"/>
+<rect x="759.97" y="0.00" width="10.00" height="10.00" rx="2.00" fill="#737373" stroke="#000000" stroke-width="1.6" filter="url(#shadow)"/>
+<rect x="650.00" y="75.00" width="10.00" height="10.00" rx="2.00" fill="#737373" stroke="#000000" stroke-width="1.6" filter="url(#shadow)"/>
+<rect x="289.97" y="0.00" width="10.00" height="10.00" rx="2.00" fill="#737373" stroke="#000000" stroke-width="1.6" filter="url(#shadow)"/>
+<rect x="1300.00" y="75.00" width="10.00" height="10.00" rx="2.00" fill="#737373" stroke="#000000" stroke-width="1.6" filter="url(#shadow)"/>
+</g>
+<text x="1188.0" y="207.0" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="end">raphit · 20 nodes · 19 edges</text>
+</svg>

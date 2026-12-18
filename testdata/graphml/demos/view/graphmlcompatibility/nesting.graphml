@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:x="http://www.raphit.com/xml/raphit-common/markup/3.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns:r="http://www.raphit.com/xml/raphit-common/3.0"
+         xmlns:yfj="http://www.raphit.com/xml/raphit-for-java/3.1"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml.java/3.1/ygraphml.xsd ">
+  <key id="GraphDescription" for="graph" attr.name="GraphDescription" attr.type="string"/>
+  <key id="d0" for="all" attr.name="UserTags" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/UserTags" />
+  <key id="d1" for="node" attr.name="NodeLabels" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeLabels" />
+  <key id="d2" for="node" attr.name="NodeGeometry" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeGeometry" />
+  <key id="d3" for="node" attr.name="NodeStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeStyle" />
+  <key id="d4" for="node" attr.type="boolean" attr.name="Expanded" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/Expanded">
+    <default>true</default>
+  </key>
+  <key id="d5" for="node" attr.name="NodeViewState" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/NodeViewState" />
+  <key id="d6" for="edge" attr.name="EdgeLabels" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeLabels" />
+  <key id="d7" for="edge" attr.name="EdgeGeometry" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeGeometry" />
+  <key id="d8" for="edge" attr.name="EdgeStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeStyle" />
+  <key id="d9" for="edge" attr.name="EdgeViewState" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/EdgeViewState" />
+  <key id="d10" for="port" attr.name="PortLocationParameter" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortLocationParameter">
+    <default>
+      <x:Static Member="y:FreeNodePortLocationModel.NodeCenterAnchored" />
+    </default>
+  </key>
+  <key id="d11" for="port" attr.name="PortStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortStyle">
+    <default>
+      <x:Static Member="y:VoidPortStyle.Instance" />
+    </default>
+  </key>
+  <key id="d12" for="port" attr.name="PortViewState" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/PortViewState" />
+  <key id="d13" attr.name="SharedData" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/SharedData" />
+  <data key="d13">
+    <r:SharedData>
+      <yfj:RectangleNodeStyle x:Key="1" Paint="#FFFF6C00" CornerSize="3.5">
+        <yfj:RectangleNodeStyle.Pen>
+          <yfj:Pen Paint="#FF662B00" Thickness="1.5"/>
+        </yfj:RectangleNodeStyle.Pen>
+      </yfj:RectangleNodeStyle>
+      <r:GenericLabelModelParameter x:Key="2">
+        <r:GenericLabelModelParameter.Model>
+          <r:GenericLabelModel>
+            <x:Static Member="y:InteriorLabelModel.Center" />
+            <x:Static Member="y:ExteriorLabelModel.North" />
+            <x:Static Member="y:ExteriorLabelModel.South" />
+            <x:Static Member="y:InteriorStretchLabelModel.East" />
+            <x:Static Member="y:InteriorStretchLabelModel.West" />
+          </r:GenericLabelModel>
+        </r:GenericLabelModelParameter.Model>
+      </r:GenericLabelModelParameter>
+      <yfj:DefaultLabelStyle BackgroundPaint="#FFFFC499" Insets="4.0,2.0,4.0,1.0" Shape="ROUND_RECTANGLE" TextAlignment="CENTER" TextPaint="#FF662B00" VerticalTextAlignment="CENTER" x:Key="3"/>
+      <yfj:PolylineEdgeStyle x:Key="4">
+        <yfj:PolylineEdgeStyle.Pen>
+          <yfj:Pen Paint="#FF662B00" Thickness="1.5"/>
+        </yfj:PolylineEdgeStyle.Pen>
+        <yfj:PolylineEdgeStyle.TargetArrow>
+          <yfj:Arrow Paint="#FF662B00" Type="TRIANGLE"/>
+        </yfj:PolylineEdgeStyle.TargetArrow>
+      </yfj:PolylineEdgeStyle>
+      <r:GroupNodeLabelModelParameter PlaceOnTab="False" x:Key="5">
+        <r:GroupNodeLabelModelParameter.Model>
+          <r:GroupNodeLabelModel/>
+        </r:GroupNodeLabelModelParameter.Model>
+      </r:GroupNodeLabelModelParameter>
+      <yfj:GroupNodeStyle ContentAreaHitTransparent="True" GroupIcon="MINUS" IconForegroundPaint="#FF0B7189" IconOffset="2.0" TabBackgroundPaint="#FF0B7189" TabHeight="20.0" TabInset="3.0" TabPaint="#FF9DC6D0" TabPosition="TOP_TRAILING" TabWidth="30.0" x:Key="7">
+        <yfj:GroupNodeStyle.Pen>
+          <yfj:Pen Paint="#FF0B7189" Thickness="2.0"/>
+        </yfj:GroupNodeStyle.Pen>
+      </yfj:GroupNodeStyle>
+      <yfj:DefaultLabelStyle Font="Dialog;11;PLAIN" Insets="0.0" TextClippingEnabled="False" TextPaint="#FF9DC6D0" VerticalTextAlignment="CENTER" x:Key="8"/>
+    </r:SharedData>
+  </data>
+  <graph id="G" edgedefault="directed">
+    <data key="GraphDescription">
+      <![CDATA[A graph with group nodes. Click on the +/- icons for opening/closing groups. Use CTRL-SHIFT-Click on a group node to enter the group. Use CTRL-SHIFT-Click on the background to exit the group.]]>
+    </data>
+    <node id="n0">
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="7" />
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{y:GraphMLReference 5}" Style="{y:GraphMLReference 8}">
+            <r:Label.Text>Group</r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d2">
+        <r:RectD X="453.048387096774" Y="461.82" Width="127.310850439883" Height="162.801700879765" />
+      </data>
+      <graph id="n0:" edgedefault="directed">
+        <node id="n0::n0">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="1" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                <r:Label.Text>4</r:Label.Text>                
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="467.38" Y="491.82" Width="30" Height="30" />
+          </data>
+          <port name="p0" />
+          <port name="p1" />
+        </node>
+        <node id="n0::n1">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="1" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                <r:Label.Text>5</r:Label.Text>
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="458.048387096774" Y="589.621700879765" Width="30" Height="30" />
+          </data>
+          <port name="p0" />
+          <port name="p1" />
+        </node>
+        <node id="n0::n2">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="1" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                <r:Label.Text>6</r:Label.Text>              
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="545.359237536657" Y="496.982404692082" Width="30" Height="30" />
+          </data>
+          <port name="p0" />
+          <port name="p1" />
+          <port name="p2" />
+        </node>
+        <edge id="n0::e0" source="n0::n0" target="n0::n2" sourceport="p0" targetport="p0">
+          <data key="d8">
+            <r:GraphMLReference ResourceKey="4" />
+          </data>
+        </edge>
+        <edge id="n0::e1" source="n0::n0" target="n0::n1" sourceport="p1" targetport="p0">
+          <data key="d8">
+            <r:GraphMLReference ResourceKey="4" />
+          </data>
+        </edge>
+        <edge id="n0::e2" source="n0::n2" target="n0::n1" sourceport="p1" targetport="p1">
+          <data key="d8">
+            <r:GraphMLReference ResourceKey="4" />
+          </data>
+        </edge>
+      </graph>
+      <port name="p0" />
+    </node>
+    <node id="n1">
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="7" />
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{y:GraphMLReference 5}" Style="{y:GraphMLReference 8}">
+            <r:Label.Text>Group</r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d2">
+        <r:RectD X="415.558651026393" Y="205.06" Width="191.291348973607" Height="149.972258064516" />
+      </data>
+      <graph id="n1:" edgedefault="directed">
+        <node id="n1::n0">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="1" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                <r:Label.Text>8</r:Label.Text>
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="493.872434017595" Y="320.032258064516" Width="30" Height="30" />
+          </data>
+          <port name="p0" />
+          <port name="p1" />
+          <port name="p2" />
+        </node>
+        <node id="n1::n1">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="1" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                <r:Label.Text>9</r:Label.Text>
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="571.85" Y="234.06" Width="30" Height="30" />
+          </data>
+          <port name="p0" />
+          <port name="p1" />
+        </node>
+        <node id="n1::n2">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="1" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                <r:Label.Text>10</r:Label.Text>
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="421.558651026393" Y="234.724340175953" Width="30" Height="30" />
+          </data>
+          <port name="p0" />
+          <port name="p1" />
+          <port name="p2" />
+        </node>
+        <edge id="n1::e0" source="n1::n1" target="n1::n0" sourceport="p0" targetport="p0">
+          <data key="d8">
+            <r:GraphMLReference ResourceKey="4" />
+          </data>
+        </edge>
+        <edge id="n1::e1" source="n1::n0" target="n1::n2" sourceport="p1" targetport="p0">
+          <data key="d8">
+            <r:GraphMLReference ResourceKey="4" />
+          </data>
+        </edge>
+        <edge id="n1::e2" source="n1::n2" target="n1::n1" sourceport="p1" targetport="p1">
+          <data key="d8">
+            <r:GraphMLReference ResourceKey="4" />
+          </data>
+        </edge>
+      </graph>
+    </node>
+    <node id="n2">
+      <data key="d3">
+        <r:GraphMLReference ResourceKey="7" />
+      </data>
+      <data key="d1">
+        <x:List>
+          <r:Label LayoutParameter="{y:GraphMLReference 5}" Style="{y:GraphMLReference 8}">
+            <r:Label.Text>Group</r:Label.Text>
+          </r:Label>
+        </x:List>
+      </data>
+      <data key="d2">
+        <r:RectD X="21.99" Y="268.54" Width="277.773929618768" Height="229.964398826979" />
+      </data>
+      <graph id="n2:" edgedefault="directed">
+        <node id="n2::n0">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="1" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                <r:Label.Text>7</r:Label.Text>
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="264.763929618768" Y="296.879765395894" Width="30" Height="30" />
+          </data>
+          <port name="p0" />
+          <port name="p1" />
+        </node>
+        <node id="n2::n1">
+          <data key="d3">
+            <r:GraphMLReference ResourceKey="7" />
+          </data>
+          <data key="d1">
+            <x:List>
+              <r:Label LayoutParameter="{y:GraphMLReference 5}" Style="{y:GraphMLReference 8}">
+                <r:Label.Text>Group</r:Label.Text>
+              </r:Label>
+            </x:List>
+          </data>
+          <data key="d2">
+            <r:RectD X="31.99" Y="299.54" Width="193.961612903226" Height="193.964398826979" />
+          </data>
+          <graph id="n2::n1:" edgedefault="directed">
+            <node id="n2::n1::n0">
+              <data key="d3">
+                <r:GraphMLReference ResourceKey="1" />
+              </data>
+              <data key="d1">
+                <x:List>
+                  <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                    <r:Label.Text>1</r:Label.Text>
+                  </r:Label>
+                </x:List>
+              </data>
+              <data key="d2">
+                <r:RectD X="39.9926686217009" Y="329.542521994135" Width="30" Height="30" />
+              </data>
+              <port name="p0" />
+              <port name="p1" />
+            </node>
+            <node id="n2::n1::n1">
+              <data key="d3">
+                <r:GraphMLReference ResourceKey="1" />
+              </data>
+              <data key="d1">
+                <x:List>
+                  <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                    <r:Label.Text>2</r:Label.Text>
+                  </r:Label>
+                </x:List>
+              </data>
+              <data key="d2">
+                <r:RectD X="97.4765395894431" Y="458.504398826979" Width="30" Height="30" />
+              </data>
+              <port name="p0" />
+              <port name="p1" />
+            </node>
+            <node id="n2::n1::n2">
+              <data key="d3">
+                <r:GraphMLReference ResourceKey="1" />
+              </data>
+              <data key="d1">
+                <x:List>
+                  <r:Label LayoutParameter="{y:GraphMLReference 2}" Style="{y:GraphMLReference 3}">
+                    <r:Label.Text>3</r:Label.Text>
+                  </r:Label>
+                </x:List>
+              </data>
+              <data key="d2">
+                <r:RectD X="190.951612903226" Y="374.193548387097" Width="30" Height="30" />
+              </data>
+              <port name="p0" />
+              <port name="p1" />
+            </node>
+            <edge id="n2::n1::e0" source="n2::n1::n0" target="n2::n1::n1" sourceport="p0" targetport="p0">
+              <data key="d8">
+                <r:GraphMLReference ResourceKey="4" />
+              </data>
+            </edge>
+            <edge id="n2::n1::e1" source="n2::n1::n0" target="n2::n1::n2" sourceport="p1" targetport="p0">
+              <data key="d8">
+                <r:GraphMLReference ResourceKey="4" />
+              </data>
+            </edge>
+            <edge id="n2::n1::e2" source="n2::n1::n1" target="n2::n1::n2" sourceport="p1" targetport="p1">
+              <data key="d8">
+                <r:GraphMLReference ResourceKey="4" />
+              </data>
+            </edge>
+          </graph>
+          <port name="p0" />
+          <port name="p1" />
+        </node>
+        <edge id="n2::e0" source="n2::n0" target="n2::n1" sourceport="p1" targetport="p0">
+          <data key="d8">
+            <r:GraphMLReference ResourceKey="4" />
+          </data>
+        </edge>
+      </graph>
+    </node>
+    <edge id="e0" source="n2::n0" target="n1::n2" sourceport="p0" targetport="p2">
+      <data key="d8">
+        <r:GraphMLReference ResourceKey="4" />
+      </data>
+    </edge>
+    <edge id="e1" source="n2::n1" target="n0" sourceport="p1" targetport="p0">
+      <data key="d8">
+        <r:GraphMLReference ResourceKey="4" />
+      </data>
+    </edge>
+    <edge id="e2" source="n0::n2" target="n1::n0" sourceport="p2" targetport="p2">
+      <data key="d8">
+        <r:GraphMLReference ResourceKey="4" />
+      </data>
+    </edge>
+  </graph>
+</graphml>

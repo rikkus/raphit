@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<graphml xmlns:x="http://www.raphit.com/xml/raphit-common/markup/3.0"
+         xmlns:yfj="http://www.raphit.com/xml/raphit-for-java/4.0"
+         xmlns:r="http://www.raphit.com/xml/raphit-common/3.0"
+         xmlns:yx="http://www.raphit.com/xml/raphit-common/4.0"
+         xmlns:bpmn="http://www.raphit.com/xml/raphit-bpmn/java/4.0"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml.java/3.1/ygraphml.xsd "
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://graphml.graphdrawing.org/xmlns">
+    <key id="d0" for="all" attr.name="UserTags" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/UserTags"/>
+    <key id="d1" for="node" attr.name="NodeLabels" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeLabels"/>
+    <key id="d2" for="node" attr.name="NodeGeometry"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeGeometry"/>
+    <key id="d3" for="node" attr.name="NodeStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/NodeStyle"/>
+    <key id="d4" for="node" attr.type="boolean" attr.name="Expanded"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/Expanded">
+        <default>true</default>
+    </key>
+    <key id="d5" for="node" attr.name="NodeViewState"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/1.1/NodeViewState"/>
+    <key id="d6" for="edge" attr.name="EdgeLabels" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeLabels"/>
+    <key id="d7" for="edge" attr.name="EdgeGeometry"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeGeometry"/>
+    <key id="d8" for="edge" attr.name="EdgeStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/EdgeStyle"/>
+    <key id="d9" for="edge" attr.name="EdgeViewState"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/1.1/EdgeViewState"/>
+    <key id="d10" for="port" attr.name="PortLocationParameter"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortLocationParameter">
+        <default>
+            <x:Static Member="y:FreeNodePortLocationModel.NodeCenterAnchored"/>
+        </default>
+    </key>
+    <key id="d11" for="port" attr.name="PortStyle" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/PortStyle">
+        <default>
+            <x:Static Member="y:VoidPortStyle.Instance"/>
+        </default>
+    </key>
+    <key id="d12" for="port" attr.name="PortViewState"
+         r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/folding/1.1/PortViewState"/>
+    <key id="d13" attr.name="SharedData" r:attr.uri="http://www.raphit.com/xml/raphit-common/2.0/SharedData"/>
+    <data key="d13">
+        <r:SharedData>
+            <yx:InteriorNodeLabelModel x:Key="1"/>
+            <bpmn:BpmnEdgeStyle x:Key="2"/>
+            <yfj:LabelStyle x:Key="3" Font="Dialog;9"/>
+        </r:SharedData>
+    </data>
+    <graph id="G" edgedefault="directed">
+        <node id="n0">
+            <data key="d3">
+                <bpmn:EventNodeStyle Type="MESSAGE" MinimumSize="20,20"/>
+            </data>
+            <data key="d1">
+                <x:List>
+                    <r:Label>
+                        <r:Label.Text><![CDATA[Working
+group active]]></r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:ExteriorNodeLabelModelParameter Position="Left">
+                                <yx:ExteriorNodeLabelModelParameter.Model>
+                                    <yx:ExteriorNodeLabelModel/>
+                                </yx:ExteriorNodeLabelModelParameter.Model>
+                            </yx:ExteriorNodeLabelModelParameter>
+                        </r:Label.LayoutParameter>
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="Dialog;9"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d2">
+                <r:RectD X="0" Y="-125.90277777777777" Width="30" Height="30"/>
+            </data>
+            <port name="p0"/>
+            <port name="p1">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="1,0.5"/>
+                </data>
+            </port>
+        </node>
+        <node id="n1">
+            <data key="d3">
+                <bpmn:EventNodeStyle Type="TIMER" MinimumSize="20,20"/>
+            </data>
+            <data key="d1">
+                <x:List>
+                    <r:Label>
+                        <r:Label.Text><![CDATA[Friday at
+18:00h]]></r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:ExteriorNodeLabelModelParameter Position="Top">
+                                <yx:ExteriorNodeLabelModelParameter.Model>
+                                    <yx:ExteriorNodeLabelModel/>
+                                </yx:ExteriorNodeLabelModelParameter.Model>
+                            </yx:ExteriorNodeLabelModelParameter>
+                        </r:Label.LayoutParameter>
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="Dialog;9"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d2">
+                <r:RectD X="74.5" Y="-125.90277777777777" Width="30" Height="30"/>
+            </data>
+            <port name="p0"/>
+            <port name="p1">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0,0.5"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="1,0.5"/>
+                </data>
+            </port>
+            <port name="p3">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.5,1"/>
+                </data>
+            </port>
+        </node>
+        <node id="n2">
+            <data key="d3">
+                <bpmn:ActivityNodeStyle MinimumSize="40,40"/>
+            </data>
+            <data key="d1">
+                <x:List>
+                    <r:Label>
+                        <r:Label.Text><![CDATA[Check status of
+working group]]></r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:InteriorNodeLabelModelParameter Position="Center" Model="{y:GraphMLReference 1}"/>
+                        </r:Label.LayoutParameter>
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="Dialog;9"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d2">
+                <r:RectD X="154.5" Y="-45" Width="99.583333333333314" Height="40"/>
+            </data>
+            <port name="p0"/>
+            <port name="p1">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0,0.5"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="1,0.5"/>
+                </data>
+            </port>
+        </node>
+        <node id="n3">
+            <data key="d3">
+                <bpmn:GatewayNodeStyle MinimumSize="20,20"/>
+            </data>
+            <data key="d1">
+                <x:List>
+                    <r:Label>
+                        <r:Label.Text><![CDATA[Working
+group still
+active?]]></r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:InteriorNodeLabelModelParameter Position="Center" Model="{y:GraphMLReference 1}"/>
+                        </r:Label.LayoutParameter>
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="Dialog;9"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d2">
+                <r:RectD X="304.08333333333326" Y="-147.91666666666663" Width="74.027777777777771"
+                         Height="74.027777777777715"/>
+            </data>
+            <port name="p0"/>
+            <port name="p1">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.5,1"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="1,0.5"/>
+                </data>
+            </port>
+            <port name="p3">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0,0.5"/>
+                </data>
+            </port>
+        </node>
+        <node id="n4">
+            <data key="d3">
+                <bpmn:EventNodeStyle Type="TERMINATE" Characteristic="END" MinimumSize="20,20"/>
+            </data>
+            <data key="d2">
+                <r:RectD X="418.11111111111109" Y="-125.90277777777777" Width="30" Height="30"/>
+            </data>
+            <port name="p0"/>
+            <port name="p1">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0,0.5"/>
+                </data>
+            </port>
+        </node>
+        <node id="n5">
+            <data key="d3">
+                <bpmn:ActivityNodeStyle MinimumSize="40,40"/>
+            </data>
+            <data key="d1">
+                <x:List>
+                    <r:Label>
+                        <r:Label.Text><![CDATA[[Send]
+Send current
+issue list]]></r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:InteriorNodeLabelModelParameter Position="Center" Model="{y:GraphMLReference 1}"/>
+                        </r:Label.LayoutParameter>
+                        <r:Label.Style>
+                            <yfj:LabelStyle Font="Dialog;9"/>
+                        </r:Label.Style>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d2">
+                <r:RectD X="167.27777777777774" Y="-136.80555555555554" Width="74.027777777777828"
+                         Height="51.805555555555543"/>
+            </data>
+            <port name="p0"/>
+            <port name="p1">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0,0.5"/>
+                </data>
+            </port>
+            <port name="p2">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="1,0.5"/>
+                </data>
+            </port>
+            <port name="p3">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.5,0"/>
+                </data>
+            </port>
+        </node>
+        <node id="n6">
+            <data key="d3">
+                <bpmn:DataObjectNodeStyle MinimumSize="25,30"/>
+            </data>
+            <data key="d1">
+                <x:List>
+                    <r:Label Style="{y:GraphMLReference 3}">
+                        <r:Label.Text><![CDATA[Issue list]]></r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:ExteriorNodeLabelModelParameter Position="Left">
+                                <yx:ExteriorNodeLabelModelParameter.Model>
+                                    <yx:ExteriorNodeLabelModel/>
+                                </yx:ExteriorNodeLabelModelParameter.Model>
+                            </yx:ExteriorNodeLabelModelParameter>
+                        </r:Label.LayoutParameter>
+                    </r:Label>
+                </x:List>
+            </data>
+            <data key="d2">
+                <r:RectD X="189.29166666666666" Y="-231.80555555555554" Width="30" Height="45"/>
+            </data>
+            <port name="p0"/>
+            <port name="p1">
+                <data key="d10">
+                    <r:FreeNodePortLocationModelParameter Ratio="0.5,0.833333333333333"/>
+                </data>
+            </port>
+        </node>
+        <edge id="e0" source="n0" target="n1" sourceport="p1" targetport="p1">
+            <data key="d8">
+                <r:GraphMLReference ResourceKey="2"/>
+            </data>
+        </edge>
+        <edge id="e1" source="n1" target="n2" sourceport="p3" targetport="p1">
+            <data key="d8">
+                <r:GraphMLReference ResourceKey="2"/>
+            </data>
+            <data key="d7">
+                <x:List>
+                    <r:Bend Location="89.5,-25"/>
+                </x:List>
+            </data>
+        </edge>
+        <edge id="e2" source="n2" target="n3" sourceport="p2" targetport="p1">
+            <data key="d8">
+                <r:GraphMLReference ResourceKey="2"/>
+            </data>
+            <data key="d7">
+                <x:List>
+                    <r:Bend Location="341.097222222222,-25"/>
+                </x:List>
+            </data>
+        </edge>
+        <edge id="e3" source="n3" target="n4" sourceport="p2" targetport="p1">
+            <data key="d8">
+                <r:GraphMLReference ResourceKey="2"/>
+            </data>
+            <data key="d6">
+                <x:List>
+                    <r:Label Style="{y:GraphMLReference 3}">
+                        <r:Label.Text>No</r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:EdgeSegmentLabelModelParameter SideOfEdge="RightOfEdge">
+                                <yx:EdgeSegmentLabelModelParameter.Model>
+                                    <yx:EdgeSegmentLabelModel Distance="0.99"/>
+                                </yx:EdgeSegmentLabelModelParameter.Model>
+                            </yx:EdgeSegmentLabelModelParameter>
+                        </r:Label.LayoutParameter>
+                    </r:Label>
+                </x:List>
+            </data>
+        </edge>
+        <edge id="e4" source="n3" target="n5" sourceport="p3" targetport="p2">
+            <data key="d8">
+                <r:GraphMLReference ResourceKey="2"/>
+            </data>
+            <data key="d6">
+                <x:List>
+                    <r:Label Style="{y:GraphMLReference 3}">
+                        <r:Label.Text>Yes</r:Label.Text>
+                        <r:Label.LayoutParameter>
+                            <yx:EdgeSegmentLabelModelParameter SideOfEdge="LeftOfEdge">
+                                <yx:EdgeSegmentLabelModelParameter.Model>
+                                    <yx:EdgeSegmentLabelModel Distance="0.99"/>
+                                </yx:EdgeSegmentLabelModelParameter.Model>
+                            </yx:EdgeSegmentLabelModelParameter>
+                        </r:Label.LayoutParameter>
+                    </r:Label>
+                </x:List>
+            </data>
+        </edge>
+        <edge id="e5" source="n5" target="n1" sourceport="p1" targetport="p2">
+            <data key="d8">
+                <r:GraphMLReference ResourceKey="2"/>
+            </data>
+        </edge>
+        <edge id="e6" source="n6" target="n5" sourceport="p1" targetport="p3">
+            <data key="d8">
+                <bpmn:BpmnEdgeStyle Type="DIRECTED_ASSOCIATION"/>
+            </data>
+        </edge>
+    </graph>
+</graphml>

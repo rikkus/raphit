@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/graphml" xmlns:raphit="http://www.raphit.com/xml/raphit/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  
+  <key for="graphml" id="d0" raphit.type="resources"/>
+  <key for="port" id="d1" raphit.type="portgraphics"/>
+  <key for="port" id="d2" raphit.type="portgeometry"/>
+  <key for="port" id="d3" raphit.type="portuserdata"/>
+  <key attr.name="url" attr.type="string" for="node" id="d4"/>
+  <key attr.name="description" attr.type="string" for="node" id="d5"/>
+  <key for="node" id="d6" raphit.type="nodegraphics"/>
+  <key attr.name="References" attr.type="string" for="graph" id="d7">
+    <default/>
+  </key>
+  <key attr.name="Description" attr.type="string" for="graph" id="d8">
+    <default/>
+  </key>
+  <key attr.name="url" attr.type="string" for="edge" id="d9"/>
+  <key attr.name="description" attr.type="string" for="edge" id="d10"/>
+  <key for="edge" id="d11" raphit.type="edgegraphics"/>
+  <graph edgedefault="directed" id="G">
+    <data key="d7"><![CDATA[Prof. Thomas Allweyer, BPMN 2.0 - Introduction to the Standard for Business Process Modeling, p.47]]></data>
+    <data key="d8"><![CDATA[Example of a collaboration diagram]]></data>
+    <node id="n0" raphit.foldertype="group">
+      <data key="d6">
+        <r:TableNode configuration="com.raphit.bpmn.Pool">
+          <r:Geometry height="118.40429687499983" width="865.3333333333335" x="-401.2" y="-138.1521484375001"/>
+          <r:Fill color="#FFF2BC" color2="#D4D4D4CC" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="l" rotationAngle="270.0" textColor="#000000" visible="true" width="72.3642578125" x="4.0" y="23.020019531249915">Enterprise</r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="POOL_TYPE_LANE"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_COLUMN_SELECTION_STYLE">
+              <r:SimpleStyle fillColor="#474A4380" lineColor="#000000" lineType="line" lineWidth="3.0"/>
+            </r:Property>
+            <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_ROW_STYLE">
+              <r:SimpleStyle fillColor="#474A4340" lineColor="#000000" lineType="line" lineWidth="1.0"/>
+            </r:Property>
+            <r:Property class="java.awt.Color" name="POOL_LANE_COLOR_ALTERNATING" value="#ffffff"/>
+            <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_ROW_SELECTION_STYLE">
+              <r:SimpleStyle fillColor="#474A4380" lineColor="#000000" lineType="line" lineWidth="3.0"/>
+            </r:Property>
+            <r:Property class="java.lang.String" name="POOL_LANE_STYLE" value="lane.style.rows"/>
+            <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+            <r:Property class="java.awt.Color" name="POOL_LANE_COLOR_MAIN" value="#ffffff"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_COLUMN_STYLE">
+              <r:SimpleStyle fillColor="#474A4340" lineColor="#000000" lineType="line" lineWidth="1.0"/>
+            </r:Property>
+          </r:StyleProperties>
+          <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="100.0"/>
+          <r:Insets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+          <r:BorderInsets bottom="32" bottomF="32.29999999999984" left="24" leftF="24.400000000000034" right="31" rightF="30.93333333333345" top="28" topF="28.19999999999999"/>
+          <r:Table autoResizeTable="true" defaultColumnWidth="360.0" defaultMinimumColumnWidth="30.0" defaultMinimumRowHeight="30.0" defaultRowHeight="107.0">
+            <r:DefaultColumnInsets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+            <r:DefaultRowInsets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+            <r:Insets bottom="0.0" left="30.0" right="0.0" top="0.0"/>
+            <r:Columns>
+              <r:Column id="column_0" minimumWidth="30.0" width="835.3333333333335">
+                <r:Insets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+              </r:Column>
+            </r:Columns>
+            <r:Rows>
+              <r:Row height="118.40429687499983" id="row_0" minimumHeight="50.703125">
+                <r:Insets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+              </r:Row>
+            </r:Rows>
+          </r:Table>
+        </r:TableNode>
+      </data>
+      <graph edgedefault="directed" id="n0:">
+        <node id="n0::n0">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Event.withShadow">
+              <r:Geometry height="30.0" width="30.0" x="-346.79999999999995" y="-96.00000000000006"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#27AE27" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="13.0" y="34.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.0" nodeRatioY="0.5" offsetX="0.0" offsetY="4.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="EVENT_TYPE_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+                <r:Property class="com.raphit.raphit.bpmn.view.EventCharEnum" name="com.raphit.bpmn.characteristic" value="EVENT_CHARACTERISTIC_START"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="-286.7999999999999" y="-108.50000000000006"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="62.705078125" x="11.1474609375" y="10.798828125">Receive
+Application</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n2">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="-171.7999999999999" y="-108.50000000000006"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="46.005859375" x="19.4970703125" y="10.798828125">Confirm
+Receipt</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n3">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="-56.7999999999999" y="-108.49999999999994"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="52.017578125" x="16.4912109375" y="10.798828125">Invite to
+Interview</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n4">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="58.2000000000001" y="-108.50000000000006"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="56.0078125" x="14.49609375" y="10.798828125">Carry Out
+Interview</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n5">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="173.2000000000001" y="-108.50000000000006"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="48.103515625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="70.69140625" x="7.154296875" y="3.4482421875">Send
+Employment
+Contract</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n6">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="288.20000000000005" y="-108.50000000000011"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="11" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="57.904296875" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="65.1337890625" x="9.93310546875" y="-1.4521484375">Receive
+Signed
+Employment
+Contract</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n7">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Event.withShadow">
+              <r:Geometry height="30.0" width="30.0" x="403.20000000000005" y="-96.00000000000011"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#B11F1F" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="13.0" y="34.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.0" nodeRatioY="0.5" offsetX="0.0" offsetY="4.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="EVENT_TYPE_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+                <r:Property class="com.raphit.raphit.bpmn.view.EventCharEnum" name="com.raphit.bpmn.characteristic" value="EVENT_CHARACTERISTIC_END"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="n1" raphit.foldertype="group">
+      <data key="d6">
+        <r:TableNode configuration="com.raphit.bpmn.Pool">
+          <r:Geometry height="115.5" width="865.3333333333335" x="-401.20000000000005" y="-327.00000000000006"/>
+          <r:Fill color="#FFF2BC" color2="#D4D4D4CC" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="l" rotationAngle="270.0" textColor="#000000" visible="true" width="65.70654296875" x="4.0" y="24.896728515625">Applicant</r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="POOL_TYPE_LANE"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_COLUMN_SELECTION_STYLE">
+              <r:SimpleStyle fillColor="#474A4380" lineColor="#000000" lineType="line" lineWidth="3.0"/>
+            </r:Property>
+            <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_ROW_STYLE">
+              <r:SimpleStyle fillColor="#474A4340" lineColor="#000000" lineType="line" lineWidth="1.0"/>
+            </r:Property>
+            <r:Property class="java.awt.Color" name="POOL_LANE_COLOR_ALTERNATING" value="#ffffff"/>
+            <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_ROW_SELECTION_STYLE">
+              <r:SimpleStyle fillColor="#474A4380" lineColor="#000000" lineType="line" lineWidth="3.0"/>
+            </r:Property>
+            <r:Property class="java.lang.String" name="POOL_LANE_STYLE" value="lane.style.rows"/>
+            <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+            <r:Property class="java.awt.Color" name="POOL_LANE_COLOR_MAIN" value="#ffffff"/>
+            <r:Property name="y.view.tabular.TableNodePainter.ALTERNATE_COLUMN_STYLE">
+              <r:SimpleStyle fillColor="#474A4340" lineColor="#000000" lineType="line" lineWidth="1.0"/>
+            </r:Property>
+          </r:StyleProperties>
+          <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="100.0"/>
+          <r:Insets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+          <r:BorderInsets bottom="33" bottomF="33.099999999999966" left="24" leftF="24.400000000000034" right="31" rightF="30.93333333333345" top="27" topF="27.399999999999864"/>
+          <r:Table autoResizeTable="true" defaultColumnWidth="360.0" defaultMinimumColumnWidth="30.0" defaultMinimumRowHeight="30.0" defaultRowHeight="107.0">
+            <r:DefaultColumnInsets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+            <r:DefaultRowInsets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+            <r:Insets bottom="0.0" left="30.0" right="0.0" top="0.0"/>
+            <r:Columns>
+              <r:Column id="column_0" minimumWidth="30.0" width="835.3333333333335">
+                <r:Insets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+              </r:Column>
+            </r:Columns>
+            <r:Rows>
+              <r:Row height="115.5" id="row_0" minimumHeight="50.703125">
+                <r:Insets bottom="0.0" left="0.0" right="0.0" top="0.0"/>
+              </r:Row>
+            </r:Rows>
+          </r:Table>
+        </r:TableNode>
+      </data>
+      <graph edgedefault="directed" id="n1:">
+        <node id="n1::n0">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Event.withShadow">
+              <r:Geometry height="30.0" width="30.0" x="-346.8" y="-287.10000000000014"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#27AE27" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="13.0" y="34.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.0" nodeRatioY="0.5" offsetX="0.0" offsetY="4.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="EVENT_TYPE_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+                <r:Property class="com.raphit.raphit.bpmn.view.EventCharEnum" name="com.raphit.bpmn.characteristic" value="EVENT_CHARACTERISTIC_START"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="-286.79999999999995" y="-299.60000000000014"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="62.705078125" x="11.1474609375" y="10.798828125">Write Job
+Application</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n2">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="-171.79999999999995" y="-299.60000000000014"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="48.103515625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="72.02734375" x="6.486328125" y="3.4482421875">Receive
+Confirmation
+of Receipt</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n3">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="-56.799999999999955" y="-299.6"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="48.103515625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="65.37109375" x="9.814453125" y="3.4482421875">Receive 
+Invitation to
+Interview</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n4">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="58.200000000000045" y="-299.60000000000014"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="33.40234375" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="68.693359375" x="8.1533203125" y="10.798828125">Take Part in
+Interview</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n5">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="173.20000000000005" y="-299.60000000000014"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="48.103515625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="70.69140625" x="7.154296875" y="3.4482421875">Receive
+Employment
+Contract</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n6">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Activity.withShadow">
+              <r:Geometry height="55.0" width="85.0" x="288.20000000000005" y="-299.6000000000002"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#123EA2" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="48.103515625" modelName="internal" modelPosition="c" textColor="#000000" visible="true" width="76.703125" x="4.1484375" y="3.4482421875">Sign Contract
+and Send It
+Back</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="ACTIVITY_TYPE_STATELESS_TASK_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n7">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.bpmn.Event.withShadow">
+              <r:Geometry height="30.0" width="30.0" x="403.20000000000005" y="-287.1000000000002"/>
+              <r:Fill color="#FFFFFFE6" color2="#D4D4D4CC" transparent="false"/>
+              <r:BorderStyle color="#B11F1F" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" modelName="custom" textColor="#000000" visible="true" width="4.0" x="13.0" y="34.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="-0.5" nodeRatioX="0.0" nodeRatioY="0.5" offsetX="0.0" offsetY="4.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="EVENT_TYPE_PLAIN"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.line.color" value="#000000"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill" value="#ffffff"/>
+                <r:Property class="java.awt.Color" name="com.raphit.bpmn.icon.fill2" value="#d4d4d4"/>
+                <r:Property class="com.raphit.raphit.bpmn.view.EventCharEnum" name="com.raphit.bpmn.characteristic" value="EVENT_CHARACTERISTIC_END"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <edge id="n0::e0" source="n0::n0" target="n0::n1">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n0::e1" source="n0::n1" target="n0::n2">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n0::e2" source="n0::n2" target="n0::n3">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="-71.7999999999999" y="-81.00000000000006"/>
+            <r:Point x="-71.7999999999999" y="-80.99999999999994"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n0::e3" source="n0::n3" target="n0::n4">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="43.2000000000001" y="-80.99999999999994"/>
+            <r:Point x="43.2000000000001" y="-81.00000000000006"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n0::e4" source="n0::n4" target="n0::n5">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n0::e5" source="n0::n5" target="n0::n6">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="273.20000000000005" y="-81.00000000000006"/>
+            <r:Point x="273.20000000000005" y="-81.00000000000011"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n0::e6" source="n0::n6" target="n0::n7">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n1::e0" source="n1::n0" target="n1::n1">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n1::e1" source="n1::n1" target="n1::n2">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n1::e2" source="n1::n2" target="n1::n3">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="-71.79999999999995" y="-272.10000000000014"/>
+            <r:Point x="-71.79999999999995" y="-272.1"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n1::e3" source="n1::n3" target="n1::n4">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="43.200000000000045" y="-272.1"/>
+            <r:Point x="43.200000000000045" y="-272.10000000000014"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n1::e4" source="n1::n4" target="n1::n5">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n1::e5" source="n1::n5" target="n1::n6">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="273.20000000000005" y="-272.10000000000014"/>
+            <r:Point x="273.20000000000005" y="-272.1000000000002"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="n1::e6" source="n1::n6" target="n1::n7">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_SEQUENCE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="e0" source="n1::n1" target="n0::n1">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="-5.6843418860808015E-14" ty="-10.299999999999898"/>
+          <r:LineStyle color="#000000" type="dashed" width="1.0"/>
+          <r:Arrows source="transparent_circle" target="white_delta"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="62.705078125" x="-31.352536010742142" y="58.69980163574209">Application<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_MESSAGE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="n0::n2" target="n1::n2">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="-5.6843418860808015E-14" sy="-20.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="1.0"/>
+          <r:Arrows source="transparent_circle" target="white_delta"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="33.40234375" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="72.02734375" x="-36.01366882324214" y="-84.77389984130869">Confirmation
+of Receipt<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_MESSAGE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="n0::n3" target="n1::n3">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="-5.6843418860808015E-14" sy="-8.699999999999989" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="1.0"/>
+          <r:Arrows source="transparent_circle" target="white_delta"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="52.029296875" x="-26.01464824676509" y="-77.36386566162108">Invitation<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_MESSAGE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="n0::n4" target="n1::n4">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="-23.200000000000102" sy="-6.299999999999898" tx="-23.200000000000045" ty="0.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="1.0"/>
+          <r:Arrows source="transparent_circle" target="white_delta"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="52.029296875" x="-26.0146484375" y="-77.4406250000001">Question<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_MESSAGE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="e4" source="n0::n5" target="n1::n5">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="-5.6843418860808015E-14" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="1.0"/>
+          <r:Arrows source="transparent_circle" target="white_delta"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="33.40234375" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="70.69140625" x="-35.34570007324214" y="-84.77121429443369">Employment
+Contract<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_MESSAGE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="e5" source="n1::n6" target="n0::n6">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="10.500000000000227"/>
+          <r:LineStyle color="#000000" type="dashed" width="1.0"/>
+          <r:Arrows source="transparent_circle" target="white_delta"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="48.103515625" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="70.69140625" x="-35.345715332031205" y="43.984957885742034">Signed
+Employment
+Contract<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_MESSAGE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+    <edge id="e6" source="n1::n4" target="n0::n4">
+      <data key="d11">
+        <r:GenericEdge configuration="com.raphit.bpmn.Connection">
+          <r:Path sx="23.333333333333428" sy="20.800000000000068" tx="23.33333333333337" ty="0.0"/>
+          <r:LineStyle color="#000000" type="dashed" width="1.0"/>
+          <r:Arrows source="transparent_circle" target="white_delta"/>
+          <r:EdgeLabel alignment="center" backgroundColor="#FFFFFF" distance="2.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="44.013671875" x="-22.006835428873558" y="58.7054931640624">Answer<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="10.0" distanceToCenter="false" position="center" ratio="0.5" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:StyleProperties>
+            <r:Property class="com.raphit.raphit.bpmn.view.BPMNTypeEnum" name="com.raphit.bpmn.type" value="CONNECTION_TYPE_MESSAGE_FLOW"/>
+          </r:StyleProperties>
+        </r:GenericEdge>
+      </data>
+    </edge>
+  </graph>
+  <data key="d0">
+    <r:Resources/>
+  </data>
+</graphml>

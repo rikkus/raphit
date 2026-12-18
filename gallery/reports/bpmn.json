@@ -1,0 +1,21 @@
+{
+  "audit": {
+    "all_routed": true,
+    "bends": 34,
+    "crossings": 1,
+    "edge_count": 33,
+    "group_containment_violations": [],
+    "group_count": 2,
+    "node_count": 30,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [],
+    "structural_issues": []
+  },
+  "effective": "bpmn",
+  "orientation": "top_to_bottom",
+  "requested": "bpmn",
+  "seed": 17,
+  "warnings": []
+}

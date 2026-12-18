@@ -1,0 +1,1487 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:java="http://www.raphit.com/xml/raphit-common/1.0/java" xmlns:sys="http://www.raphit.com/xml/raphit-common/markup/primitives/2.0" xmlns:x="http://www.raphit.com/xml/raphit-common/markup/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/graphml" xmlns:raphit="http://www.raphit.com/xml/raphit/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  
+  <key attr.name="Description" attr.type="string" for="graph" id="d0"/>
+  <key for="port" id="d1" raphit.type="portgraphics"/>
+  <key for="port" id="d2" raphit.type="portgeometry"/>
+  <key for="port" id="d3" raphit.type="portuserdata"/>
+  <key attr.name="url" attr.type="string" for="node" id="d4"/>
+  <key attr.name="description" attr.type="string" for="node" id="d5"/>
+  <key for="node" id="d6" raphit.type="nodegraphics"/>
+  <key for="graphml" id="d7" raphit.type="resources"/>
+  <key attr.name="url" attr.type="string" for="edge" id="d8"/>
+  <key attr.name="description" attr.type="string" for="edge" id="d9"/>
+  <key for="edge" id="d10" raphit.type="edgegraphics"/>
+  <graph edgedefault="directed" id="G">
+    <data key="d0"><![CDATA[Example of a polyglutamine (polyQ) proteins interference pathway.]]></data>
+    <node id="n0" raphit.foldertype="group">
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="128.0" width="130.0" x="945.0" y="106.0"/>
+              <r:Fill color="#C0C0C0" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="63.0" y="8.0"/>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="80.0" width="80.0" x="-40.0" y="-40.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="8.0">LABEL</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="true" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n0:">
+        <node id="n0::n0">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="110.0" x="955.0" y="128.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="95.3828125" x="7.30859375" y="10.6494140625">misfolded protein<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" bottomInset="0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="16.0" horizontalTextPosition="center" iconData="1" iconTextGap="0" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="17.0" x="17.806286986594387" y="-8.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="-0.5" labelRatioY="0.0" nodeRatioX="-0.33812466375823286" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n0::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="955.0" y="179.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="38.6875" x="20.65625" y="10.6494140625">Hsp70<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="n1" raphit.foldertype="group">
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="134.0" width="135.0" x="1152.5" y="313.0"/>
+              <r:Fill color="#C0C0C0" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="65.5" y="8.0"/>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="80.0" width="80.0" x="-40.0" y="-40.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="8.0">LABEL</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="true" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n1:">
+        <node id="n1::n0">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="115.0" x="1162.5" y="392.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="100.05859375" x="7.470703125" y="10.6494140625">PolyQ aggregates<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n1::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="1162.5" y="335.12548828125"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="27.34375" x="26.328125" y="10.6494140625">Sis1<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#FFFFFF" bottomInset="2" fontFamily="Dialog" fontSize="10" fontStyle="plain" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" leftInset="4" lineColor="#000000" modelName="custom" rightInset="4" textColor="#000000" topInset="2" verticalTextPosition="center" visible="true" width="23.5615234375" x="28.21923828125" y="-8.12548828125">N:2<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.mcount" value="2"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="n2">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+          <r:Geometry height="40.0" width="115.0" x="1252.5" y="460.0"/>
+          <r:Fill color="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="100.05859375" x="7.470703125" y="10.6494140625">PolyQ aggregates<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n3">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+          <r:Geometry height="40.0" width="80.0" x="1050.0" y="460.0"/>
+          <r:Fill color="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="27.34375" x="26.328125" y="10.6494140625">Sis1<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#FFFFFF" bottomInset="2" fontFamily="Dialog" fontSize="10" fontStyle="plain" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" leftInset="4" lineColor="#000000" modelName="custom" rightInset="4" textColor="#000000" topInset="2" verticalTextPosition="center" visible="true" width="23.5615234375" x="28.21923828125" y="-8.12548828125">N:2<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.mcount" value="2"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n4">
+      <data key="d6">
+        <r:ShapeNode>
+          <r:Geometry height="18.0" width="18.0" x="1211.0" y="471.0"/>
+          <r:Fill color="#000000" transparent="false"/>
+          <r:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="7.0" y="7.0">
+            <r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:Shape type="ellipse"/>
+        </r:ShapeNode>
+      </data>
+    </node>
+    <node id="n5">
+      <data key="d6">
+        <r:ShapeNode>
+          <r:Geometry height="18.0" width="18.0" x="1001.0" y="471.0"/>
+          <r:Fill color="#000000" transparent="false"/>
+          <r:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="7.0" y="7.0">
+            <r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:Shape type="ellipse"/>
+        </r:ShapeNode>
+      </data>
+    </node>
+    <node id="n6">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Process">
+          <r:Geometry height="18.0" width="18.0" x="1001.0" y="61.0"/>
+          <r:Fill color="#FFFFFF" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="17.1513671875" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="7.7861328125" x="5.10693359375" y="0.42431640625">?<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n7" raphit.foldertype="folder">
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="1">
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="80.0" width="80.0" x="862.0" y="1310.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="108.05078125" x="-14.025390625" y="8.0">cytosol proteasome</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="40.0" width="122.0" x="949.0" y="0.0"/>
+              <r:Fill color="#C0C0C0" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="108.05078125" x="6.974609375" y="10.6494140625">cytosol proteasome<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="8.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="true" closedHeight="40.0" closedWidth="122.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n7:"/>
+    </node>
+    <node id="n8">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Process">
+          <r:Geometry height="18.0" width="18.0" x="851.0" y="161.0"/>
+          <r:Fill color="#FFFFFF" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="0.0" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="0.0" x="9.0" y="9.0">
+            <r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n9">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+          <r:Geometry height="40.0" width="80.0" x="750.0" y="150.0"/>
+          <r:Fill color="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="18.677734375" x="30.6611328125" y="10.6494140625">E3<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n10">
+      <data key="d6">
+        <r:ShapeNode>
+          <r:Geometry height="30.0" width="30.0" x="845.0" y="105.0"/>
+          <r:Fill color="#FFCC99" transparent="false"/>
+          <r:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="19.33984375" x="5.330078125" y="5.6494140625">Ub<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:Shape type="ellipse"/>
+        </r:ShapeNode>
+      </data>
+    </node>
+    <node id="n11" raphit.foldertype="group">
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="127.0" width="130.0" x="795.0" y="206.5"/>
+              <r:Fill color="#C0C0C0" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="63.0" y="8.0"/>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="80.0" width="80.0" x="-40.0" y="-40.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="8.0">LABEL</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="true" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n11:">
+        <node id="n11::n0">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="110.0" x="805.0" y="228.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="95.3828125" x="7.30859375" y="10.6494140625">misfolded protein<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" bottomInset="0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="15.0" horizontalTextPosition="center" iconData="2" iconTextGap="0" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="15.0" x="20.57260705433748" y="-7.5">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="-0.5" labelRatioY="0.0" nodeRatioX="-0.3129762995060229" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n11::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="805.0" y="278.5"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="38.6875" x="20.65625" y="10.6494140625">Hsp70<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="n12" raphit.foldertype="group">
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="193.0" width="130.0" x="845.0" y="383.5"/>
+              <r:Fill color="#C0C0C0" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="63.0" y="8.0"/>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+            <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+              <r:Geometry height="80.0" width="80.0" x="-40.0" y="-40.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="8.0">LABEL</r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+              </r:StyleProperties>
+              <r:State autoResize="true" closed="true" closedHeight="80.0" closedWidth="80.0"/>
+              <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GenericGroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n12:">
+        <node id="n12::n0">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="855.0" y="521.5"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="38.6875" x="20.65625" y="10.6494140625">Hsp70<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n12::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="855.0" y="405.62548828125"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="27.34375" x="26.328125" y="10.6494140625">Sis1<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#FFFFFF" bottomInset="2" fontFamily="Dialog" fontSize="10" fontStyle="plain" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" leftInset="4" lineColor="#000000" modelName="custom" rightInset="4" textColor="#000000" topInset="2" verticalTextPosition="center" visible="true" width="23.5615234375" x="28.21923828125" y="-8.12548828125">N:2<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.mcount" value="2"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n12::n2">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="110.0" x="855.0" y="470.5"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="95.3828125" x="7.30859375" y="10.6494140625">misfolded protein<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" bottomInset="0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="16.0" horizontalTextPosition="center" iconData="1" iconTextGap="0" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="17.0" x="17.806286986594387" y="-8.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="-0.5" labelRatioY="0.0" nodeRatioX="-0.33812466375823286" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="n13">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Process">
+          <r:Geometry height="18.0" width="18.0" x="801.0" y="471.0"/>
+          <r:Fill color="#FFFFFF" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="0.0" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="0.0" x="9.0" y="9.0">
+            <r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n14">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+          <r:Geometry height="40.0" width="80.0" x="770.0" y="590.0"/>
+          <r:Fill color="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="46.6796875" x="16.66015625" y="10.6494140625">importin<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n15" raphit.foldertype="group">
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GroupNode>
+              <r:Geometry height="410.0" width="650.0" x="110.0" y="200.0"/>
+              <r:Fill color="#999999" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="3.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="5.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="tr" textColor="#000000" verticalTextPosition="bottom" visible="true" width="45.361328125" x="599.638671875" y="5.0">nucleus</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="false" closedHeight="80.0" closedWidth="80.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="19" bottomF="18.5" left="26" leftF="26.0" right="15" rightF="15.0" top="18" topF="18.17333984375"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="80.0" width="80.0" x="1145.3541666666667" y="1032.1328125"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="3.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="0.0">LABEL</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="true" closedHeight="80.0" closedWidth="80.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n15:">
+        <node id="n15::n0" raphit.foldertype="group">
+          <data key="d6">
+            <r:ProxyAutoBoundsNode>
+              <r:Realizers active="0">
+                <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+                  <r:Geometry height="193.0" width="130.0" x="235.0" y="383.5"/>
+                  <r:Fill color="#C0C0C0" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="63.0" y="8.0"/>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+                  </r:StyleProperties>
+                  <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+                  <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+                  <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+                </r:GenericGroupNode>
+                <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+                  <r:Geometry height="80.0" width="80.0" x="-40.0" y="-40.0"/>
+                  <r:Fill color="#FFFFFF" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="8.0">LABEL</r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+                  </r:StyleProperties>
+                  <r:State autoResize="true" closed="true" closedHeight="80.0" closedWidth="80.0"/>
+                  <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+                  <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+                </r:GenericGroupNode>
+              </r:Realizers>
+            </r:ProxyAutoBoundsNode>
+          </data>
+          <graph edgedefault="directed" id="n15::n0:">
+            <node id="n15::n0::n0">
+              <data key="d6">
+                <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+                  <r:Geometry height="40.0" width="80.0" x="245.0" y="521.5"/>
+                  <r:Fill color="#99CC00" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="38.6875" x="20.65625" y="10.6494140625">Hsp70<r:LabelModel>
+                      <r:SmartNodeLabelModel distance="4.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                  </r:StyleProperties>
+                </r:GenericNode>
+              </data>
+            </node>
+            <node id="n15::n0::n1">
+              <data key="d6">
+                <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+                  <r:Geometry height="40.0" width="80.0" x="245.0" y="405.62548828125"/>
+                  <r:Fill color="#99CC00" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="27.34375" x="26.328125" y="10.6494140625">Sis1<r:LabelModel>
+                      <r:SmartNodeLabelModel distance="4.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#FFFFFF" bottomInset="2" fontFamily="Dialog" fontSize="10" fontStyle="plain" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" leftInset="4" lineColor="#000000" modelName="custom" rightInset="4" textColor="#000000" topInset="2" verticalTextPosition="center" visible="true" width="23.5615234375" x="28.21923828125" y="-8.12548828125">N:2<r:LabelModel>
+                      <r:SmartNodeLabelModel distance="4.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.mcount" value="2"/>
+                  </r:StyleProperties>
+                </r:GenericNode>
+              </data>
+            </node>
+            <node id="n15::n0::n2">
+              <data key="d6">
+                <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+                  <r:Geometry height="40.0" width="110.0" x="245.0" y="470.5"/>
+                  <r:Fill color="#99CC00" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="95.3828125" x="7.30859375" y="10.6494140625">misfolded protein<r:LabelModel>
+                      <r:SmartNodeLabelModel distance="4.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" bottomInset="0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="16.0" horizontalTextPosition="center" iconData="1" iconTextGap="0" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="17.0" x="17.806286986594387" y="-8.0">
+                    <r:LabelModel>
+                      <r:SmartNodeLabelModel distance="4.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="-0.5" labelRatioY="0.0" nodeRatioX="-0.33812466375823286" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                  </r:StyleProperties>
+                </r:GenericNode>
+              </data>
+            </node>
+          </graph>
+        </node>
+        <node id="n15::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Process">
+              <r:Geometry height="18.0" width="18.0" x="151.0" y="331.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="0.0" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="0.0" x="9.0" y="9.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n2">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Process">
+              <r:Geometry height="18.0" width="18.0" x="211.0" y="271.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="0.0" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="0.0" x="9.0" y="9.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n3">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="110.0" x="365.0" y="320.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="95.3828125" x="7.30859375" y="10.6494140625">misfolded protein<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" bottomInset="0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="16.0" horizontalTextPosition="center" iconData="3" iconTextGap="0" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="17.0" x="19.4967023832221" y="-8.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="-0.5" labelRatioY="0.0" nodeRatioX="-0.32275725106161723" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n4">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="190.0" y="320.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="38.6875" x="20.65625" y="10.6494140625">Hsp70<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n5">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="260.0" y="260.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="27.34375" x="26.328125" y="10.6494140625">Sis1<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#FFFFFF" bottomInset="2" fontFamily="Dialog" fontSize="10" fontStyle="plain" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" leftInset="4" lineColor="#000000" modelName="custom" rightInset="4" textColor="#000000" topInset="2" verticalTextPosition="center" visible="true" width="23.5615234375" x="28.21923828125" y="-8.12548828125">N:2<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.mcount" value="2"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n6">
+          <data key="d6">
+            <r:ShapeNode>
+              <r:Geometry height="18.0" width="18.0" x="291.0" y="331.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" raised="false" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="7.0" y="7.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:Shape type="ellipse"/>
+            </r:ShapeNode>
+          </data>
+        </node>
+        <node id="n15::n7">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Process">
+              <r:Geometry height="18.0" width="18.0" x="501.0" y="331.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="0.0" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="0.0" x="9.0" y="9.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n8">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.EmptySet">
+              <r:Geometry height="36.0" width="36.0" x="492.0" y="372.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="4.0" x="16.0" y="16.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n9" raphit.foldertype="folder">
+          <data key="d6">
+            <r:ProxyAutoBoundsNode>
+              <r:Realizers active="1">
+                <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+                  <r:Geometry height="80.0" width="80.0" x="834.0" y="281.8505859375"/>
+                  <r:Fill color="#FFFFFF" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="110.060546875" x="-15.0302734375" y="8.0">nuclear proteasome</r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+                  </r:StyleProperties>
+                  <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+                  <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+                  <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+                </r:GenericGroupNode>
+                <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+                  <r:Geometry height="40.0" width="122.0" x="549.0" y="380.0"/>
+                  <r:Fill color="#C0C0C0" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="bottom" visible="true" width="110.060546875" x="5.9697265625" y="10.6494140625">nuclear proteasome<r:LabelModel>
+                      <r:SmartNodeLabelModel distance="8.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+                  </r:StyleProperties>
+                  <r:State autoResize="true" closed="true" closedHeight="40.0" closedWidth="122.0"/>
+                  <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+                  <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+                </r:GenericGroupNode>
+              </r:Realizers>
+            </r:ProxyAutoBoundsNode>
+          </data>
+          <graph edgedefault="directed" id="n15::n9:"/>
+        </node>
+        <node id="n15::n10">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+              <r:Geometry height="40.0" width="80.0" x="650.0" y="320.0"/>
+              <r:Fill color="#99CC00" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="54.6953125" x="12.65234375" y="10.6494140625">E3(San1)<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+              <r:StyleProperties>
+                <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+              </r:StyleProperties>
+            </r:GenericNode>
+          </data>
+        </node>
+        <node id="n15::n11">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Operator">
+              <r:Geometry height="30.0" width="30.0" x="595.0" y="325.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="14.701171875" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="25.3359375" x="2.33203125" y="7.6494140625">AND<r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="n16">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+          <r:Geometry height="40.0" width="80.0" x="0.0" y="260.0"/>
+          <r:Fill color="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="27.34375" x="26.328125" y="10.6494140625">Sis1<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#FFFFFF" bottomInset="2" fontFamily="Dialog" fontSize="10" fontStyle="plain" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" leftInset="4" lineColor="#000000" modelName="custom" rightInset="4" textColor="#000000" topInset="2" verticalTextPosition="center" visible="true" width="23.5615234375" x="28.21923828125" y="-8.12548828125">N:2<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="-0.5" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.mcount" value="2"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n17">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+          <r:Geometry height="40.0" width="80.0" x="10.0" y="320.0"/>
+          <r:Fill color="#99CC00" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="38.6875" x="20.65625" y="10.6494140625">Hsp70<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n18" raphit.foldertype="group">
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GroupNode>
+              <r:Geometry height="200.0" width="250.0" x="1100.0" y="60.0"/>
+              <r:Fill color="#999999" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="3.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="5.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="tr" textColor="#000000" verticalTextPosition="bottom" visible="true" width="118.732421875" x="126.267578125" y="5.0">juxtanuclear inclusion</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="false" closedHeight="80.0" closedWidth="80.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="15" bottomF="15.0" left="26" leftF="26.0" right="20" rightF="20.0" top="16" topF="16.298828125"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="80.0" width="80.0" x="869.9671223958333" y="-20.6015625"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="3.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="0.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="0.0">LABEL</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="true" closedHeight="80.0" closedWidth="80.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n18:">
+        <node id="n18::n0" raphit.foldertype="group">
+          <data key="d6">
+            <r:ProxyAutoBoundsNode>
+              <r:Realizers active="0">
+                <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+                  <r:Geometry height="120.0" width="130.0" x="1185.0" y="110.0"/>
+                  <r:Fill color="#C0C0C0" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="4.0" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="4.0" x="63.0" y="8.0"/>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+                  </r:StyleProperties>
+                  <r:State autoResize="true" closed="false" closedHeight="80.0" closedWidth="80.0"/>
+                  <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+                  <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+                </r:GenericGroupNode>
+                <r:GenericGroupNode configuration="com.raphit.sbgn.Complex">
+                  <r:Geometry height="80.0" width="80.0" x="-40.0" y="-40.0"/>
+                  <r:Fill color="#FFFFFF" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" borderDistance="8.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="internal" modelPosition="t" textColor="#000000" verticalTextPosition="bottom" visible="true" width="41.359375" x="19.3203125" y="8.0">LABEL</r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusY" value="12"/>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radiusX" value="12"/>
+                  </r:StyleProperties>
+                  <r:State autoResize="true" closed="true" closedHeight="80.0" closedWidth="80.0"/>
+                  <r:Insets bottom="15" bottomF="15.0" left="10" leftF="10.0" right="10" rightF="10.0" top="10" topF="10.0"/>
+                  <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+                </r:GenericGroupNode>
+              </r:Realizers>
+            </r:ProxyAutoBoundsNode>
+          </data>
+          <graph edgedefault="directed" id="n18::n0:">
+            <node id="n18::n0::n0">
+              <data key="d6">
+                <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+                  <r:Geometry height="40.0" width="110.0" x="1195.0" y="124.0"/>
+                  <r:Fill color="#99CC00" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="95.3828125" x="7.30859375" y="10.6494140625">misfolded protein<r:LabelModel>
+                      <r:SmartNodeLabelModel distance="4.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                  </r:StyleProperties>
+                </r:GenericNode>
+              </data>
+            </node>
+            <node id="n18::n0::n1">
+              <data key="d6">
+                <r:GenericNode configuration="com.raphit.sbgn.Macromolecule">
+                  <r:Geometry height="40.0" width="80.0" x="1195.0" y="175.0"/>
+                  <r:Fill color="#99CC00" transparent="false"/>
+                  <r:BorderStyle color="#000000" type="line" width="1.0"/>
+                  <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="38.6875" x="20.65625" y="10.6494140625">Hsp70<r:LabelModel>
+                      <r:SmartNodeLabelModel distance="4.0"/>
+                    </r:LabelModel>
+                    <r:ModelParameter>
+                      <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                    </r:ModelParameter>
+                  </r:NodeLabel>
+                  <r:StyleProperties>
+                    <r:Property class="java.lang.Integer" name="com.raphit.sbgn.style.radius" value="10"/>
+                  </r:StyleProperties>
+                </r:GenericNode>
+              </data>
+            </node>
+          </graph>
+        </node>
+        <node id="n18::n1">
+          <data key="d6">
+            <r:GenericNode configuration="com.raphit.sbgn.Process">
+              <r:Geometry height="18.0" width="18.0" x="1141.0" y="161.0"/>
+              <r:Fill color="#FFFFFF" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="center" autoSizePolicy="content" bottomInset="0" fontFamily="Dialog" fontSize="14" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" hasText="false" height="0.0" horizontalTextPosition="center" iconTextGap="4" leftInset="0" modelName="custom" rightInset="0" textColor="#000000" topInset="0" verticalTextPosition="center" visible="true" width="0.0" x="9.0" y="9.0">
+                <r:LabelModel>
+                  <r:SmartNodeLabelModel distance="4.0"/>
+                </r:LabelModel>
+                <r:ModelParameter>
+                  <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+                </r:ModelParameter>
+              </r:NodeLabel>
+            </r:GenericNode>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <edge id="e0" source="n4" target="n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-9.0" tx="0.0" ty="67.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="n2" target="n4">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-57.5" sy="0.0" tx="9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="n3" target="n4">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="40.0" sy="0.0" tx="-9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="n5" target="n3">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="9.0" sy="0.0" tx="-40.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4" source="n5" target="n0">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-9.0" tx="0.0" ty="64.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e5" source="n0" target="n6">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-64.0" tx="0.0" ty="9.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e6" source="n6" target="n7">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-9.0" tx="0.0" ty="20.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e7" source="n0" target="n18::n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="65.0" sy="0.0" tx="-9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n18::e0" source="n18::n1" target="n18::n0">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="9.0" sy="0.0" tx="-65.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e8" source="n8" target="n0">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="9.0" sy="0.0" tx="-65.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e9" source="n9" target="n8">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="40.0" sy="0.0" tx="-9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="white_circle"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e10" source="n10" target="n8">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="15.0" tx="0.0" ty="-9.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e11" source="n8" target="n11">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="9.0" tx="0.0" ty="-63.5"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e12" source="n5" target="n12">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-9.0" sy="0.0" tx="65.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e13" source="n12" target="n13">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-65.0" sy="0.0" tx="9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e14" source="n14" target="n13">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-20.0" tx="0.0" ty="9.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="white_delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e15" source="n13" target="n15::n0">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-9.0" sy="0.0" tx="65.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e16" source="n15::n2" target="n16">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-9.0" sy="0.0" tx="40.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e17" source="n15::n1" target="n17">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-9.0" sy="0.0" tx="40.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e0" source="n15::n2" target="n15::n5">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="9.0" sy="0.0" tx="-40.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e1" source="n15::n4" target="n15::n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-40.0" sy="0.0" tx="9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e2" source="n15::n6" target="n15::n0">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="9.0" tx="0.0" ty="-96.5"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e3" source="n15::n6" target="n15::n4">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-9.0" sy="0.0" tx="40.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e4" source="n15::n6" target="n15::n5">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="-9.0" tx="0.0" ty="20.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e5" source="n15::n6" target="n15::n3">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="9.0" sy="0.0" tx="-55.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e6" source="n15::n3" target="n15::n7">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="55.0" sy="0.0" tx="-9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e7" source="n15::n7" target="n15::n8">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="9.0" tx="0.0" ty="-18.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e8" source="n15::n11" target="n15::n7">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-15.0" sy="0.0" tx="9.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="white_delta"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e9" source="n15::n11" target="n15::n9">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="15.0" tx="0.0" ty="-20.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="n15::e10" source="n15::n10" target="n15::n11">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="-40.0" sy="0.0" tx="15.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="none"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+  <data key="d7">
+    <r:Resources>
+      <r:Resource id="1">
+        <raphit:NodeRealizerIcon>
+          <r:GenericNode configuration="com.raphit.sbgn.StateVariable">
+            <r:Geometry height="15.0" width="15.0" x="0.0" y="0.0"/>
+            <r:Fill color="#FFFFFF" transparent="false"/>
+            <r:BorderStyle color="#000000" type="line" width="1.0"/>
+            <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="16.783203125" x="-0.8916015625" y="-0.62548828125">Ub<r:LabelModel>
+                <r:SmartNodeLabelModel distance="4.0"/>
+              </r:LabelModel>
+              <r:ModelParameter>
+                <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+              </r:ModelParameter>
+            </r:NodeLabel>
+          </r:GenericNode>
+        </raphit:NodeRealizerIcon>
+      </r:Resource>
+      <r:Resource id="2">
+        <raphit:NodeRealizerIcon>
+          <r:GenericNode configuration="com.raphit.sbgn.StateVariable">
+            <r:Geometry height="15.0" width="15.0" x="0.0" y="0.0"/>
+            <r:Fill color="#FFFFFF" transparent="false"/>
+            <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          </r:GenericNode>
+        </raphit:NodeRealizerIcon>
+      </r:Resource>
+      <r:Resource id="3">
+        <raphit:NodeRealizerIcon>
+          <r:GenericNode configuration="com.raphit.sbgn.StateVariable">
+            <r:Geometry height="15.0" width="15.0" x="0.0" y="0.0"/>
+            <r:Fill color="#FFFFFF" transparent="false"/>
+            <r:BorderStyle color="#000000" type="line" width="1.0"/>
+            <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="10" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="16.2509765625" horizontalTextPosition="center" iconTextGap="4" modelName="custom" textColor="#000000" verticalTextPosition="center" visible="true" width="16.783203125" x="-0.8916015625" y="-0.62548828125">Ub<r:LabelModel>
+                <r:SmartNodeLabelModel distance="4.0"/>
+              </r:LabelModel>
+              <r:ModelParameter>
+                <r:SmartNodeLabelModelParameter labelRatioX="0.0" labelRatioY="0.0" nodeRatioX="0.0" nodeRatioY="0.0" offsetX="0.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+              </r:ModelParameter>
+            </r:NodeLabel>
+          </r:GenericNode>
+        </raphit:NodeRealizerIcon>
+      </r:Resource>
+    </r:Resources>
+  </data>
+</graphml>

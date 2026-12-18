@@ -1,0 +1,19 @@
+[package]
+name = "raphit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+description.workspace = true
+repository = "https://example.invalid/raphit"
+keywords = ["graph", "layout", "graph-drawing", "visualization", "algorithms"]
+categories = ["algorithms", "visualization"]
+
+[dependencies]
+serde.workspace = true
+roxmltree.workspace = true
+flate2.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

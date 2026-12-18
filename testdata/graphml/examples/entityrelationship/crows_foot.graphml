@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/graphml" xmlns:raphit="http://www.raphit.com/xml/raphit/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  
+  <key for="graphml" id="d0" raphit.type="resources"/>
+  <key for="port" id="d1" raphit.type="portgraphics"/>
+  <key for="port" id="d2" raphit.type="portgeometry"/>
+  <key for="port" id="d3" raphit.type="portuserdata"/>
+  <key attr.name="url" attr.type="string" for="node" id="d4"/>
+  <key attr.name="description" attr.type="string" for="node" id="d5"/>
+  <key for="node" id="d6" raphit.type="nodegraphics"/>
+  <key attr.name="Beschreibung" attr.type="string" for="graph" id="d7"/>
+  <key attr.name="url" attr.type="string" for="edge" id="d8"/>
+  <key attr.name="description" attr.type="string" for="edge" id="d9"/>
+  <key for="edge" id="d10" raphit.type="edgegraphics"/>
+  <graph edgedefault="directed" id="G">
+    <data key="d7"/>
+    <node id="n0">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="90.0" width="80.0" x="80.0" y="225.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="39.35546875" x="20.322265625" y="4.0">Author</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="36.009765625" x="2.0" y="30.701171875">Name<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n1">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="90.0" width="80.0" x="320.0" y="225.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="31.3515625" x="24.32421875" y="4.0">Book</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="26.669921875" x="2.0" y="30.701171875">Title<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n2">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="90.0" width="80.0" x="80.0" y="465.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="54.02734375" x="12.986328125" y="4.0">Publisher</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="36.009765625" x="2.0" y="30.701171875">Name<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n3">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="90.0" width="80.0" x="320.0" y="465.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="62.705078125" x="8.6474609375" y="4.0">Publication</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="29.34765625" x="2.0" y="30.701171875">Date<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n4">
+      <data key="d6">
+        <r:GenericNode configuration="com.raphit.entityRelationship.big_entity">
+          <r:Geometry height="90.0" width="80.0" x="-40.0" y="345.0"/>
+          <r:Fill color="#E8EEF7" color2="#B7C9E3" transparent="false"/>
+          <r:BorderStyle color="#000000" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" backgroundColor="#B7C9E3" configuration="com.raphit.entityRelationship.label.name" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasLineColor="false" height="18.701171875" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="49.369140625" x="15.3154296875" y="4.0">Location</r:NodeLabel>
+          <r:NodeLabel alignment="left" autoSizePolicy="content" configuration="com.raphit.entityRelationship.label.attributes" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="64.0234375" x="2.0" y="30.701171875">Description<r:LabelModel>
+              <r:ErdAttributesNodeLabelModel/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:ErdAttributesNodeLabelModelParameter/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+          <r:StyleProperties>
+            <r:Property class="java.lang.Boolean" name="shadow" value="true"/>
+          </r:StyleProperties>
+        </r:GenericNode>
+      </data>
+    </node>
+    <edge id="e0" source="n0" target="n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="crows_foot_many_mandatory" target="crows_foot_many_mandatory"/>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="33.34375" x="10.134765625" y="-33.701171875">wrote<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="left" ratio="0.04393249397267613" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="55.3515625" x="94.533203125" y="-33.701171875">written by<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="left" ratio="0.9458522492777548" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="n2" target="n3">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_mandatory"/>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="55.375" x="10.134765625" y="15.0">published<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="right" ratio="0.05416116248348745" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="71.3828125" x="78.501953125" y="15.0">published by<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="right" ratio="0.9348106926363907" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="n3" target="n1">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="crows_foot_many_optional" target="crows_foot_one_mandatory"/>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="86.060546875" x="15.000000000000057" y="-28.796874999999943">published Book<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="right" ratio="0.04225102648740037" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="68.705078125" x="15.0" y="-139.845703125">Publications<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="right" ratio="0.9577489735125996" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="n4" target="n0">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="0.0" y="270.0"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="crows_foot_one_mandatory" target="crows_foot_many_optional"/>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="42.021484375" x="27.853515624999996" y="-108.671875">Born in<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="left" ratio="0.905073708962648" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="70.703125" x="-85.703125" y="-28.796875">Birthplace of<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="left" ratio="0.08450205297480073" segment="0"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e4" source="n2" target="n4">
+      <data key="d10">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0">
+            <r:Point x="0.0" y="510.0"/>
+          </r:Path>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="crows_foot_many_optional" target="crows_foot_many_mandatory"/>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="71.365234375" x="-80.2548828125" y="15.0">has Office at<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="left" ratio="0.1140625" segment="0"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:EdgeLabel alignment="center" distance="15.0" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" preferredPlacement="anywhere" ratio="0.5" textColor="#000000" visible="true" width="71.365234375" x="-166.375" y="-64.875">has Office of<r:LabelModel>
+              <r:SmartEdgeLabelModel autoRotationEnabled="false" defaultAngle="0.0" defaultDistance="10.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartEdgeLabelModelParameter angle="6.283185307179586" distance="15.0" distanceToCenter="false" position="left" ratio="0.9154979470251993" segment="-1"/>
+            </r:ModelParameter>
+          </r:EdgeLabel>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+  <data key="d0">
+    <r:Resources/>
+  </data>
+</graphml>

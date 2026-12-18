@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1065" height="900" viewBox="0 0 1065 900" role="img" aria-label="Organic Swimlanes">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="context-stroke"/></marker>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.14"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#cbd5e1" opacity="0.55"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="#f6f7f9"/>
+<rect width="100%" height="100%" fill="url(#dots)"/>
+<text x="22" y="25" font-size="16" font-weight="700" fill="#20242a" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif">Organic Swimlanes</text>
+<g transform="translate(54.82,90.82) scale(1.95782)" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="488.00" height="342.00" rx="6" fill="#fbfdff" stroke="#bdc4cc" stroke-width="1.3"/>
+<line x1="0.00" y1="134.00" x2="488.00" y2="134.00" stroke="#bdc4cc" stroke-width="1" stroke-opacity="0.65"/>
+<text x="5.00" y="43.00" font-size="9" fill="#bdc4cc" opacity="0.8">Lane 1.1</text>
+<line x1="0.00" y1="238.00" x2="488.00" y2="238.00" stroke="#bdc4cc" stroke-width="1" stroke-opacity="0.65"/>
+<text x="5.00" y="147.00" font-size="9" fill="#bdc4cc" opacity="0.8">Lane 1.2</text>
+<line x1="0.00" y1="342.00" x2="488.00" y2="342.00" stroke="#bdc4cc" stroke-width="1" stroke-opacity="0.65"/>
+<text x="5.00" y="251.00" font-size="9" fill="#bdc4cc" opacity="0.8">Lane 2</text>
+<line x1="244.00" y1="0.00" x2="244.00" y2="342.00" stroke="#bdc4cc" stroke-width="1" stroke-opacity="0.65"/>
+<text x="5.00" y="19.00" font-size="9" fill="#bdc4cc" opacity="0.8">Milestone 1</text>
+<line x1="488.00" y1="0.00" x2="488.00" y2="342.00" stroke="#bdc4cc" stroke-width="1" stroke-opacity="0.65"/>
+<text x="249.00" y="19.00" font-size="9" fill="#bdc4cc" opacity="0.8">Milestone 2</text>
+<text x="244.00" y="-2.96" text-anchor="start" font-size="10.50" font-weight="650" fill="#bdc4cc">
+<tspan x="244.00" dy="0.00">Pool</tspan></text>
+<path d="M 147.00 305.00 L 127.00 305.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 371.00 305.00 L 391.00 305.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 127.00 97.00 L 137.00 97.00 L 137.00 201.00 L 147.00 201.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 127.00 97.00 L 137.00 97.00 L 137.00 305.00 L 147.00 305.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 187.00 176.00 L 187.00 122.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 127.00 97.00 L 147.00 97.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 127.00 305.00 L 145.00 305.00 L 145.00 278.00 L 281.00 278.00 L 281.00 305.00 L 291.00 305.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 87.00 280.00 L 87.00 226.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 227.00 97.00 L 313.31 97.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 147.00 97.00 L 137.00 97.00 L 137.00 201.00 L 127.00 201.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 353.31 122.00 L 353.31 166.00 L 331.00 166.00 L 331.00 176.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 127.00 201.00 L 145.00 201.00 L 145.00 174.00 L 281.00 174.00 L 281.00 201.00 L 291.00 201.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 391.00 305.00 L 381.00 305.00 L 381.00 201.00 L 371.00 201.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+<path d="M 227.00 97.00 L 281.00 97.00 L 281.00 305.00 L 291.00 305.00" fill="none" stroke="#000000" stroke-width="1.70" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" opacity="0.92"/>
+</g>
+<text x="1053.0" y="892.0" font-family="Inter, &apos;Helvetica Neue&apos;, Helvetica, Arial, sans-serif" font-size="10" fill="#64748b" text-anchor="end">raphit · 11 nodes · 14 edges</text>
+</svg>

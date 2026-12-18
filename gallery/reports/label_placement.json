@@ -1,0 +1,38 @@
+{
+  "audit": {
+    "all_routed": false,
+    "bends": 0,
+    "crossings": 0,
+    "edge_count": 15,
+    "group_containment_violations": [],
+    "group_count": 0,
+    "node_count": 9,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [
+      10,
+      12,
+      13
+    ],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        14,
+        1
+      ]
+    ],
+    "structural_issues": []
+  },
+  "effective": "label_placement",
+  "orientation": "top_to_bottom",
+  "requested": "label_placement",
+  "seed": 17,
+  "warnings": []
+}

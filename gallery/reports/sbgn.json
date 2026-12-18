@@ -1,0 +1,35 @@
+{
+  "audit": {
+    "all_routed": true,
+    "bends": 195,
+    "crossings": 15,
+    "edge_count": 32,
+    "group_containment_violations": [],
+    "group_count": 4,
+    "node_count": 39,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [
+      0,
+      1,
+      2,
+      7,
+      10,
+      11,
+      12,
+      13,
+      22,
+      24,
+      28,
+      29,
+      30
+    ],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [],
+    "structural_issues": []
+  },
+  "effective": "sbgn",
+  "orientation": "top_to_bottom",
+  "requested": "sbgn",
+  "seed": 17,
+  "warnings": []
+}

@@ -1,0 +1,1371 @@
+{
+ "schema": "raphit-sample-graphs/1",
+ "generated_by": "raphit testdata builder",
+ "counts": {
+  "total": 136,
+  "xml_valid": 136
+ },
+ "stats_path": "testdata/graphml/stats.json",
+ "files": [
+  {
+   "path": "testdata/graphml/examples/bpmn/business.graphml",
+   "bytes": 84235,
+   "sha256": "82fe703c02af19462674de123f4d4d047a4f7aef9e4c73b9940d77ff6c6f40e0",
+   "nodes": 30,
+   "edges": 33,
+   "labels": 46,
+   "group_nodes": 0,
+   "table_nodes": 2
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/collaboration.graphml",
+   "bytes": 50755,
+   "sha256": "92e08e724a1928aaad8c4de9d3d2ba2b0750cbbc727c69d130e1e68b06653824",
+   "nodes": 18,
+   "edges": 21,
+   "labels": 25,
+   "group_nodes": 0,
+   "table_nodes": 2
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/different_exception_flows.graphml",
+   "bytes": 52818,
+   "sha256": "2a36ce28e6b19d972e93f1b64b6ad32eb0230df14f24398654e909ae095b93fe",
+   "nodes": 22,
+   "edges": 21,
+   "labels": 26,
+   "group_nodes": 1,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/expanded_subprocess.graphml",
+   "bytes": 25834,
+   "sha256": "ece344b1b2a60648721d76bdc09588942ca1790637b86bc0e9301845763dd748",
+   "nodes": 11,
+   "edges": 9,
+   "labels": 12,
+   "group_nodes": 1,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/lanes_segment.graphml",
+   "bytes": 36466,
+   "sha256": "eb48363386e818135b585d75aa9c4a4d6da6517935ad7bd7dec54f305436ce71",
+   "nodes": 11,
+   "edges": 10,
+   "labels": 22,
+   "group_nodes": 2,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/lanes_with_information_systems.graphml",
+   "bytes": 29025,
+   "sha256": "383358169915c5bb38cfe8bf4c29a2120ec98c97f08e26b42718bb3814e98108",
+   "nodes": 10,
+   "edges": 9,
+   "labels": 16,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/matrix_lanes.graphml",
+   "bytes": 19586,
+   "sha256": "00ef4a2f18e2952e337d760bc406fe509ac43b3320fed09dea10f4fc367aabc4",
+   "nodes": 7,
+   "edges": 5,
+   "labels": 11,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/process_normal_flow.graphml",
+   "bytes": 18230,
+   "sha256": "6a8e4670a1e2afde46e973f39fbd7200203a29fd83fcb7afac71c987bbbcabe8",
+   "nodes": 7,
+   "edges": 7,
+   "labels": 9,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/simple_bpmn_model.graphml",
+   "bytes": 27509,
+   "sha256": "8df1662fe3dae7a056f841138846532d78caa0aafa5383164ce8684d36b9a137",
+   "nodes": 10,
+   "edges": 9,
+   "labels": 14,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/examples/bpmn/vertical_swimlanes.graphml",
+   "bytes": 20245,
+   "sha256": "fabea2f897f03fbcc68fdda541aa113a056cf99e424c9d885d248d9bd295ac3d",
+   "nodes": 7,
+   "edges": 5,
+   "labels": 11,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/examples/computers.graphml",
+   "bytes": 253427,
+   "sha256": "d2e6a39c19e27114a1ff6eb818d334896df604ff1efe6542106a4e5a7b7c05b0",
+   "nodes": 43,
+   "edges": 42,
+   "labels": 43,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/custom_properties.graphml",
+   "bytes": 8342,
+   "sha256": "7e085c30915dc9ef964573f45789fb20eddebea2a010d3d1a4314ba16327b6c6",
+   "nodes": 4,
+   "edges": 4,
+   "labels": 4,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/entityrelationship/alaska_geologic_database.graphml",
+   "bytes": 31924,
+   "sha256": "5a00bb4f53ef6ef65df1fa3c0147470d7685527c41f5fecb7b48b6ccc6276da3",
+   "nodes": 11,
+   "edges": 18,
+   "labels": 25,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/entityrelationship/chen.graphml",
+   "bytes": 27100,
+   "sha256": "8b59ad3ee105c4e5e66c4f61ffaf33384edc9fe1ad976694b40cb7ffa905c9b4",
+   "nodes": 13,
+   "edges": 13,
+   "labels": 21,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/entityrelationship/crows_foot.graphml",
+   "bytes": 18268,
+   "sha256": "09d1812c854e696e3efe439109d502875af8f29d433452a319cf12605ac6f332",
+   "nodes": 5,
+   "edges": 5,
+   "labels": 20,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/flowchart/ProblemSolving.graphml",
+   "bytes": 32436,
+   "sha256": "3573446831c0a219906b53e3a0bb23952d57ff1891f303524acc66a451431f81",
+   "nodes": 12,
+   "edges": 16,
+   "labels": 28,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/flowchart/StudentRegistration.graphml",
+   "bytes": 19195,
+   "sha256": "871a41c8cd57fbe7ed1716eff47d5fead18c53007a8bdb6090507a8e7384d4c9",
+   "nodes": 8,
+   "edges": 10,
+   "labels": 16,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/hierarchy/hierarchy1.graphml",
+   "bytes": 200416,
+   "sha256": "8dd88400407f2d3d02368b4e02599a4c2d2995e7418c34176563ea7c590510b6",
+   "nodes": 119,
+   "edges": 110,
+   "labels": 127,
+   "group_nodes": 8,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/hierarchy/hierarchy2.graphml",
+   "bytes": 177767,
+   "sha256": "08c869650812686e4800f3d917bbf70c5ef65d0ac55d6aa7278967d36dc79caf",
+   "nodes": 107,
+   "edges": 120,
+   "labels": 112,
+   "group_nodes": 4,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/circular1.graphml",
+   "bytes": 82259,
+   "sha256": "d3dc7a5ae7835fdcbec37ab5473147674e87019d854d8b70384b6fe3715accc1",
+   "nodes": 57,
+   "edges": 65,
+   "labels": 57,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/circular2.graphml",
+   "bytes": 144959,
+   "sha256": "20f7c7e1922af1582e3d4ebf0766b8f474c6f88f13b07af3878a4f70cc293d3e",
+   "nodes": 97,
+   "edges": 126,
+   "labels": 97,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/compactdisk.graphml",
+   "bytes": 104393,
+   "sha256": "3d92419811f31f50f874c9bfecbb60a7ebba0c2df3effce845e80c475e4415a7",
+   "nodes": 86,
+   "edges": 87,
+   "labels": 86,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/familytree.graphml",
+   "bytes": 28587,
+   "sha256": "48c035db18119b33e4920a3caab898350a6dddbcd4d1b23fba288d80979e3800",
+   "nodes": 20,
+   "edges": 19,
+   "labels": 20,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/hierarchical1.graphml",
+   "bytes": 45650,
+   "sha256": "1ca60b4a8afb5a64c26a8c57ff5c3e01f4f6de39844fb4ec902ae59cb4988ed1",
+   "nodes": 29,
+   "edges": 39,
+   "labels": 29,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/hierarchical2.graphml",
+   "bytes": 62773,
+   "sha256": "da395af32c3d055e20aa882f1fd558cda215d0129160010abaf32f6e7f264a55",
+   "nodes": 40,
+   "edges": 50,
+   "labels": 40,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/multiparenttree.graphml",
+   "bytes": 63720,
+   "sha256": "ce2ba907d2b1949dadf49d3027dd248d415e2dc2338bbafc1ec1847b9a03d407",
+   "nodes": 37,
+   "edges": 46,
+   "labels": 37,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/orthogonal1.graphml",
+   "bytes": 70878,
+   "sha256": "ddee6ad579ec666b46b351e0246b8392890431af5794347866d5e5b1af0d5cc0",
+   "nodes": 50,
+   "edges": 54,
+   "labels": 50,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/orthogonal2.graphml",
+   "bytes": 32921,
+   "sha256": "18a1a2971bd33c266e9d525dc31deccb54039235c41e0992420568f99a7dccb0",
+   "nodes": 21,
+   "edges": 27,
+   "labels": 21,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/radial.graphml",
+   "bytes": 179756,
+   "sha256": "17db00d647d13d51294dc469adcc6b833d1e1a771f538ea15f8eb01a6f9337c3",
+   "nodes": 123,
+   "edges": 132,
+   "labels": 123,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/seriesparallel.graphml",
+   "bytes": 38495,
+   "sha256": "a22e7c1b857680df6085035ca3814b9058eef8fdc302caf2a3cce840967048b0",
+   "nodes": 23,
+   "edges": 31,
+   "labels": 23,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/smartorganic1.graphml",
+   "bytes": 100233,
+   "sha256": "55f39f894cf7a4ba6bf6f515f9649f6e63c83057035ac8271b71837d1046f1cc",
+   "nodes": 64,
+   "edges": 92,
+   "labels": 64,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/smartorganic2.graphml",
+   "bytes": 209781,
+   "sha256": "3e130f1daa36dda480690929d69e508fbcf3ec5d3264339be0c56ab8910ebbcb",
+   "nodes": 123,
+   "edges": 243,
+   "labels": 123,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/tree1.graphml",
+   "bytes": 41922,
+   "sha256": "58ff58e3a0ab722e6a45b65829a3f12835a28f8d695ef10bbe1571f0237d64c0",
+   "nodes": 30,
+   "edges": 29,
+   "labels": 30,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/layout/tree2.graphml",
+   "bytes": 43948,
+   "sha256": "9dc93d0a3d8e10f8c6e4a483f493b1061ccd51cd6943af69760790e0347b954d",
+   "nodes": 30,
+   "edges": 29,
+   "labels": 30,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/problemsolving.graphml",
+   "bytes": 30559,
+   "sha256": "f7d92098a94cb62f2cec0a2bfdd945c46397455f880d2097286155dc7975cbf4",
+   "nodes": 12,
+   "edges": 16,
+   "labels": 26,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/sbgn/insulin-like_growth_factor_signaling.graphml",
+   "bytes": 95148,
+   "sha256": "0e43ab1314b035e142644ae25f320d0c50ff4f41c4bcea94ea053af389e3926f",
+   "nodes": 39,
+   "edges": 32,
+   "labels": 57,
+   "group_nodes": 4,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/sbgn/polyq-proteins-interference.graphml",
+   "bytes": 102031,
+   "sha256": "cbbba2d8572d430f4890e19b057b836adc3e234c75f79fc2a06bf7c755ee2279",
+   "nodes": 47,
+   "edges": 30,
+   "labels": 68,
+   "group_nodes": 10,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/studentRegistration.graphml",
+   "bytes": 26281,
+   "sha256": "2eff217c8b3d897e71f107f31ba90b5d245369c797422c6301d72e86ad59dea2",
+   "nodes": 8,
+   "edges": 9,
+   "labels": 19,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/examples/swimlanes.graphml",
+   "bytes": 26517,
+   "sha256": "56e5e770b7f5f3ec8332895e5991868ec5264da72cfc0a359f9b79f453d940ec",
+   "nodes": 11,
+   "edges": 14,
+   "labels": 17,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/examples/travel_durations.graphml",
+   "bytes": 9933,
+   "sha256": "c31b73881587aceec957b2ee1ac378f93eab3c1881acaa71731e6b3497962687",
+   "nodes": 5,
+   "edges": 7,
+   "labels": 5,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/uml/activitydiagram1.graphml",
+   "bytes": 28180,
+   "sha256": "9d769c1ced43fa070d15197905ff0265c8c49b62f2a0bbe2cb8ead827e1bb1a1",
+   "nodes": 16,
+   "edges": 19,
+   "labels": 21,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/uml/classdiagram1.graphml",
+   "bytes": 20379,
+   "sha256": "00ba12b6f8fe605be52032423f472fd07abd5d82aa5bc7af9b2213977ed527f0",
+   "nodes": 13,
+   "edges": 16,
+   "labels": 39,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/uml/usecasediagram1.graphml",
+   "bytes": 32261,
+   "sha256": "6f51f27f55b3a622deba4b359f1c638045f1287a325086e2f3365d0ad631eaab",
+   "nodes": 15,
+   "edges": 16,
+   "labels": 20,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/visualfeatures/edge_clipping_at_image_node.graphml",
+   "bytes": 92124,
+   "sha256": "0726ffc4d14ebd555370022b413eb6ea6c965ca73a18919edb16e54c147bb000",
+   "nodes": 13,
+   "edges": 12,
+   "labels": 13,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/visualfeatures/node_labels_with_icons.graphml",
+   "bytes": 41166,
+   "sha256": "fbe6c050696133006ef05b5f5ac945b4553f197530d5c544096c97f9143bf109",
+   "nodes": 3,
+   "edges": 2,
+   "labels": 11,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/visualfeatures/venn_diagram_ps3.graphml",
+   "bytes": 14788,
+   "sha256": "81b3517bf324859701ce5f8dd416764f2178f5d37e308b4c21ff0d32270a0adc",
+   "nodes": 13,
+   "edges": 0,
+   "labels": 13,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/examples/visualfeatures/visual_features.graphml",
+   "bytes": 16888,
+   "sha256": "b75e9114c52df877780c8920ff97e51f270c159fa01f3be061302122840f93e1",
+   "nodes": 4,
+   "edges": 5,
+   "labels": 11,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/palette/computer_network.graphml",
+   "bytes": 213255,
+   "sha256": "209a447b8878c91da2c88148ad355ab125d43781bd6f4f2f54f43172a83a9041",
+   "nodes": 15,
+   "edges": 0,
+   "labels": 15,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/palette/groups.graphml",
+   "bytes": 15584,
+   "sha256": "52f9ce65a1acb86ed9ce0fd70cc78e2bae219421859f033814d36d4b355da9f7",
+   "nodes": 6,
+   "edges": 0,
+   "labels": 12,
+   "group_nodes": 6,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/palette/people.graphml",
+   "bytes": 251773,
+   "sha256": "15cbc158575ea92aa46440d2e70493e7f5c172146bcbcd35bc1381937b0d5ee2",
+   "nodes": 30,
+   "edges": 0,
+   "labels": 30,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/palette/table_nodes.graphml",
+   "bytes": 14797,
+   "sha256": "70f8ade2d362d12dfa6f4cab06524af8bdbf409d5daa212701dfe08c291c3b60",
+   "nodes": 3,
+   "edges": 0,
+   "labels": 11,
+   "group_nodes": 0,
+   "table_nodes": 3
+  },
+  {
+   "path": "testdata/graphml/palette/uml_entries.graphml",
+   "bytes": 20744,
+   "sha256": "1f88857d86ffdb4ab10c84d1db50a4a0e59b71128912a384d6c1821896d884c6",
+   "nodes": 16,
+   "edges": 6,
+   "labels": 18,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/applicationfeatures/tableeditor/sample.graphml",
+   "bytes": 29597,
+   "sha256": "098ed3bcb9ca9ac46e91c38b0f22cbe06dc77cc9703c4aae4e9e9c355804aaa7",
+   "nodes": 13,
+   "edges": 14,
+   "labels": 7,
+   "group_nodes": 2,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/demos/layout/clearmarqueearea/grouping.graphml",
+   "bytes": 26712,
+   "sha256": "dab6e7b95b814c564adbf514653cb1f63b40d4a419c64ebe58101e2c0bcecf14",
+   "nodes": 28,
+   "edges": 27,
+   "labels": 0,
+   "group_nodes": 6,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/edgebundling/bccCircular.graphml",
+   "bytes": 16618,
+   "sha256": "6a60efe511b2c255cb55cda52adaef62e28f8962894f1e6b256d5e8b4b9f9a27",
+   "nodes": 154,
+   "edges": 238,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/edgebundling/bundling.graphml",
+   "bytes": 43287,
+   "sha256": "4293b9d84659fad34d5fc786bf3af016ac47589caf5600e9f504b2411575800f",
+   "nodes": 68,
+   "edges": 139,
+   "labels": 68,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/edgebundling/circular.graphml",
+   "bytes": 23447,
+   "sha256": "3b31b4073afa7375b6dff60bc7d27b6c7820fab78a12a1a5f58f173169dec8e2",
+   "nodes": 100,
+   "edges": 400,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/edgebundling/radial-tree.graphml",
+   "bytes": 20863,
+   "sha256": "3478ab9debc2d02c7cd4a8bc9c4e6ac9b9d8259f2bee8d05b821264ba65fa8f7",
+   "nodes": 100,
+   "edges": 350,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/edgebundling/radial.graphml",
+   "bytes": 13040,
+   "sha256": "5eeb7012dc5bb716ddb47d7f1809b2b43dc43974c2a4a03fa4d92a78e1f550d6",
+   "nodes": 97,
+   "edges": 200,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/edgebundling/tree.graphml",
+   "bytes": 8037,
+   "sha256": "ff5118c45a0a80c194483e901c9d478ffa90757777baf95f0cba0f1f0f0f800e",
+   "nodes": 62,
+   "edges": 121,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/edgegrouping/sample.graphml",
+   "bytes": 24519,
+   "sha256": "9c9e106ee347b6b33c3637047f922b38edf0de4f078a894f22380efcfaaa80a3",
+   "nodes": 21,
+   "edges": 32,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/fillarealayout/hierarchic.graphml",
+   "bytes": 26471,
+   "sha256": "f27fea57c0b17b33328106e9f66553b4971a33339b6807db5b616a0f52346f77",
+   "nodes": 27,
+   "edges": 34,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/interactiveedgerouting/sample.graphml",
+   "bytes": 31432,
+   "sha256": "a8a47db92e0ac1fc7cb2561c174f54a93eac722d312077ad8a107ba44b8e79c3",
+   "nodes": 19,
+   "edges": 23,
+   "labels": 5,
+   "group_nodes": 2,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/interactiveorganic/sample.graphml",
+   "bytes": 13225,
+   "sha256": "4ee10c1b23a5193f69bd8200c305d214d41d4491a312c52eefb0cac16b15b7b5",
+   "nodes": 20,
+   "edges": 25,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/nodetypes/circular.graphml",
+   "bytes": 21226,
+   "sha256": "7f325acc62d2bec1a90a8d5098af13245d5df8ecdc259f81bf93c55be5cc99d3",
+   "nodes": 33,
+   "edges": 56,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/nodetypes/component.graphml",
+   "bytes": 15580,
+   "sha256": "95e987029bd4ce8706efc5783d1a43763441f18a862e1719c99516c214b59eee",
+   "nodes": 37,
+   "edges": 28,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/nodetypes/hierarchic.graphml",
+   "bytes": 33383,
+   "sha256": "ef71ee6b162996ea78780c2831928bf2f4b84f5c6fb474ed0b5b39a81a3f45cc",
+   "nodes": 35,
+   "edges": 38,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/nodetypes/organic.graphml",
+   "bytes": 44989,
+   "sha256": "994dbd8c658baf8487d947a0a4dea8f771ad3c41c742228766d38225ce84bfbe",
+   "nodes": 89,
+   "edges": 94,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/nodetypes/tree.graphml",
+   "bytes": 25789,
+   "sha256": "8747af0711469ef26d6b2acc16bae8072887bb01cba329e006260d6ebcd06639",
+   "nodes": 46,
+   "edges": 45,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/organicsubstructureslayout/computer_network.graphml",
+   "bytes": 182081,
+   "sha256": "576e39c364489ff8352ca8ea4467f1900adf08206e0752a6dedf173bb40ac44e",
+   "nodes": 185,
+   "edges": 192,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/organicsubstructureslayout/groups.graphml",
+   "bytes": 65935,
+   "sha256": "c8824abb7f05b051e43328c8d0e1be8a863188d43c00926836f58dc85910c71c",
+   "nodes": 78,
+   "edges": 12,
+   "labels": 0,
+   "group_nodes": 3,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/organicsubstructureslayout/mixed_large.graphml",
+   "bytes": 134821,
+   "sha256": "6b49848c070e4a328143c85b1495be2687509949b4dab980d6cda460a55c4223",
+   "nodes": 147,
+   "edges": 167,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/organicsubstructureslayout/mixed_small.graphml",
+   "bytes": 52702,
+   "sha256": "d3ac329de924bc5a88787018eac5aa290975e8c518f2b5047c9dafe71f8ee4ef",
+   "nodes": 42,
+   "edges": 59,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/organicsubstructureslayout/parallel.graphml",
+   "bytes": 30789,
+   "sha256": "8360a753c5f3e0f673aef23bd516da3e3d0b194676f9f68714872de4a5d0e327",
+   "nodes": 20,
+   "edges": 36,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/organicsubstructureslayout/star.graphml",
+   "bytes": 47309,
+   "sha256": "a4b6b4c8fcedc32d11bcd29e1a8ab442b212684b054d46b08822810379bc259d",
+   "nodes": 44,
+   "edges": 44,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/partiallayout/circular.graphml",
+   "bytes": 22099,
+   "sha256": "dd32a2e32940dad97a9829fc9d9d8c1007d7f54cda61350befe6b0a7a0c0acb0",
+   "nodes": 28,
+   "edges": 31,
+   "labels": 28,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/partiallayout/hierarchic.graphml",
+   "bytes": 34656,
+   "sha256": "f9f32a12217e0aecd3f2f5f1f9ad6f2186c669a3dd8e869ffa78f1a25154647f",
+   "nodes": 30,
+   "edges": 37,
+   "labels": 30,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/partiallayout/organic.graphml",
+   "bytes": 21133,
+   "sha256": "fa92c2ae3bd85f8da5749798bc11632d29cf645a23be7ab86cc29efc93fe3c9e",
+   "nodes": 31,
+   "edges": 39,
+   "labels": 31,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/partiallayout/orthogonal.graphml",
+   "bytes": 22068,
+   "sha256": "90b6d607a1783e4079e677d5af5c85bcebe6f63872ae30a310fc05e20626b797",
+   "nodes": 24,
+   "edges": 28,
+   "labels": 24,
+   "group_nodes": 2,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/splitedges/sample.graphml",
+   "bytes": 15935,
+   "sha256": "bca0573693c01f91cadcc32fa508a7a6a44afb107211328e1b02fdbb7d3969c8",
+   "nodes": 11,
+   "edges": 13,
+   "labels": 0,
+   "group_nodes": 3,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/treelayout/sample.graphml",
+   "bytes": 50802,
+   "sha256": "09cddf955027f770eae7b337b1ef3778aae3b496fb8ad072e1389a31d124991d",
+   "nodes": 82,
+   "edges": 81,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/layout/treemap/treemap.graphml",
+   "bytes": 21972,
+   "sha256": "1204f53eb95260cad9ca5138a5c70950b58930d535a5bdfb1e54641ecb8b043e",
+   "nodes": 22,
+   "edges": 0,
+   "labels": 22,
+   "group_nodes": 5,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/business.graphml",
+   "bytes": 73220,
+   "sha256": "30a8270634687eeea3342c700844b75df8518120e4e99501125213bc02e68c93",
+   "nodes": 30,
+   "edges": 33,
+   "labels": 41,
+   "group_nodes": 0,
+   "table_nodes": 2
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/collaboration.graphml",
+   "bytes": 43546,
+   "sha256": "6a77c3292cfdd30919e0c8560253fe17d97e595b7fe22e0b2158cef672267db8",
+   "nodes": 18,
+   "edges": 21,
+   "labels": 21,
+   "group_nodes": 0,
+   "table_nodes": 2
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/different_exception_flows.graphml",
+   "bytes": 31235,
+   "sha256": "9c60914869027df705e857f82a7b0ba85f5f8a3e1938d6950002b5dc7b2ce96b",
+   "nodes": 19,
+   "edges": 21,
+   "labels": 11,
+   "group_nodes": 1,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/expanded_subprocess.graphml",
+   "bytes": 19589,
+   "sha256": "3b3683cf9cbb5823d06b6f6a1e004fc2acc8898fdf9a7f3d78261a7a7ebd2674",
+   "nodes": 11,
+   "edges": 9,
+   "labels": 7,
+   "group_nodes": 6,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/lanes_segment.graphml",
+   "bytes": 25115,
+   "sha256": "eb1605863f885edbc88d276af06fd36b98e93c41eccf3d83e8a29175cb567820",
+   "nodes": 10,
+   "edges": 9,
+   "labels": 9,
+   "group_nodes": 1,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/lanes_with_information_systems.graphml",
+   "bytes": 25645,
+   "sha256": "dfe65a2b9717e2dd15f7ab4fc845a3f57ce7cbcb6cefe9b3ec46184908c59c9b",
+   "nodes": 10,
+   "edges": 9,
+   "labels": 12,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/matrix_lanes.graphml",
+   "bytes": 18270,
+   "sha256": "e653fd5aa4ea5a3b30cd8de936c575efd53cdfc314bc1522c2d8ce97d3b53788",
+   "nodes": 7,
+   "edges": 5,
+   "labels": 9,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/process_normal_flow.graphml",
+   "bytes": 15401,
+   "sha256": "e4156f315d570a33c7577f66d1679dbc7d069ead9151a8c7d54e67eb48c23017",
+   "nodes": 7,
+   "edges": 7,
+   "labels": 8,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/project_application.graphml",
+   "bytes": 68752,
+   "sha256": "ba0f3be08a4fa0118439269a657de22311ab37e41a7029bd116789f1bfab98a0",
+   "nodes": 28,
+   "edges": 28,
+   "labels": 38,
+   "group_nodes": 0,
+   "table_nodes": 3
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/simple_bpmn_model.graphml",
+   "bytes": 27142,
+   "sha256": "e99f392c4140b54b4c51d3631ecf9aa31a937f9d480a126fc74a434e271be50b",
+   "nodes": 10,
+   "edges": 9,
+   "labels": 12,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/bpmn/vertical_swimlanes.graphml",
+   "bytes": 19910,
+   "sha256": "261117ebe3cf30934f91f1aa6f4c4a4eb12fb9407f9a277cb8fc873f4dd0c758",
+   "nodes": 7,
+   "edges": 5,
+   "labels": 9,
+   "group_nodes": 0,
+   "table_nodes": 1
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/centrality.graphml",
+   "bytes": 11558,
+   "sha256": "b018313a253878df0198feb76ae74767bf246234702b3e4858e657ee5ded9025",
+   "nodes": 42,
+   "edges": 56,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/cliques.graphml",
+   "bytes": 6750,
+   "sha256": "0dbc793732822059328aee16fd96410f32b5a2dacc74267b324a3d3bb2dbfa67",
+   "nodes": 19,
+   "edges": 36,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/connectivity.graphml",
+   "bytes": 13743,
+   "sha256": "6a931c153f80d35ce4275e194b11638d634c6ea1d819fd986755daf3fb5efdee",
+   "nodes": 46,
+   "edges": 73,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/cycles.graphml",
+   "bytes": 12237,
+   "sha256": "4f3cf009b7fb649fbc062a0b819686e24937962463df3003b99f5a16daa8c3f9",
+   "nodes": 53,
+   "edges": 62,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/kcore.graphml",
+   "bytes": 8444,
+   "sha256": "778add75b1ba7de66fb2682cac9306c6eb222f551d0eddb3b1b1a2245e69c086",
+   "nodes": 22,
+   "edges": 46,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/minimumspanningtree.graphml",
+   "bytes": 6960,
+   "sha256": "35b8fe4e6a9779a20c28d7c7153dedcaaa2844915fa21e5248ebe66933528a84",
+   "nodes": 24,
+   "edges": 36,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/paths.graphml",
+   "bytes": 8601,
+   "sha256": "c67d6ebd4c96ea06bef2d317822e433f1caf53b6cf1633e8a4dd6008cbfb0a49",
+   "nodes": 39,
+   "edges": 42,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/graphanalysis/substructures.graphml",
+   "bytes": 10423,
+   "sha256": "fd8f0b66dc950dd8dfb5848af015fbc35212a3afa79bd25f5918175db8dd3239",
+   "nodes": 50,
+   "edges": 51,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/largegraphs/balloon_2000_1999.graphml",
+   "bytes": 1486851,
+   "sha256": "4b8d62a84ecceb283a5f350a74e7e59a3a754eab6432fc787307ef737ca7e636",
+   "nodes": 2000,
+   "edges": 1999,
+   "labels": 3999,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/largegraphs/hierarchic_2000_2100.graphml",
+   "bytes": 2145572,
+   "sha256": "891bfc610030c8eb270403c57537918ec80d16eb719909abf0f4afb5933e2463",
+   "nodes": 2000,
+   "edges": 2100,
+   "labels": 4100,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/circular.graphml",
+   "bytes": 16110,
+   "sha256": "87afcdb79bfa321417559f0e2daff96dcb5c900e639a500aa9e1f890e4da95f7",
+   "nodes": 67,
+   "edges": 80,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/compactdisk.graphml",
+   "bytes": 114315,
+   "sha256": "5a9367c6fe4e7aa67f1c8a7a5d70d9bbc59fda9773b5889b9a5a4dcbcf42e66d",
+   "nodes": 200,
+   "edges": 0,
+   "labels": 200,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/components.graphml",
+   "bytes": 40162,
+   "sha256": "e3e536466415ba4c903dca06a7c6975700a68d0b3a8bf38fd3bffcaff59d5d70",
+   "nodes": 139,
+   "edges": 115,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/edgerouter.graphml",
+   "bytes": 13784,
+   "sha256": "41cd926890d50d7dac999ba9783c1f8c55f7c1d7ffdd64885e74d1f403fae80a",
+   "nodes": 16,
+   "edges": 61,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/edgerouterwithbuses.graphml",
+   "bytes": 22109,
+   "sha256": "15663c9e0735ecc2266142c2c4f99bfab0dcb3a261f96d5bc5899629ddc80f5f",
+   "nodes": 16,
+   "edges": 61,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/hierarchical.graphml",
+   "bytes": 8048,
+   "sha256": "7ee71a88cdb6fb95368f49d02f8fc4bb8110c3cf6f518e883e3b434cdbc8fe59",
+   "nodes": 27,
+   "edges": 34,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/hierarchicalgroups.graphml",
+   "bytes": 16521,
+   "sha256": "c43f0174c4f6dc327e122647dee1e10621a71b747c1cc318da11c14521d09085",
+   "nodes": 28,
+   "edges": 29,
+   "labels": 0,
+   "group_nodes": 6,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/hierarchicalwithbuses.graphml",
+   "bytes": 15108,
+   "sha256": "edd5e61ece7eb0d15c98ca99674cb3ea9faa7426812b95a8d29c528032c51f56",
+   "nodes": 31,
+   "edges": 34,
+   "labels": 11,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/hierarchicalwithsubcomponents.graphml",
+   "bytes": 41578,
+   "sha256": "c4a1cc3b2d7334b899bee1112bd5567c58da1256794838d77f0a398f5aea5864",
+   "nodes": 33,
+   "edges": 41,
+   "labels": 33,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/labeling.graphml",
+   "bytes": 18863,
+   "sha256": "b4bf64704871e4bd928aa48e64caf9f863bfc1b6d8af0baa14cb3a80fa296c4a",
+   "nodes": 11,
+   "edges": 12,
+   "labels": 15,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/organic.graphml",
+   "bytes": 83923,
+   "sha256": "a1a9c575be530ffba570fc3b711c1adee17fbcdcf07841e58c1743f3e32d7a8c",
+   "nodes": 123,
+   "edges": 243,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/organicwithsubstructures.graphml",
+   "bytes": 72486,
+   "sha256": "96eff612a8ecc5e3868d475fcf8ef40a29ecc4f55707fce750a6610e671f2de3",
+   "nodes": 92,
+   "edges": 101,
+   "labels": 85,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/orthogonal.graphml",
+   "bytes": 33564,
+   "sha256": "c5c0dbcd0108481ccf36caa6bcffc9f51e1d1fa22e2084b91ed91883fe606bf1",
+   "nodes": 50,
+   "edges": 54,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/orthogonalwithsubstructures.graphml",
+   "bytes": 46597,
+   "sha256": "d2b46f77febba7e09a897a2cd21cfc70de0d578e7f1783e43ffb5654c772b890",
+   "nodes": 35,
+   "edges": 41,
+   "labels": 27,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/radial.graphml",
+   "bytes": 22964,
+   "sha256": "078de7a1d14a25702dcc48c2ae2c998b1a8fe6b6ccafca88d99e02ae1a146b02",
+   "nodes": 121,
+   "edges": 120,
+   "labels": 1,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/radialtree.graphml",
+   "bytes": 23201,
+   "sha256": "cdcff32886bd9c545f8a6610221ace473226f8c323128e0ad96b04de8ff3ebe0",
+   "nodes": 121,
+   "edges": 120,
+   "labels": 1,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/seriesparallel.graphml",
+   "bytes": 8662,
+   "sha256": "0e321c3fef804a39c83cdf2df7030dfa72ada259340f3d07523062fec489ec42",
+   "nodes": 23,
+   "edges": 31,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/tabular.graphml",
+   "bytes": 11589,
+   "sha256": "586b1946557d16c863a03a581430fbd44b5039ca5a84ba2b7e4937b9c58ba8d1",
+   "nodes": 72,
+   "edges": 0,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/transformations.graphml",
+   "bytes": 8326,
+   "sha256": "7ffa78f13a465d2336525a617e01fa33d8262b24061b39a69c1a8df65539cc49",
+   "nodes": 9,
+   "edges": 12,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/layoutstyles/tree.graphml",
+   "bytes": 11016,
+   "sha256": "7b5370aa5a68a7f81b39a0da85732558d515ba54bc5ccf5b454937669029780d",
+   "nodes": 56,
+   "edges": 55,
+   "labels": 1,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/logicgates/sample.graphml",
+   "bytes": 63933,
+   "sha256": "5bf33e76d8b0da77eaec25c0863f8416ab9a1742af1f43f3f766b224fc699d42",
+   "nodes": 12,
+   "edges": 12,
+   "labels": 53,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/orgchart/samplegraph.graphml",
+   "bytes": 38515,
+   "sha256": "c9edf450297b3cefc806900e5c16c7d39a9b41f1f01f15bf874b5d07e2b6b983",
+   "nodes": 53,
+   "edges": 52,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/showcase/uml/shopping.graphml",
+   "bytes": 49114,
+   "sha256": "c812cd76d7180d5d6e8a33c5fc5f526405ce05955529430efd10dfa7274ed6e7",
+   "nodes": 7,
+   "edges": 6,
+   "labels": 57,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/style/svgnodestyle/sample.graphml",
+   "bytes": 81066,
+   "sha256": "ae1693c2c5a5a5b4022dd7eee59654466032e15a6b875b3c11a3407dcef5d5c4",
+   "nodes": 19,
+   "edges": 18,
+   "labels": 0,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/activity-diagram.graphml",
+   "bytes": 22995,
+   "sha256": "21c31cc4e09c2628e6d085b691f0eef4f38ed893f4ed0c697715a558881c7612",
+   "nodes": 16,
+   "edges": 20,
+   "labels": 16,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/computer-network.graphml",
+   "bytes": 18185,
+   "sha256": "9df081a9dff395d7d01796850f8d2f24994851e84bbcade5527d4318f400f901",
+   "nodes": 19,
+   "edges": 18,
+   "labels": 19,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/family-tree.graphml",
+   "bytes": 19471,
+   "sha256": "58e5c4f520f717311c8d48c5b3dce510bd85f2dac6609e534a0b191c952a3391",
+   "nodes": 18,
+   "edges": 17,
+   "labels": 14,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/hierarchy.graphml",
+   "bytes": 105700,
+   "sha256": "1017cf94a59c995fa4be1c185e16f3e5ea2fbd3b9b02084ff41bda9475202f14",
+   "nodes": 100,
+   "edges": 135,
+   "labels": 100,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/large-tree.graphml",
+   "bytes": 313041,
+   "sha256": "97c7b4e2877acde347ba98415cb5c538b56d4233871ff146a7bbcd4881436c49",
+   "nodes": 700,
+   "edges": 699,
+   "labels": 700,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/movies.graphml",
+   "bytes": 26789,
+   "sha256": "c9ec121a08f69526ca8428816a100adf2aa5b92752ce7e215691e7ebc4b469c2",
+   "nodes": 15,
+   "edges": 18,
+   "labels": 15,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/nesting.graphml",
+   "bytes": 16205,
+   "sha256": "6c9cc11b8be36e7dacd18190737260987cdd08df9114ee1f9f1e951c6a610b50",
+   "nodes": 14,
+   "edges": 13,
+   "labels": 14,
+   "group_nodes": 4,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/social-network.graphml",
+   "bytes": 91506,
+   "sha256": "fd731fa3980cf3b71fab176189e106d69b7d21f85abfcfe7e613c5c08189b776",
+   "nodes": 149,
+   "edges": 224,
+   "labels": 149,
+   "group_nodes": 0,
+   "table_nodes": 0
+  },
+  {
+   "path": "testdata/graphml/demos/view/graphmlcompatibility/uml-diagram.graphml",
+   "bytes": 21786,
+   "sha256": "f4cef554d79e77e2452bb3693725c9290e193ec589e5c6153502d1ef34c0d81f",
+   "nodes": 13,
+   "edges": 16,
+   "labels": 26,
+   "group_nodes": 0,
+   "table_nodes": 0
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/graphml" xmlns:raphit="http://www.raphit.com/xml/raphit/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  
+  <key for="graphml" id="d0" raphit.type="resources"/>
+  <key for="port" id="d1" raphit.type="portgraphics"/>
+  <key for="port" id="d2" raphit.type="portgeometry"/>
+  <key for="port" id="d3" raphit.type="portuserdata"/>
+  <key attr.name="url" attr.type="string" for="node" id="d4"/>
+  <key attr.name="description" attr.type="string" for="node" id="d5"/>
+  <key for="node" id="d6" raphit.type="nodegraphics"/>
+  <key attr.name="url" attr.type="string" for="edge" id="d7"/>
+  <key attr.name="description" attr.type="string" for="edge" id="d8"/>
+  <key for="edge" id="d9" raphit.type="edgegraphics"/>
+  <graph edgedefault="directed" id="G">
+    <node id="n0" raphit.foldertype="folder">
+      <data key="d4"/>
+      <data key="d5"><![CDATA[folderNode2]]></data>
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="1">
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="120.0" y="60.0"/>
+              <r:Fill color="#F2F0D8" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#B7B69E" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="58.19921875" x="-4.099609375" y="0.0">Group 6</r:NodeLabel>
+              <r:Shape type="rectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="120.0" y="60.0"/>
+              <r:Fill color="#F2F0D8" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#B7B69E" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">3</r:NodeLabel>
+              <r:Shape type="rectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="true" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="5" bottomF="5.0" left="5" leftF="5.0" right="5" rightF="5.0" top="5" topF="5.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n0:"/>
+    </node>
+    <node id="n1" raphit.foldertype="group">
+      <data key="d4"/>
+      <data key="d5"><![CDATA[groupNode2]]></data>
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="120.0" y="0.0"/>
+              <r:Fill color="#F2F0D8" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#B7B69E" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">3</r:NodeLabel>
+              <r:Shape type="rectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="120.0" y="0.0"/>
+              <r:Fill color="#F2F0D8" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#B7B69E" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="59.02685546875" x="-4.513427734375" y="0.0">Folder 5</r:NodeLabel>
+              <r:Shape type="rectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="true" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="5" bottomF="5.0" left="5" leftF="5.0" right="5" rightF="5.0" top="5" topF="5.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n1:"/>
+    </node>
+    <node id="n2" raphit.foldertype="folder">
+      <data key="d4"/>
+      <data key="d5"><![CDATA[folderNode1]]></data>
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="1">
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="60.0" y="60.0"/>
+              <r:Fill color="#F2F0D8" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#B7B69E" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">6</r:NodeLabel>
+              <r:Shape type="rectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="60.0" y="60.0"/>
+              <r:Fill color="#CAECFF80" transparent="false"/>
+              <r:BorderStyle color="#666699" type="dotted" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#99CCFF" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">2</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="true" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="5" bottomF="5.0" left="5" leftF="5.0" right="5" rightF="5.0" top="5" topF="5.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n2:"/>
+    </node>
+    <node id="n3" raphit.foldertype="group">
+      <data key="d4"/>
+      <data key="d5"><![CDATA[groupNode1]]></data>
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="60.0" y="0.0"/>
+              <r:Fill color="#CAECFF84" transparent="false"/>
+              <r:BorderStyle color="#666699" type="dotted" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#99CCFF" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">2</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="60.0" y="0.0"/>
+              <r:Fill color="#F2F0D8" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#B7B69E" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">7</r:NodeLabel>
+              <r:Shape type="rectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="true" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="5" bottomF="5.0" left="5" leftF="5.0" right="5" rightF="5.0" top="5" topF="5.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n3:"/>
+    </node>
+    <node id="n4" raphit.foldertype="folder">
+      <data key="d4"/>
+      <data key="d5"><![CDATA[folderNode0]]></data>
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="1">
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="0.0" y="60.0"/>
+              <r:Fill color="#F5F5F5" transparent="false"/>
+              <r:BorderStyle color="#000000" type="dashed" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">1</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="0.0" y="60.0"/>
+              <r:Fill color="#F5F5F5" transparent="false"/>
+              <r:BorderStyle color="#000000" type="dashed" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">1</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="true" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="5" bottomF="5.0" left="5" leftF="5.0" right="5" rightF="5.0" top="5" topF="5.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n4:"/>
+    </node>
+    <node id="n5" raphit.foldertype="group">
+      <data key="d4"/>
+      <data key="d5"><![CDATA[groupNode0]]></data>
+      <data key="d6">
+        <r:ProxyAutoBoundsNode>
+          <r:Realizers active="0">
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="0.0" y="0.0"/>
+              <r:Fill color="#F5F5F5" transparent="false"/>
+              <r:BorderStyle color="#000000" type="dashed" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#EBEBEB" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">1</r:NodeLabel>
+              <r:Shape type="roundrectangle"/>
+              <r:State closed="false" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="15" bottomF="15.0" left="15" leftF="15.0" right="15" rightF="15.0" top="15" topF="15.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+            <r:GroupNode>
+              <r:Geometry height="50.0" width="50.0" x="0.0" y="0.0"/>
+              <r:Fill color="#F2F0D8" transparent="false"/>
+              <r:BorderStyle color="#000000" type="line" width="1.0"/>
+              <r:NodeLabel alignment="right" autoSizePolicy="node_width" backgroundColor="#B7B69E" borderDistance="0.0" fontFamily="Dialog" fontSize="15" fontStyle="plain" hasLineColor="false" height="22.37646484375" modelName="internal" modelPosition="t" textColor="#000000" visible="true" width="50.0" x="0.0" y="0.0">1</r:NodeLabel>
+              <r:Shape type="rectangle"/>
+              <r:DropShadow color="#D2D2D2" offsetX="4" offsetY="4"/>
+              <r:State closed="true" closedHeight="50.0" closedWidth="50.0" innerGraphDisplayEnabled="false"/>
+              <r:Insets bottom="5" bottomF="5.0" left="5" leftF="5.0" right="5" rightF="5.0" top="5" topF="5.0"/>
+              <r:BorderInsets bottom="0" bottomF="0.0" left="0" leftF="0.0" right="0" rightF="0.0" top="0" topF="0.0"/>
+            </r:GroupNode>
+          </r:Realizers>
+        </r:ProxyAutoBoundsNode>
+      </data>
+      <graph edgedefault="directed" id="n5:"/>
+    </node>
+  </graph>
+  <data key="d0">
+    <r:Resources/>
+  </data>
+</graphml>

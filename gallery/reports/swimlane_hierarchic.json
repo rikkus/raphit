@@ -1,0 +1,21 @@
+{
+  "audit": {
+    "all_routed": true,
+    "bends": 10,
+    "crossings": 1,
+    "edge_count": 14,
+    "group_containment_violations": [],
+    "group_count": 1,
+    "node_count": 11,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [],
+    "structural_issues": []
+  },
+  "effective": "swimlane_hierarchic",
+  "orientation": "top_to_bottom",
+  "requested": "swimlane_hierarchic",
+  "seed": 17,
+  "warnings": []
+}

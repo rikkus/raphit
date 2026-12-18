@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:r="http://www.raphit.com/xml/graphml" xmlns:raphit="http://www.raphit.com/xml/raphit/3" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://www.raphit.com/xml/schema/graphml/1.1/ygraphml.xsd">
+  
+  <key for="graphml" id="d0" raphit.type="resources"/>
+  <key for="port" id="d1" raphit.type="portgraphics"/>
+  <key for="port" id="d2" raphit.type="portgeometry"/>
+  <key for="port" id="d3" raphit.type="portuserdata"/>
+  <key attr.name="Comment" attr.type="string" for="node" id="d4">
+    <default><![CDATA[<no comment>]]></default>
+  </key>
+  <key attr.name="Rank" attr.type="int" for="node" id="d5">
+    <default>3</default>
+  </key>
+  <key attr.name="url" attr.type="string" for="node" id="d6"/>
+  <key attr.name="description" attr.type="string" for="node" id="d7"/>
+  <key for="node" id="d8" raphit.type="nodegraphics"/>
+  <key attr.name="Description" attr.type="string" for="graph" id="d9"/>
+  <key attr.name="XML Extra Data" for="graph" id="d10">
+    <default/>
+  </key>
+  <key attr.name="Important" attr.type="boolean" for="edge" id="d11">
+    <default>false</default>
+  </key>
+  <key attr.name="Weight" attr.type="double" for="edge" id="d12">
+    <default>1.0</default>
+  </key>
+  <key attr.name="url" attr.type="string" for="edge" id="d13"/>
+  <key attr.name="description" attr.type="string" for="edge" id="d14"/>
+  <key for="edge" id="d15" raphit.type="edgegraphics"/>
+  <graph edgedefault="directed" id="G">
+    <data key="d9"><![CDATA[This graph has custom properties for nodes (Comment, Rank), edges (Important, Weight) and the graph itself (this Description and XML Extra Data).
+
+Select a node or an edge to view its custom property values in the Data section of the Properties view. Use Edit >> Configure Custom Properties... to open a dialog which displays the custom properties for this graph. Try to change their names, types or default values by clicking into the tables. Try to remove and to add custom properties. Try to undo and redo your changes.]]></data>
+    <data key="d10">
+      <extra-data xmlns="">
+        <structural-properties>
+          <connected>true</connected>
+          <cyclic>false</cyclic>
+        </structural-properties>
+        <style color-theme="nice"/>
+      </extra-data>
+    </data>
+    <node id="n0">
+      <data key="d4"><![CDATA[I think so, indeed.]]></data>
+      <data key="d5">1</data>
+      <data key="d8">
+        <r:GenericNode configuration="ShinyPlateNode">
+          <r:Geometry height="30.0" width="30.0" x="105.0" y="165.0"/>
+          <r:Fill color="#FF9900" transparent="false"/>
+          <r:BorderStyle hasColor="false" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="167.412109375" x="-171.412109375" y="-18.701171875">Node with Comment and Rank<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="0.5" nodeRatioX="-0.5" nodeRatioY="-0.5" offsetX="-4.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n1">
+      <data key="d4"><![CDATA[just a comment]]></data>
+      <data key="d5">2</data>
+      <data key="d8">
+        <r:GenericNode configuration="ShinyPlateNode">
+          <r:Geometry height="30.0" width="30.0" x="225.0" y="165.0"/>
+          <r:Fill color="#FF9900" transparent="false"/>
+          <r:BorderStyle hasColor="false" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="167.412109375" x="34.0" y="-18.701171875">Node with Comment and Rank<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="-0.5" labelRatioY="0.5" nodeRatioX="0.5" nodeRatioY="-0.5" offsetX="4.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n2">
+      <data key="d5">4</data>
+      <data key="d8">
+        <r:GenericNode configuration="ShinyPlateNode">
+          <r:Geometry height="30.0" width="30.0" x="105.0" y="285.0"/>
+          <r:Fill color="#FFCC99" transparent="false"/>
+          <r:BorderStyle hasColor="false" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="88.708984375" x="-92.708984375" y="30.0">Node with Rank<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="0.5" labelRatioY="-0.5" nodeRatioX="-0.5" nodeRatioY="0.5" offsetX="-4.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <node id="n3">
+      <data key="d8">
+        <r:GenericNode configuration="ShinyPlateNode">
+          <r:Geometry height="30.0" width="30.0" x="225.0" y="285.0"/>
+          <r:Fill color="#C0C0C0" transparent="false"/>
+          <r:BorderStyle hasColor="false" type="line" width="1.0"/>
+          <r:NodeLabel alignment="center" autoSizePolicy="content" fontFamily="Dialog" fontSize="12" fontStyle="plain" hasBackgroundColor="false" hasLineColor="false" height="18.701171875" modelName="custom" textColor="#000000" visible="true" width="138.7421875" x="34.0" y="30.0">Node with Default Values<r:LabelModel>
+              <r:SmartNodeLabelModel distance="4.0"/>
+            </r:LabelModel>
+            <r:ModelParameter>
+              <r:SmartNodeLabelModelParameter labelRatioX="-0.5" labelRatioY="-0.5" nodeRatioX="0.5" nodeRatioY="0.5" offsetX="4.0" offsetY="0.0" upX="0.0" upY="-1.0"/>
+            </r:ModelParameter>
+          </r:NodeLabel>
+        </r:GenericNode>
+      </data>
+    </node>
+    <edge id="e0" source="n0" target="n1">
+      <data key="d11">true</data>
+      <data key="d12">2.182</data>
+      <data key="d15">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#FF0000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e1" source="n0" target="n2">
+      <data key="d12">1.414</data>
+      <data key="d15">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#000000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e2" source="n2" target="n3">
+      <data key="d11">true</data>
+      <data key="d12">3.142</data>
+      <data key="d15">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#FF0000" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+    <edge id="e3" source="n1" target="n3">
+      <data key="d15">
+        <r:PolyLineEdge>
+          <r:Path sx="0.0" sy="0.0" tx="0.0" ty="0.0"/>
+          <r:LineStyle color="#C0C0C0" type="line" width="1.0"/>
+          <r:Arrows source="none" target="standard"/>
+          <r:BendStyle smoothed="false"/>
+        </r:PolyLineEdge>
+      </data>
+    </edge>
+  </graph>
+  <data key="d0">
+    <r:Resources/>
+  </data>
+</graphml>

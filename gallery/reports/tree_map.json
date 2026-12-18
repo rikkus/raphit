@@ -1,0 +1,21 @@
+{
+  "audit": {
+    "all_routed": true,
+    "bends": 0,
+    "crossings": 0,
+    "edge_count": 0,
+    "group_containment_violations": [],
+    "group_count": 5,
+    "node_count": 22,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [],
+    "structural_issues": []
+  },
+  "effective": "tree_map",
+  "orientation": "top_to_bottom",
+  "requested": "tree_map",
+  "seed": 17,
+  "warnings": []
+}

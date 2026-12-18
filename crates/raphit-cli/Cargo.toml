@@ -1,0 +1,19 @@
+[package]
+name = "raphit-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+description = "Command line front end and SVG exporter for raphit"
+
+[[bin]]
+name = "raphit"
+path = "src/main.rs"
+
+[dependencies]
+raphit = { path = "../raphit" }
+serde.workspace = true
+serde_json.workspace = true
+roxmltree.workspace = true
+flate2.workspace = true

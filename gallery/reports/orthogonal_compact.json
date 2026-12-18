@@ -1,0 +1,21 @@
+{
+  "audit": {
+    "all_routed": true,
+    "bends": 132,
+    "crossings": 37,
+    "edge_count": 27,
+    "group_containment_violations": [],
+    "group_count": 0,
+    "node_count": 21,
+    "node_overlaps": [],
+    "non_orthogonal_edges": [],
+    "route_endpoint_issues": [],
+    "route_node_crossings": [],
+    "structural_issues": []
+  },
+  "effective": "orthogonal_compact",
+  "orientation": "top_to_bottom",
+  "requested": "orthogonal_compact",
+  "seed": 17,
+  "warnings": []
+}

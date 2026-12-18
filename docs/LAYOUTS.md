@@ -99,7 +99,7 @@ network-simplex/Brandes–Köpf; bus grouping and symmetry are approximations;
 `fixed_nodes` is not interpreted (use incremental/`selected_only`); integrated
 (space-reserving) edge labeling is not implemented — labels are placed after
 routing and can overlap in dense graphs.
-[Algorithm notes](algorithms/hierarchical.md) · [gallery](https://rikkus.github.io/raphit/#hierarchical) · [report](../gallery/reports/hierarchical.json)
+[Algorithm notes](algorithms/hierarchical.md) · [gallery](https://rikkus.github.io/raphit/#hierarchical) · [report](https://rikkus.github.io/raphit/reports/hierarchical.json)
 
 ---
 
@@ -129,7 +129,7 @@ matrix; Louvain is one local phase; component packing is heuristic; parallel
 edges may share routes; edge-label positions are cleared; default iterations are
 a quality-scaled budget (about 427). On dense samples the auto-fit gallery image
 makes labels tiny (~3 px).
-[Algorithm notes](algorithms/organic.md) · [gallery](https://rikkus.github.io/raphit/#organic) · [report](../gallery/reports/organic.json)
+[Algorithm notes](algorithms/organic.md) · [gallery](https://rikkus.github.io/raphit/#organic) · [report](https://rikkus.github.io/raphit/reports/organic.json)
 
 ---
 
@@ -158,7 +158,7 @@ planarisation/visibility machinery; substructure detection is conservative;
 weighted/capped A* is not globally optimal; `orthogonal.routing` is always
 orthogonal; edge labels are not placed; Node Boxes/Mixed styles are approximate
 shelf/grid packings.
-[Algorithm notes](algorithms/orthogonal.md) · [gallery](https://rikkus.github.io/raphit/#orthogonal_classic) · [report](../gallery/reports/orthogonal_classic.json)
+[Algorithm notes](algorithms/orthogonal.md) · [gallery](https://rikkus.github.io/raphit/#orthogonal_classic) · [report](https://rikkus.github.io/raphit/reports/orthogonal_classic.json)
 
 ### 4. Orthogonal Directed — `orthogonal_uml` · family `orthogonal`
 **Algorithm.** Direction-driven layered orthogonal layout: active directed
@@ -182,7 +182,7 @@ compass/UML details are heuristic; labels are not placed. The GraphML reader
 imports the class-name label of `UMLClassNode` (the gallery image shows
 Employee, Lecturer, …), but UML attribute/method compartments are not modelled
 by the graph/data model.
-[Algorithm notes](algorithms/orthogonal.md) · [gallery](https://rikkus.github.io/raphit/#orthogonal_uml) · [report](../gallery/reports/orthogonal_uml.json)
+[Algorithm notes](algorithms/orthogonal.md) · [gallery](https://rikkus.github.io/raphit/#orthogonal_uml) · [report](https://rikkus.github.io/raphit/reports/orthogonal_uml.json)
 
 ### 5. Orthogonal Compact — `orthogonal_compact` · family `orthogonal`
 **Algorithm.** Packing-first orthogonal layout: nodes are ordered by BFS (or
@@ -206,7 +206,7 @@ disconnected graphs.
 conquer compact strategy; branch structure is not used; minimum segment
 lengths are soft hints; dense graphs can produce visually busy routing (the
 gallery sample has 132 bends and 37 crossings).
-[Algorithm notes](algorithms/orthogonal.md) · [gallery](https://rikkus.github.io/raphit/#orthogonal_compact) · [report](../gallery/reports/orthogonal_compact.json)
+[Algorithm notes](algorithms/orthogonal.md) · [gallery](https://rikkus.github.io/raphit/#orthogonal_compact) · [report](https://rikkus.github.io/raphit/reports/orthogonal_compact.json)
 
 ---
 
@@ -237,7 +237,7 @@ placement rather than an exact radial tree; inter-partition straight routes can
 pass through nodes (1 route/node crossing in the gallery); node label placement
 is not implemented; bundling is a midpoint-pull approximation; `selected_only`
 places the selection separately.
-[Algorithm notes](algorithms/circular_disk_sp.md) · [gallery](https://rikkus.github.io/raphit/#circular) · [report](../gallery/reports/circular.json)
+[Algorithm notes](algorithms/circular_disk_sp.md) · [gallery](https://rikkus.github.io/raphit/#circular) · [report](https://rikkus.github.io/raphit/reports/circular.json)
 
 ### 7. Directed Tree — `tree_directed` · family `tree`
 **Algorithm.** One root per component by `root_policy`, BFS spanning forest,
@@ -260,7 +260,7 @@ per node (twin blocks are not rebuilt; `allow_multi_parent` is accepted but does
 not change this); labels are not reserved by the layout; HV/Compact are
 approximations; for >110 nodes exact orthogonal A* is disabled and fallbacks may
 be used.
-[Algorithm notes](algorithms/trees_radial.md) · [gallery](https://rikkus.github.io/raphit/#tree_directed) · [report](../gallery/reports/tree_directed.json)
+[Algorithm notes](algorithms/trees_radial.md) · [gallery](https://rikkus.github.io/raphit/#tree_directed) · [report](https://rikkus.github.io/raphit/reports/tree_directed.json)
 
 ### 8. Balloon Tree — `tree_balloon` · family `tree`
 **Algorithm.** Root choice + BFS forest; size-aware subtree weights allocate
@@ -281,7 +281,7 @@ bounds when `node_labeling` is on; `tests/trees_radial.rs`.
 compactness optimum; non-tree edges are routed by generic styles; straight tree
 edges can cross an unrelated node (1 in the gallery); labels are not rotated;
 multi-parent graphs use a spanning tree.
-[Algorithm notes](algorithms/trees_radial.md) · [gallery](https://rikkus.github.io/raphit/#tree_balloon) · [report](../gallery/reports/tree_balloon.json)
+[Algorithm notes](algorithms/trees_radial.md) · [gallery](https://rikkus.github.io/raphit/#tree_balloon) · [report](https://rikkus.github.io/raphit/reports/tree_balloon.json)
 
 ### 9. Radial — `radial` · family `radial`
 **Algorithm.** Chooses centers (`center_policy`: directed root, centrality,
@@ -303,7 +303,7 @@ routes; deterministic; `tests/trees_radial.rs`.
 node-labeling option is exposed; heuristic sector/radius
 packing; multi-center selection can be separated under Hierarchic to avoid
 same-ring edges.
-[Algorithm notes](algorithms/trees_radial.md) · [gallery](https://rikkus.github.io/raphit/#radial) · [report](../gallery/reports/radial.json)
+[Algorithm notes](algorithms/trees_radial.md) · [gallery](https://rikkus.github.io/raphit/#radial) · [report](https://rikkus.github.io/raphit/reports/radial.json)
 
 ### 10. Compact Disk — `compact_disk` · family `packing`
 **Algorithm.** Packs arbitrary node rectangles (inflated by `min_node_distance`)
@@ -323,7 +323,7 @@ true minimal enclosing circle; no edge routing — straight edges can cross node
 (96 route/node crossings in the gallery); no node-label modes; `from_sketch`
 uses an uncompacted angular ring seed; very large graphs can need a lower
 `max_iterations`.
-[Algorithm notes](algorithms/circular_disk_sp.md) · [gallery](https://rikkus.github.io/raphit/#compact_disk) · [report](../gallery/reports/compact_disk.json)
+[Algorithm notes](algorithms/circular_disk_sp.md) · [gallery](https://rikkus.github.io/raphit/#compact_disk) · [report](https://rikkus.github.io/raphit/reports/compact_disk.json)
 
 ### 11. Series-Parallel — `series_parallel` · family `layered`
 **Algorithm.** Recognises two-terminal directed series-parallel components by
@@ -348,7 +348,7 @@ no overlaps; orthogonal audit clean; deterministic; `tests/circular_disk_sp.rs`.
 source→target, and multi-source/sink components are rejected rather than split;
 no global crossing minimisation; Polyline/Octilinear are chamfered orthogonal
 paths, not a general minimum-bend search; labels only placed at preferred ratio.
-[Algorithm notes](algorithms/circular_disk_sp.md) · [gallery](https://rikkus.github.io/raphit/#series_parallel) · [report](../gallery/reports/series_parallel.json)
+[Algorithm notes](algorithms/circular_disk_sp.md) · [gallery](https://rikkus.github.io/raphit/#series_parallel) · [report](https://rikkus.github.io/raphit/reports/series_parallel.json)
 
 ---
 
@@ -382,7 +382,7 @@ deterministic; `tests/routing.rs` (36 tests).
 **Known limitations.** Weighted heuristic, not optimal; "Polyline" does not
 introduce arbitrary angles; waypoint legs are routed independently (monotonic
 restrictions ignored there); `orthogonal` is the only guaranteed-axis style.
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_polyline) · [report](../gallery/reports/route_polyline.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_polyline) · [report](https://rikkus.github.io/raphit/reports/route_polyline.json)
 
 ### 13. Channel Routing — `route_channel` · family `edge-routing`
 **Algorithm.** A genuine channel router: node projections are merged into free
@@ -402,7 +402,7 @@ node-free; lanes are not shared; deterministic; fallback keeps the contract.
 long parallel runs and crossings (gallery: 153 bends, 25 crossings); pattern
 mode differs from A*; no port balancing or bend optimality guarantee; fallback to
 the orthogonal router.
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_channel) · [report](../gallery/reports/route_channel.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_channel) · [report](https://rikkus.github.io/raphit/reports/route_channel.json)
 
 ### 14. Bus Routing — `route_bus` · family `edge-routing`
 **Algorithm.** Groups edges into buses (`bus_membership`; `none` = one bus for
@@ -421,7 +421,7 @@ outside a bus never share collinear routes; deterministic.
 A*; on a large multi-edge graph treated as one bus the trunk fan can become a
 dense comb (the gallery therefore uses the 29-node hierarchical sample, where
 the backbone reads clearly).
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_bus) · [report](../gallery/reports/route_bus.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_bus) · [report](https://rikkus.github.io/raphit/reports/route_bus.json)
 
 ### 15. Orthogonal Routing — `route_orthogonal` · family `edge-routing`
 **Algorithm.** Sparse uniform lattice A* over `(x, y, direction)` states with
@@ -442,7 +442,7 @@ edges where ports allow; deterministic.
 **Known limitations.** Lattice-based (not continuous) and weighted/capped, so not
 globally optimal; crowded node sides may place ports closer than
 `routing.min_edge_distance`; rerouting is best effort.
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_orthogonal) · [report](../gallery/reports/route_orthogonal.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_orthogonal) · [report](https://rikkus.github.io/raphit/reports/route_orthogonal.json)
 
 ### 16. Organic Routing — `route_organic` · family `edge-routing`
 **Algorithm.** For each processed edge: start from a feasible seed (existing
@@ -460,7 +460,7 @@ feasible route exists; explicit border-ended routes; deterministic.
 **Known limitations.** Deterministic force relaxation, not simulated annealing;
 no edge–edge repulsion; tight corridors return the seed (valid but not organic);
 does not do bus routing.
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_organic) · [report](../gallery/reports/route_organic.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_organic) · [report](https://rikkus.github.io/raphit/reports/route_organic.json)
 
 ### 17. Straight-Line Routing — `route_straight_line` · family `edge-routing`
 **Algorithm.** Every processed non-loop edge becomes the two-point line clipped
@@ -473,7 +473,7 @@ deterministic; structure remains clean.
 **Known limitations.** Deliberately no obstacle avoidance — routes routinely
 cross unrelated nodes (11 in the gallery, plus 33 non-orthogonal edges); that is
 the point of "remove bends", not a defect.
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_straight_line) · [report](../gallery/reports/route_straight_line.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_straight_line) · [report](https://rikkus.github.io/raphit/reports/route_straight_line.json)
 
 ### 18. Edge Bundling — `route_edge_bundling` · family `edge-routing`
 **Algorithm.** Deterministic FDEB: edges start as straight clipped chords,
@@ -490,7 +490,7 @@ identically.
 local tangents); no obstacle avoidance and bundling may overlap nodes (24
 route/node crossings in the gallery); existing bends are ignored; the 123/243
 sample is dense (15,326 bends).
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_edge_bundling) · [report](../gallery/reports/route_edge_bundling.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_edge_bundling) · [report](https://rikkus.github.io/raphit/reports/route_edge_bundling.json)
 
 ### 19. Curved Routing — `route_curved` · family `edge-routing`
 **Algorithm.** A smoothing stage over an existing polyline (or a clipped straight
@@ -506,7 +506,7 @@ explicit smooth routes; deterministic.
 **Known limitations.** No obstacle avoidance — rounding may cut corners relative
 to the input polyline; `route_through_existing_bends` is ignored; tension and
 symmetry apply only to the default connection style.
-[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_curved) · [report](../gallery/reports/route_curved.json)
+[Algorithm notes](algorithms/routing.md) · [gallery](https://rikkus.github.io/raphit/#route_curved) · [report](https://rikkus.github.io/raphit/reports/route_curved.json)
 
 ---
 
@@ -532,7 +532,7 @@ label–label overlaps to 0 and 22 external-label/node overlaps to ≤2; determi
 external is inferred from geometry; one global edge-label model; no leader lines;
 dense unsolvable cases may retain overlaps; label placement cannot fix
 pre-existing route/node crossings.
-[Algorithm notes](algorithms/label_placement.md) · [gallery](https://rikkus.github.io/raphit/#label_placement) · [report](../gallery/reports/label_placement.json)
+[Algorithm notes](algorithms/label_placement.md) · [gallery](https://rikkus.github.io/raphit/#label_placement) · [report](https://rikkus.github.io/raphit/reports/label_placement.json)
 
 ---
 
@@ -559,7 +559,7 @@ deterministic; grouped best-effort containment; `tests/partial.rs`.
 handling is best effort and ancestor containers can grow; edge-betweenness
 clustering is an approximation; `AutoDetect` orientation is heuristic and may
 be `None`.
-[Algorithm notes](algorithms/partial.md) · [gallery](https://rikkus.github.io/raphit/#partial) · [report](../gallery/reports/partial.json)
+[Algorithm notes](algorithms/partial.md) · [gallery](https://rikkus.github.io/raphit/#partial) · [report](https://rikkus.github.io/raphit/reports/partial.json)
 
 ### 22. Components — `components` · family `components`
 **Algorithm.** Computes undirected connected components; each becomes a rigid
@@ -580,7 +580,7 @@ pure translations; deterministic; `tests/organic_misc.rs`.
 can therefore retain route/node crossings — 32 in the gallery); `NoArrangement`
 with `remove_overlaps=false` is a no-op; circle packing is greedy;
 `use_screen_aspect_ratio` falls back to `aspect_ratio`.
-[Algorithm notes](algorithms/organic.md) · [gallery](https://rikkus.github.io/raphit/#components) · [report](../gallery/reports/components.json)
+[Algorithm notes](algorithms/organic.md) · [gallery](https://rikkus.github.io/raphit/#components) · [report](https://rikkus.github.io/raphit/reports/components.json)
 
 ### 23. Random — `random` · family `random`
 **Algorithm.** Seeded random placement inside `random.width` × `random.height`
@@ -598,7 +598,7 @@ the area; fixed nodes untouched; `tests/organic_misc.rs`.
 attempt to shorten them and does not route; straight edges can cross nodes
 (21 route/node crossings in the gallery); ignores orientation; too-small areas
 are best effort; stale routes are cleared.
-[Algorithm notes](algorithms/organic.md) · [gallery](https://rikkus.github.io/raphit/#random) · [report](../gallery/reports/random.json)
+[Algorithm notes](algorithms/organic.md) · [gallery](https://rikkus.github.io/raphit/#random) · [report](https://rikkus.github.io/raphit/reports/random.json)
 
 ---
 
@@ -624,7 +624,7 @@ not overlap; deterministic; `tests/tables_bpmn.rs`.
 mapped onto orthogonal routes; group spans are heuristic; table band ids are
 used when a table has no band label; band labels are drawn as wrapped headers;
 node labels are not fitted.
-[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#swimlane_hierarchic) · [report](../gallery/reports/swimlane_hierarchic.json)
+[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#swimlane_hierarchic) · [report](https://rikkus.github.io/raphit/reports/swimlane_hierarchic.json)
 
 ### 25. Organic Swimlanes — `swimlane_organic` · family `tables`
 **Algorithm.** Sizes table cells from packing requirements (a sub-grid per cell),
@@ -642,7 +642,7 @@ no overlaps by default; table containment; deterministic; `tests/tables_bpmn.rs`
 **Known limitations.** Heuristic force layout; tables with groups use the
 grid fallback; `selected_only` is accepted but not honoured; band labels and
 label fitting have the same limitations as Hierarchic.
-[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#swimlane_organic) · [report](../gallery/reports/swimlane_organic.json)
+[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#swimlane_organic) · [report](https://rikkus.github.io/raphit/reports/swimlane_organic.json)
 
 ### 26. Tabular — `tabular` · family `tables`
 **Algorithm.** Places every top-level item in a grid: `auto_size` (ceil(√n)
@@ -663,7 +663,7 @@ duplicate cells and missing table membership; routes are cleared; deterministic;
 route/node crossings in the gallery); table inputs are rejected outside
 `existing_table`; edge-aware ordering is a local BFS/swap heuristic; labels are
 not fitted.
-[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#tabular) · [report](../gallery/reports/tabular.json)
+[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#tabular) · [report](https://rikkus.github.io/raphit/reports/tabular.json)
 
 ### 27. Flowchart — `flowchart` · family `domain`
 **Algorithm.** The hierarchical engine plus flowchart semantics: a decision is a
@@ -685,7 +685,7 @@ overlaps; deterministic; `tests/hierarchical_family.rs`.
 `lane_insets`/`minimum_pool_distance` only affect component spacing); decision
 classification is style/label/out-degree based; conflicting flatwise constraints
 fall back to the next layer; integrated edge labeling is not space-reserving.
-[Algorithm notes](algorithms/hierarchical.md) · [gallery](https://rikkus.github.io/raphit/#flowchart) · [report](../gallery/reports/flowchart.json)
+[Algorithm notes](algorithms/hierarchical.md) · [gallery](https://rikkus.github.io/raphit/#flowchart) · [report](https://rikkus.github.io/raphit/reports/flowchart.json)
 
 ### 28. BPMN — `bpmn` · family `domain`
 **Algorithm.** BPMN-aware hierarchical layout for top-level pool/table nodes:
@@ -709,7 +709,7 @@ not BPMN DI or full semantics; layer assignment is DFS/longest-path heuristic;
 are produced; the table's own title is drawn in the top margin and can collide
 with a first-row node label (see the gallery's "Interstate Pipeline?"); labels
 wider than small nodes are ellipsized.
-[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#bpmn) · [report](../gallery/reports/bpmn.json)
+[Algorithm notes](algorithms/tables_bpmn.md) · [gallery](https://rikkus.github.io/raphit/#bpmn) · [report](https://rikkus.github.io/raphit/reports/bpmn.json)
 
 ### 29. SBGN — `sbgn` · family `domain`
 **Algorithm.** Classifies SBGN glyphs from their styles (process, macromolecule,
@@ -729,7 +729,7 @@ primary routes orthogonal, secondary curves only; deterministic;
 metadata); compartment titles are placed by the renderer at the top of the
 resized group rather than by the layout; orthogonal style falls back to layered
 layout for grouped graphs; glyph shapes use full rectangles as obstacles.
-[Algorithm notes](algorithms/hierarchical.md) · [gallery](https://rikkus.github.io/raphit/#sbgn) · [report](../gallery/reports/sbgn.json)
+[Algorithm notes](algorithms/hierarchical.md) · [gallery](https://rikkus.github.io/raphit/#sbgn) · [report](https://rikkus.github.io/raphit/reports/sbgn.json)
 
 ---
 
@@ -760,7 +760,7 @@ overlaps; deterministic; `tests/family_treemap.rs`.
 parents are in different generations attach beside the younger parent rather
 than physically between both; sketch positions unused; edge labels not positioned;
 long node labels can overflow small nodes; >2 marriages only partially supported.
-[Algorithm notes](algorithms/family_treemap.md) · [gallery](https://rikkus.github.io/raphit/#family_tree) · [report](../gallery/reports/family_tree.json)
+[Algorithm notes](algorithms/family_treemap.md) · [gallery](https://rikkus.github.io/raphit/#family_tree) · [report](https://rikkus.github.io/raphit/reports/family_tree.json)
 
 ### 31. Tree Map — `tree_map` · family `hierarchy`
 **Algorithm.** Derives a hierarchy from a directed rooted forest when the graph
@@ -787,7 +787,7 @@ has no node geometry, so `from_current_node_size` is uniform there — the galle
 uses `gallery/fixtures/treemap.json`, whose node areas encode sqrt(file size in
 KB); edges are not routed; min-size expansion can break exact proportionality;
 edge-derived hierarchies overwrite `Node::parent`.
-[Algorithm notes](algorithms/family_treemap.md) · [gallery](https://rikkus.github.io/raphit/#tree_map) · [report](../gallery/reports/tree_map.json)
+[Algorithm notes](algorithms/family_treemap.md) · [gallery](https://rikkus.github.io/raphit/#tree_map) · [report](https://rikkus.github.io/raphit/reports/tree_map.json)
 
 ---
 
@@ -813,7 +813,7 @@ family is reported (`effective`); on the gallery's acyclic hierarchy it chooses
 layout service; a particular classification can be debatable; label
 refinement and the organic routing stage are best effort; the choice depends on
 styles/colours/tables and topology.
-[Design notes](FIDELITY.md) · [gallery](https://rikkus.github.io/raphit/#one_click) · [report](../gallery/reports/one_click.json)
+[Design notes](FIDELITY.md) · [gallery](https://rikkus.github.io/raphit/#one_click) · [report](https://rikkus.github.io/raphit/reports/one_click.json)
 
 ---
 

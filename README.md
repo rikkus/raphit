@@ -11,10 +11,9 @@ gallery. Everything is implemented in this repository.
 
 ![Raphit gallery overview](gallery/overview.png)
 
-Open the interactive gallery at <https://rikkus.github.io/raphit/>. Its
-generated HTML lives in [`gallery/index.html`](gallery/index.html).
-Per-layout SVG/PNG/JSON outputs, audit reports and contact sheets live in
-[`gallery/`](gallery/).
+Open the [interactive gallery](https://rikkus.github.io/raphit/); its generated
+HTML lives in `gallery/index.html`. Per-layout SVG/PNG/JSON outputs, audit
+reports and contact sheets live in [`gallery/`](gallery/).
 
 ## Layout catalog
 
